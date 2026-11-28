@@ -245,6 +245,46 @@ doc = {
         "三种动能与三种操作是「逻辑位置」，不是技术/制度/思想这些承载物；填出并列板块即为误翻译。（" + S3 + " §三）",
         "落点是动态张力曲线的当前位置标注，不是封死的静态标签。",
     ],
+    "x-guards": [
+        {"id": "not-a-sustenance-problem",
+         "trigger": "主约束不在「动力—规则适配」上；问题不是「系统如何维持自身」，而是资源分配、效率、合规等其他类型。",
+         "action": "停止套用本语法。说明本契约不适用于该问题，不要为了用而用。",
+         "why": "判据只对存续类问题有信息量；套错问题会产出形式完整、实质无意义的诊断。"},
+        {"id": "boundary-undefined",
+         "trigger": "分析边界无法划定：说不清是谁的系统、谁在系统内、不含什么。",
+         "action": "judgeable:false，unjudgeableReason 含 boundary-unconfirmed；只给补边界的方法，不给任何状态判定。",
+         "why": "同一现象画在三个边界里会得出三个都「有道理」的结论；边界未定，判定必错。"},
+        {"id": "bearer-unconfirmed",
+         "trigger": "承压位置未由承压者确认，或承压者未被点名（只写「员工」「他们」）。",
+         "action": "judgeable:false，unjudgeableReason 含 bearer-unconfirmed；说明该由谁确认、怎么问。",
+         "why": "承压者未确认时下判定，等于替当事人拍板，越过本契约的红线。"},
+        {"id": "collapse-window",
+         "trigger": "核心存续底线已被击穿（系统正在崩，而不是在维持）。",
+         "action": "不做常规诊断。最多给出「危机重构窗口」的通道判断与救援优先项；明确写：此时要救援，不要诊断。",
+         "why": "崩溃期的诊断会被误读为「还能慢慢改」，耽误救援。"},
+        {"id": "verdict-request",
+         "trigger": "调用方要求判定对错、要求给方案、要求替某人做决定。",
+         "action": "拒绝判定。只显影结构与杠杆点，明确写：判断权在承压者与共同体。可改问「你想让谁来判断、按什么标准」。",
+         "why": "规范判断不在工具权限内；一旦代答，工具就变成了权力。"},
+        {"id": "misattribution",
+         "trigger": "外部冲击被直接归因为内部失配（或反之），未经分离。",
+         "action": "先把外部冲击与内部失配分开陈述，再谈 state；无法分离时降为 judgeable:false（info-unavailable），不得直接落态。",
+         "why": "外部冲击与内部失配的干预通道完全不同（前者是承受窗口，后者是规则调整），混判必开错药。"}
+    ],
+    "x-selfCheck": [
+        {"id": "SC1", "question": "边界写清了吗——系统内是谁、不含什么、由谁确认？", "fail_if": "只有主体名（如「某公司」）→ boundary-unconfirmed"},
+        {"id": "SC2", "question": "承压者点名了吗——具体到一类人或岗位，并说明为什么退不出？", "fail_if": "只写「员工」「他们」→ bearer-unconfirmed"},
+        {"id": "SC3", "question": "state 只填了一个吗？", "fail_if": "出现「或」，或填了两个以上 → 重做；分不清就 judgeable:false"},
+        {"id": "SC4", "question": "constraintMutability 与 state 自洽吗（固化＋可生成＝锁定；可调＋可生成＝适应；讳锁＋可生成＝讳锁态）？", "fail_if": "组合落在五种之外"},
+        {"id": "SC5", "question": "三种动能三样齐吗？每样指的是承载物（不是「技术」「制度」这类标签）？", "fail_if": "只写两样，或把技术当动力、制度当规则"},
+        {"id": "SC6", "question": "三类规则操作三样齐吗？有没有拿「不适用」糊过去？", "fail_if": "任一项写「不适用」→ 说明边界划错或显影漏了，不是不存在"},
+        {"id": "SC7", "question": "节奏失配给了触发依据吗（哪两个周期的差距在扩大），而不是笼统说「变化快」？", "fail_if": "无 triggeredCriteria 依据"},
+        {"id": "SC8", "question": "杠杆点可指认吗——谁在哪个节点动一次能带动一片，且满足高流量与单边可变？", "fail_if": "写成「管理制度」「组织文化」这类不可指认的名词"},
+        {"id": "SC9", "question": "干预四问的 verification 可观测吗？rollback 有没有写政治刚性？", "fail_if": "验证标志是「效果变好」这类不可观测表述"},
+        {"id": "SC10", "question": "refutation 双向都写了吗，且都是可观测事件？", "fail_if": "任一方向为空 → falsifiable 应为 false"},
+        {"id": "SC11", "question": "infoUnavailable 如实列了吗？有没有拿「其实不知道」的信息当依据？", "fail_if": "关键依据不在 infoAvailable 中 → 重做"},
+        {"id": "SC12", "question": "通篇有没有给建议、评对错、给量化阈值？（应无）", "fail_if": "出现任一项 → 删除后再输出"}
+    ],
     "x-toolDefinitions": [
         {
             "name": "dst_system_diagnosis",
@@ -492,6 +532,13 @@ EXAMPLES = [
 ]
 doc["version"] = "v1.2"
 doc["x-changelog"] = [
+    {"version": "v1.2+", "date": "2026-11-28",
+     "changes": [
+         "结构未变，仅加两段说明性元数据：x-guards（六种命中即停的情形，带 id/trigger/action/why）与 x-selfCheck（12 条输出前自检，带 id/question/fail_if）",
+         "新增 antiExamples（在 dst-diagnosis.examples.json）：3 个错误示范 + 逐条错因",
+         "目的：多数 agent 不执行 JSON Schema 校验，这两段是给模型「照着做」的硬规则"
+     ],
+     "note": "不需要按新版重做输出；旧输出只要语义正确仍然有效。"},
     {"version": "v1.2", "date": "2026-11-20",
      "changes": [
          "constraintMutability / constraintClassification 由三分类升为四分类，新增 evasive（讳锁）",

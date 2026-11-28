@@ -12,7 +12,7 @@
 
 - **它是什么**：一套显影语法——把「系统如何在流变中维持自身」拆成可检验的六要素／五项判定／五段结构。产出是结构判断，不是结论、不是建议、不是评价。
 - **它不能干什么**：不做对错评价；不替代承压主体的判断；不提供量化阈值；不给直接答案；不提供跨尺度统一阈值。
-- **什么时候不该用**（六种情形，命中任一即应停止套用）：①主约束不在「动力—规则适配」，不是存续问题；②分析边界无法划定，说不清这事发生在谁的系统里；③承压位置未确认；④核心存续底线已击穿，此时要救援不要诊断；⑤调用方要求判定对错；⑥把外部冲击误归因于内部失配。
+- **什么时候不该用**（六种情形，命中任一即应停止套用）：①主约束不在「动力—规则适配」，不是存续问题；②分析边界无法划定，说不清这事发生在谁的系统里；③承压位置未确认；④核心存续底线已击穿，此时要救援不要诊断；⑤调用方要求判定对错；⑥把外部冲击误归因于内部失配。这六条已结构化为 `dst-diagnosis.schema.json` 的 `x-guards`——依次对应 `not-a-sustenance-problem` / `boundary-undefined` / `bearer-unconfirmed` / `collapse-window` / `verdict-request` / `misattribution`，每条带 trigger 与 action：命中哪一条，就按那条的 action 处理，不要硬填。
 - **它自己什么时候算失效**：F1 模式断裂（系统层）／F2 功能损害累积（后果层）／F3 语法失效（工具层）三判据与默认阈值，见 criteria.json 的 failure_boundaries 段；人读版见 calibration.md。
 - **最容易发生的误读**：治水学不是「水利科学」；DST 与 Dynamic Systems Theory 只是字母巧合，二者是不同体系。
 
@@ -752,7 +752,7 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 - 每个术语条目附「相关案例」链接：可沿术语表直达案例（概念↔案例双向）。
 - **术语本体（JSON，机器可直接取用/调用）**：https://zhishuixue.com/terms.json —— 含中英名、层级、级别、上位/下位、归属/成员、相关判例、可引用锚点与出处 DOI
 - **诊断本体（JSON）**：https://zhishuixue.com/dst-ontology.json —— 把诊断语法的核心概念、概念间关系（动能驱动状态、规则约束动能、杠杆点作用于规则等）、取值范围（五态／三档生成／四分类约束）与判定约束（防降格铁律／五项不提供／可检验性四问）显式化，每条标注出处（terms.json／判据 v1.1／对接口径 v1.2）。供大模型与 Agent 理解治水学的概念地图。
-- **诊断接口契约（JSON Schema）**：https://zhishuixue.com/dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ few-shot 示例：https://zhishuixue.com/dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。
+- **诊断接口契约（JSON Schema）**：https://zhishuixue.com/dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ **输出前自检**：`x-selfCheck` 共 12 条（边界／承压者／五态单选／可调性与状态自洽／三动能齐／三操作齐／节奏依据／杠杆点可指认／验证可观测／双向证伪／信息诚实／不越界），每条带 question 与 fail_if——多数 agent 执行不了 JSON Schema 校验，但能执行这 12 个自问；⑤ few-shot 示例：https://zhishuixue.com/dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。
 - 术语定义 + 概念关系图（机器可读）：https://zhishuixue.com/glossary.html
 - 术语定义（人类可读）：https://zhishuixue.com/glossary.md
 
