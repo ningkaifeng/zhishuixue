@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五分钟最小版：这件事现在能不能判 · 治水学 DST</title>
+<meta name="description" content="三个问题，判断你手上的处境现在够不够判。能判，告诉你下一步走哪；不能判，告诉你缺什么。治水学复杂治理诊断的最小上手入口。">
+<meta name="author" content="宁凯峰 Ning Kaifeng">
+<link rel="describedby" type="text/plain" href="llms.txt">
+<link rel="canonical" href="https://zhishuixue.com/start.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 16px 64px;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#1a1a1a;background:#fff;max-width:720px}
+h1{font-size:1.5em;margin:28px 0 6px;line-height:1.35}
+h2{font-size:1.1em;margin:32px 0 10px;padding-bottom:6px;border-bottom:1px solid #e6e6e6}
+p.sub{color:#666;font-size:.9em;margin:0 0 4px}
+p.meta{color:#888;font-size:.82em;margin:0 0 22px}
+fieldset{border:1px solid #e6e6e6;border-radius:6px;padding:14px 16px 18px;margin:0 0 16px;background:#fdfdfd}
+legend{font-weight:600;padding:0 6px;font-size:.95em}
+label{display:block;margin:0 0 4px;font-size:.9em;color:#333}
+p.q{color:#7a7a7a;font-size:.84em;margin:0 0 7px}
+textarea{width:100%;padding:8px 10px;border:1px solid #d5d5d5;border-radius:4px;font:inherit;font-size:.92em;background:#fff;resize:vertical;min-height:54px;line-height:1.55}
+button{font:inherit;font-size:.92em;padding:9px 18px;border:1px solid #c9c9c9;background:#fff;border-radius:5px;cursor:pointer;margin:0 8px 8px 0}
+button.primary{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
+button.primary:hover{background:#333}
+.hint{color:#8a8a8a;font-size:.8em;margin:6px 0 0}
+#out{display:none;margin:20px 0 0;border:1px solid #e6e6e6;border-radius:6px;overflow:hidden}
+#out .head{padding:10px 16px;font-weight:600;font-size:.95em;background:#f4f4f4;border-bottom:1px solid #e6e6e6}
+#out .body{padding:14px 16px;font-size:.94em;line-height:1.75}
+#out .body b{color:#1a1a1a}
+#out.good .head{background:#eef5ee;border-color:#cfe3cf}
+#out.warn .head{background:#fdf7f1;border-color:#e0a878}
+#out .nxt{margin:12px 0 0;padding-top:12px;border-top:1px dashed #ddd;font-size:.9em}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid #eee;color:#8a8a8a;font-size:.8em;line-height:1.8}
+a{color:#1a4d8f}
+</style>
+</head>
+<body>
+
+<h1>这件事，现在能不能判</h1>
+<p class="sub">五分钟最小版 · 复杂治理诊断的入口</p>
+<p class="meta">宁凯峰 Ning Kaifeng · ORCID 0009-0001-4414-6058 ·
+完整版（八步，约四十分钟）<a href="worksheet.html">worksheet.html</a> ·
+判据 <a href="criteria.json">criteria.json</a> · <a href="index.html">返回主页</a></p>
+
+<p>完整工作表要四十分钟，多数人第一次来不会投入。这一页只做一件事：用三个问题，判断你手上的处境<strong>现在够不够判</strong>。</p>
+<p>能判，它告诉你怎么往下走；不能判，它告诉你缺哪一样——而缺的那一样，往往比判定本身更重要。</p>
+
+<fieldset>
+  <legend>① 这是谁的系统</legend>
+  <p class="q">一句话：谁在里面、边界大概在哪。别只写“某公司”“某行业”。</p>
+  <textarea id="q1" placeholder="例：某市地铁运营公司的设备维保体系，边界＝自有线路＋外包维保商，不含乘客。"></textarea>
+  <p class="hint">写不出“不含谁”，说明边界还没画。</p>
+</fieldset>
+
+<fieldset>
+  <legend>② 谁最怕它坏、又退不出去</legend>
+  <p class="q">承压者点名——具体到一类人或一个岗位，不要写“他们”“大家”。</p>
+  <textarea id="q2" placeholder="例：夜班检修工（规程要求双人签字，实际只有一人）。"></textarea>
+  <p class="hint">承压者 ≠ 既得利益者：前者承担变化后果、退不出；后者保有存量、可以防守。</p>
+  <label style="margin-top:8px;font-size:.88em"><input type="checkbox" id="proxy"> 我是替别人问的，不是我自己在这个系统里</label>
+</fieldset>
+
+<fieldset>
+  <legend>③ 你最想改的是什么，现在被什么挡着</legend>
+  <p class="q">把“想改的”和“挡着的”各说一句——这两句对不上，就是失配出现的地方。</p>
+  <textarea id="q3" placeholder="例：想改的是“双人签字必须真实”，挡着的是“夜班只有一个人，不补签就交不了班”。"></textarea>
+</fieldset>
+
+<button class="primary" onclick="judge()">看看现在能不能判</button>
+<button onclick="resetAll()">清空</button>
+<span class="hint" id="saveMsg"></span>
+
+<div id="out"><div class="head" id="outHead"></div><div class="body" id="outBody"></div></div>
+
+<footer>
+三条红线：① 不替系统定义存续单位；② 不给具体位置，只给定位原则；③ 不评对错，只判结构。<br>
+本页不产生判定结果，只判断“能不能判”。真正的判定在 <a href="worksheet.html">完整版工作表</a> 里做，输出须符合 <a href="dst-diagnosis.schema.json">dst-diagnosis.schema.json</a> v1.2。<br>
+内容以《通用结构语法·诊断工作表 v2.0》为准 · <a href="calibration.md">体系校准说明</a> · <a href="llms.txt">给 AI 的说明</a>
+</footer>
+
+<script>
+var KEY="dst_start_v1";
+
+function val(id){var e=document.getElementById(id);return e?e.value.trim():""}
+
+function judge(){
+  var a=val("q1"),b=val("q2"),c=val("q3"),proxy=document.getElementById("proxy").checked;
+  var o=document.getElementById("out"),h=document.getElementById("outHead"),t=document.getElementById("outBody");
+  var head,body,cls;
+
+  if(!a){
+    cls="warn"; head="现在判不了：缺边界";
+    body="<b>boundary-unconfirmed（边界未确认）</b><br>边界说不清，后面全是猜——同一件事画在三个不同边界里，会得出三个不同的结论，而且都“有道理”。<br><br>补法：把“谁在里面”写成名单，哪怕只有三个人；再写一句“不含谁”。写完回来重看。";
+  }else if(!b){
+    cls="warn"; head="现在判不了：缺承压者";
+    body="<b>bearer-unconfirmed（承压者未确认）</b><br>承压者没点名，判定就会变成替别人拍板——这在治水学里是不允许的。<br><br>补法：找出“承担变化后果、且退不出这个系统”的那一类人或岗位。注意：承压者不是既得利益者，后者可以防守、可以退出。<br><br>如果是<b>替别人问的</b>，先别往下判：把这个结果拿给承压者，问一句“这个范围你认不认”。";
+  }else if(!c){
+    cls="warn"; head="现在判不了：缺失配";
+    body="<b>还差一步：失配在哪</b><br>“想改的”和“挡着的”这两句，是整套诊断的入口。缺了它，只能得到一句泛泛的“系统有问题”。<br><br>补法：分别写一句——你想改什么；现在靠什么在维持（哪怕维持得很勉强）。两者对不上的地方，就是失配位置。";
+  }else{
+    cls="good"; head="可以往下走";
+    body="三样齐了：有边界、有承压者、有一处说得出的失配。<b>这不等于结论，只等于“够格开始判”</b>。"
+      +"<br><br>下一步选一个："
+      +"<div class='nxt'>"
+      +"<b>A · 要一个可校验的结果</b> → 走<a href='worksheet.html'>完整版工作表</a>（八步，约四十分钟），输出符合 dst-diagnosis.schema.json 的 JSON。"
+      +"<br><br><b>B · 只想让人看一眼结构对不对</b> → <a href='https://github.com/ningkaifeng/zhishuixue/issues/new?template=diagnosis-submission.md' target='_blank' rel='noopener'>提交一次真实用例</a>（可匿名/脱敏）。不会得到建议，也不会被评价决策好坏。"
+      +"</div>";
+    if(proxy){
+      body+="<div class='nxt' style='border-top-style:solid;color:#8c4a1a'>你是<b>替别人问</b>的：判定前先确认一件事——<b>这个边界，承压者认不认</b>。不认就先标 <code>judgeable:false</code>（boundary-unconfirmed），别硬判。硬填比不判更糟。</div>";
+    }
+  }
+
+  h.textContent=head; t.innerHTML=body;
+  o.className=cls; o.style.display="block";
+  o.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
+function resetAll(){
+  ["q1","q2","q3"].forEach(function(id){document.getElementById(id).value=""});
+  document.getElementById("proxy").checked=false;
+  document.getElementById("out").style.display="none";
+  try{localStorage.removeItem(KEY)}catch(e){}
+  document.getElementById("saveMsg").textContent="已清空";
+}
+
+function save(){
+  try{
+    localStorage.setItem(KEY,JSON.stringify({
+      q1:val("q1"),q2:val("q2"),q3:val("q3"),
+      proxy:document.getElementById("proxy").checked
+    }));
+  }catch(e){}
+}
+
+function restore(){
+  try{
+    var d=JSON.parse(localStorage.getItem(KEY)||"{}");
+    if(d.q1)document.getElementById("q1").value=d.q1;
+    if(d.q2)document.getElementById("q2").value=d.q2;
+    if(d.q3)document.getElementById("q3").value=d.q3;
+    if(d.proxy)document.getElementById("proxy").checked=true;
+    if(d.q1||d.q2||d.q3)document.getElementById("saveMsg").textContent="已恢复上次填写（存在本机，不上传）";
+  }catch(e){}
+}
+
+document.querySelectorAll("textarea,input").forEach(function(e){
+  e.addEventListener("input",save); e.addEventListener("change",save);
+});
+restore();
+</script>
+</body>
+</html>

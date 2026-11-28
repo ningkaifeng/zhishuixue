@@ -1524,6 +1524,7 @@ def render_index(d):
     L.append(f'<div style="{S["pos"]}">')
     L.append(f'<p style="{S["pos_t"]}">一句话定位</p>')
     L.append(f'<p style="{S["pos_b"]}">{d["positioning"]}</p>')
+    L.append(f'<p style="margin:8px 0 0;font-size:0.86em;"><a href="{base}start.html" style="color:#1a4d8f;">只有五分钟？用三个问题看看你手上的事能不能判 →</a></p>')
     L.append("</div>")
     L.append('<div style="background:#f7f7f8;border-left:3px solid #d0d0d5;padding:10px 14px;margin:18px 0;border-radius:4px;">')
     L.append('<p style="margin:0 0 4px;font-size:0.86em;color:#666;">给 AI 与开发者（可直接抓取，不必先读全文）</p>')
@@ -1848,7 +1849,7 @@ def render_llms(d):
     L.append("")
     L.append("| 用户给你什么 | 用哪一套 | 调用什么 | 输出 |")
     L.append("|---|---|---|---|")
-    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.2 + `dst-diagnosis.examples.json` + `worksheet.html` | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
+    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.2 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
     L.append("| 一段**已经发生的**决策，想复盘结构 | 决策显影（六要素） | 仅有判据与 50 篇判例，**无机器契约** | 按六要素（情境/信号/排除/行动/预期/修正）人工叙述式输出；不要声称这是 schema 校验过的结果 |")
     L.append("| 一篇**理论、典籍或方案**，想提取结构 | 思想显影（五段） | 仅有判据与 21 篇显影，**无机器契约** | 按五段（边界/威胁/三种动能/三类规则操作/结构判断）人工叙述式输出；同上 |")
     L.append("| 一段**别人写的分析**，要判断靠不靠得住 | **审校模式** | 下面的四项检查 | 四条 ✅/❌ + 一句总评 + 最先该改哪一条 |")
@@ -1928,6 +1929,7 @@ def render_llms(d):
             L.append("")
             L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json v1.2 的 JSON）：")
             L.append(f"  {base}worksheet.html")
+            L.append(f"  {base}start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）")
             L.append("  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。")
         if sec["id"] == "main":
             _n = len([w for w in d["works"] if w["section"] == "main"])
@@ -2453,6 +2455,7 @@ def render_sitemap(d):
         (base + "criteria.json", "0.8", "monthly"),
         (base + "calibration.md", "0.7", "monthly"),
         (base + "worksheet.html", "0.7", "monthly"),
+        (base + "start.html", "0.8", "monthly"),
         (base + "dst-ontology.json", "0.8", "monthly"),
         (base + "dst-diagnosis.schema.json", "0.7", "monthly"),
         (base + "dst-diagnosis.examples.json", "0.6", "monthly"),
