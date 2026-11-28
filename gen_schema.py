@@ -514,14 +514,27 @@ print("SystemDiagnosisOutput 字段:", len(system_output["properties"]))
 print("EventShadowingOutput 字段:", len(event_output["properties"]))
 print("additionalProperties 封死节点数:", json.dumps(doc["$defs"]).count('"additionalProperties": false'))
 
+# 负例（错误示范）单独存放，输出时并入 examples.json 的 antiExamples 键
+ANTI_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dst-diagnosis.anti-examples.json")
+_anti = None
+if os.path.exists(ANTI_PATH):
+    with open(ANTI_PATH, encoding="utf-8") as f:
+        _anti = json.load(f)
+
+_payload = {
+    "schema": "https://zhishuixue.com/dst-diagnosis.schema.json",
+    "note": ("few-shot 示例集：给 Agent 完整可照抄的样本。"
+             "多数 agent 不会执行 JSON Schema 校验，而是照抄示例；"
+             "因此示例比 schema 本身更决定它能不能被正确调用。"
+             "examples 是正例（含 example-2 演示 judgeable=false 的退出通道）；"
+             "antiExamples 是错误示范——正例教「长什么样」，负例教「边界在哪」，"
+             "模型最常见的失败不是不会填，而是该判不出时硬填、或漏掉结构性要件。"),
+    "license": "CC BY 4.0",
+    "examples": EXAMPLES,
+}
+if _anti:
+    _payload["antiExamples"] = _anti
+
 with open(EX_OUT, "w", encoding="utf-8") as f:
-    json.dump({
-        "schema": "https://zhishuixue.com/dst-diagnosis.schema.json",
-        "note": ("few-shot 示例集：给 Agent 一对完整的「输入→输出」。"
-                 "多数 agent 不会执行 JSON Schema 校验，而是照抄示例；"
-                 "因此示例比 schema 本身更决定它能不能被正确调用。"
-                 "example-2 专门演示 judgeable=false 的退出通道。"),
-        "license": "CC BY 4.0",
-        "examples": EXAMPLES,
-    }, f, ensure_ascii=False, indent=2)
+    json.dump(_payload, f, ensure_ascii=False, indent=2)
 print("已写出", EX_OUT, "(%d B)" % os.path.getsize(EX_OUT))

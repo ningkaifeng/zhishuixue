@@ -3,7 +3,7 @@
   "$id": "https://zhishuixue.com/dst-diagnosis.schema.json",
   "title": "治水学诊断接口契约",
   "version": "v1.2",
-  "generatedAt": "2026-11-20",
+  "generatedAt": "2026-11-28",
   "license": "CC BY 4.0",
   "maintainer": "宁凯峰（独立研究者）· ORCID 0009-0001-4414-6058",
   "description": "把治水学的两把尺定义成可被 Agent 调用的输入/输出契约：①系统诊断（五项判定，面向「仍在运行的真实系统」）；②事件显影（六要素，面向「已发生的决策事件」）。每一条字段与取值都取自知识库库存，并标注出处。",

@@ -1,6 +1,6 @@
 {
   "schema": "https://zhishuixue.com/dst-diagnosis.schema.json",
-  "note": "few-shot 示例集：给 Agent 一对完整的「输入→输出」。多数 agent 不会执行 JSON Schema 校验，而是照抄示例；因此示例比 schema 本身更决定它能不能被正确调用。example-2 专门演示 judgeable=false 的退出通道。",
+  "note": "few-shot 示例集：给 Agent 完整可照抄的样本。多数 agent 不会执行 JSON Schema 校验，而是照抄示例；因此示例比 schema 本身更决定它能不能被正确调用。examples 是正例（含 example-2 演示 judgeable=false 的退出通道）；antiExamples 是错误示范——正例教「长什么样」，负例教「边界在哪」，模型最常见的失败不是不会填，而是该判不出时硬填、或漏掉结构性要件。",
   "license": "CC BY 4.0",
   "examples": [
     {
@@ -215,5 +215,185 @@
         }
       }
     }
-  ]
+  ],
+  "antiExamples": {
+    "note": "三个错误示范。读到本节时，按 errors 逐条核对 wrongOutput 错在哪，**不要模仿 wrongOutput**。正例教「长什么样」，负例教「边界在哪」——模型最常见的失败不是不会填，而是该判不出时硬填、或漏掉结构性要件。",
+    "items": [
+      {
+        "name": "wrong-1-hard-fill-without-boundary-and-bearer",
+        "what": "边界只写「某互联网公司」，承压者全篇未点名，却给出了明确的状态判定",
+        "input": {
+          "system": "某互联网公司组织效率下降",
+          "boundary": "某互联网公司（2025–2026）",
+          "infoAvailable": [
+            "内部 OKR 调整记录（公开报道）",
+            "两轮组织架构调整公告"
+          ],
+          "infoUnavailable": [
+            "各业务线实际决策权归属",
+            "一线团队的实际工作负荷"
+          ],
+          "observations": [
+            "2025 年内两轮组织调整，口径均为「提效」",
+            "员工在公开平台的讨论集中在「流程变多、审批变长」"
+          ],
+          "asOf": "2026-11-28"
+        },
+        "wrongOutput": {
+          "judgeable": true,
+          "boundary": "某互联网公司（2025–2026）",
+          "judgment": "该公司已进入锁定态，流程持续自我加厚，可干预的杠杆点是审批环节",
+          "stateDiagnosis": {
+            "constraintMutability": "solidified",
+            "stateGeneration": "generating-strong",
+            "state": "locked-in"
+          },
+          "leveragePoint": {
+            "location": "审批环节",
+            "rationale": "每一次审批都是压力与规则的接触点"
+          },
+          "refutation": {
+            "ifWorse": "流程继续加厚 → collapse",
+            "ifBetter": "删除一半审批 → adaptive"
+          }
+        },
+        "errors": [
+          {
+            "field": "boundary",
+            "problem": "「某互联网公司」是主体名，不是边界。没有说清谁在系统内、谁在系统外、边界由谁确认。",
+            "why": "边界若由分析者单方面划定，同一现象画在三个边界里会得出三个都「有道理」的结论——这正是治水学要避免的。",
+            "shouldBe": "写明：系统内＝哪些团队与流程；系统外＝不含什么（如不含外包、不含已出售业务）；边界由谁确认。"
+          },
+          {
+            "field": "bearer（承压者）",
+            "problem": "全篇没有点名承压者，只有「员工」这一模糊指称。",
+            "why": "承压者未确认时下判定，等于替别人拍板，越过「不替当事人拍板」这条红线。",
+            "shouldBe": "点名到一类人或岗位（如「一线审批执行岗」），并说明其承担什么后果、为什么退不出。"
+          },
+          {
+            "field": "judgeable",
+            "problem": "边界未确认、承压者未确认，却输出 judgeable:true 并给出完整判定。",
+            "why": "这是最典型的硬填：形式完整，实质不可检验。硬填比不判更糟。",
+            "shouldBe": "judgeable:false，unjudgeableReason 写 [\"boundary-unconfirmed\",\"bearer-unconfirmed\"]；只给补法（去找承压者确认边界），不给 stateDiagnosis / leveragePoint / refutation。"
+          }
+        ],
+        "correctOutputNote": "应输出「判不出」：说明缺边界与承压者两项，给出补齐动作，不产生任何状态判定。"
+      },
+      {
+        "name": "wrong-2-structural-omission-and-category-error",
+        "what": "三类规则操作只填一项、另两项写「不适用」；并把「技术快、制度慢」直接等同于动力/规则——两处结构性错误",
+        "input": {
+          "system": "某制造业企业的数字化转型",
+          "boundary": "该企业自有产线的数字化改造（2024–2026）；系统内＝生产与 IT 部门，压力源＝订单碎片化；不含集团层面的资本安排",
+          "infoAvailable": [
+            "公开的改造投入与产线公告",
+            "行业报告中的同类改造周期"
+          ],
+          "infoUnavailable": [
+            "一线班组对改造的实际接受度"
+          ],
+          "observations": [
+            "2025 年上线 MES，2026 年推行排产算法",
+            "班组长反映「系统算的和实际能干的对不上」"
+          ],
+          "asOf": "2026-11-28"
+        },
+        "wrongOutput": {
+          "judgeable": true,
+          "boundary": "该企业自有产线的数字化改造（2024–2026）",
+          "judgment": "问题在于技术跑得快、制度追不上，杠杆点是补齐管理制度",
+          "operations": {
+            "sourceTransformation": "源头改造：已完成——MES 与排产算法上线",
+            "boundarySafeguarding": "不适用",
+            "consensusCohesion": "不适用"
+          },
+          "leveragePoint": {
+            "location": "管理制度",
+            "rationale": "技术是动力、制度是规则，规则滞后于动力"
+          }
+        },
+        "errors": [
+          {
+            "field": "operations",
+            "problem": "三类规则操作只填一项，另两项写「不适用」。",
+            "why": "治水学的基本要求是三种操作必须三样齐、各自给出当前状态；某一样显影不出，说明边界划错或显影漏了，不是「不适用」。",
+            "shouldBe": "三项分别给出：源头改造（是否作用于压力源）、底线守护（是否守住系统边界）、共识凝聚（主体间是否形成协同），各自写明「已发生／未发生／弱」及其证据。"
+          },
+          {
+            "field": "动力-规则的归位",
+            "problem": "把「技术」当作动力、「制度」当作规则，直接写成「技术快、制度慢」。",
+            "why": "动力层与规则层是逻辑位置，不是具体事物。技术、制度、思想都只是特定边界下占据某个位置的承载物；这样写会把本体论降格为「技术-制度协同」。",
+            "shouldBe": "写成「突破性动能的承载物（此处为 MES／算法）迭代快于稳定性动能的承载物（此处为排产规程）」——先指承载物，再谈快慢。"
+          },
+          {
+            "field": "leveragePoint",
+            "problem": "杠杆点写成「管理制度」这类领域名词，不是可指认的动作入口。",
+            "why": "杠杆点要能回答：谁在哪个节点上动一次，就能带动一片。写成「制度」等于没指认。",
+            "shouldBe": "指认到具体节点（如「排产算法上线前的班组确认环节」），并说明为何满足「高流量」与「少数行动者可单边改变」。"
+          }
+        ],
+        "correctOutputNote": "三类操作三样齐、承载物与逻辑位置分开写、杠杆点落到可指认的节点；若「一线接受度」这一关键信息不可得，另应在 infoAvailability 标注，必要时降为 judgeable:false（info-unavailable）。"
+      },
+      {
+        "name": "wrong-3-multi-state-and-missing-refutation",
+        "what": "状态同时写了两个（「锁定态或讳锁态」）；refutation 为空却把 validity.falsifiable 自评为 true",
+        "input": {
+          "system": "某城投平台的债务接续",
+          "boundary": "该平台 2025–2026 年的债务接续安排；系统内＝平台与主要授信行，压力源＝到期规模与现金流缺口；不含上级财政对平台的注资决策",
+          "infoAvailable": [
+            "公开评级报告与债券募集说明书",
+            "地方财政收支公开数据"
+          ],
+          "infoUnavailable": [
+            "各家银行的真实续贷意愿"
+          ],
+          "observations": [
+            "2025 年两笔到期债务均以「展期＋新增授信」方式接续",
+            "平台公开表态「不新增隐性债务」"
+          ],
+          "asOf": "2026-11-28"
+        },
+        "wrongOutput": {
+          "judgeable": true,
+          "boundary": "该平台 2025–2026 年的债务接续安排",
+          "judgment": "平台处在锁定态或讳锁态，取决于上级是否愿意先摆出缺口；杠杆点是展期谈判",
+          "stateDiagnosis": {
+            "constraintMutability": "solidified 或 evasive",
+            "stateGeneration": "generating-strong",
+            "state": "locked-in 或 evasive-lock-in"
+          },
+          "refutation": {
+            "ifWorse": "",
+            "ifBetter": ""
+          },
+          "validity": {
+            "chainTraceable": true,
+            "falsifiable": true,
+            "infoHonest": true
+          }
+        },
+        "errors": [
+          {
+            "field": "stateDiagnosis.state",
+            "problem": "写成「locked-in 或 evasive-lock-in」，把两种状态并列。",
+            "why": "state 是单选枚举，五态互斥。「判不出是哪一个」本身就是一个结论——它说明前置信息不足，应走 judgeable:false，而不是把两种状态都写上。",
+            "shouldBe": "二选一，并在 judgment 里说明依据；若确实无法区分，判 judgeable:false 并写清缺哪条区分依据（锁定＝调整能力已失；讳锁＝能力还在但公开动用会暴露已发生的损失）。"
+          },
+          {
+            "field": "refutation",
+            "problem": "ifWorse 与 ifBetter 均为空。",
+            "why": "judgeable:true 时 refutation 是必填项。没有证伪条件的判定不可检验，等于把判断变成信念。",
+            "shouldBe": "给出双向条件：恶化方向落到哪一态、好转方向落到哪一态，各写一句可观测的触发事件。"
+          },
+          {
+            "field": "validity.falsifiable",
+            "problem": "refutation 为空，却自评 falsifiable:true。",
+            "why": "validity 是自检项，不是表态项。自评 true 而实质为空，会让下游误以为这份输出可被检验。",
+            "shouldBe": "refutation 为空时应为 false，并回到上一条把证伪条件补齐；补不齐则整份降为 judgeable:false。"
+          }
+        ],
+        "correctOutputNote": "状态单选、refutation 双向且可观测、validity 如实自评；若无法区分锁定与讳锁，判不出也是合格输出。"
+      }
+    ]
+  }
 }
