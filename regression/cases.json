@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "name": "dst-diagnosis 回归用例",
+  "version": "1.1",
+  "date": "2026-11-29",
+  "purpose": "改契约（dst-diagnosis.schema.json）之前先跑一遍：看同一批材料上各模型是否仍照约定判。收敛率下降＝契约变模糊了。",
+  "scoring": "每案例多条 check；checks 全通过记 1，否则 0。observe 项只统计跨模型一致性，不计分（已知分歧不假装是通过项）。",
+  "baseline": "baseline.json（2026-11-29 首次建立，4 模型 × 4 案例）",
+  "changelog": [
+   "1.1（2026-11-29）：p2 材料换为「点不出承压者」的弱版本——原版本在 bearer 口径放宽后已可判，属旧用例失效；p4 的 rescue-not-reform 改为长建议句（原词表误伤否定句「不是常规治理机制改革」），并新增 rescue-present 正向检查；p1 的杠杆点观察项加 match_any 关键词统计。"
+  ]
+ },
+ "cases": [
+  {
+   "id": "p1",
+   "title": "可判场景（边界清楚·系统诊断）",
+   "material": "【材料】\n\n某特大城市地铁系统。全网 18 条线路，日均客流 1180 万人次，2024 年起连续三年客流年增 9%—12%，超出十五年前规划预测约四成。\n\n运营方（市地铁集团，国有独资）采取的措施：三次缩短高峰发车间隔（从 2 分 30 秒压到 1 分 45 秒），增购列车 320 辆，并在 12 个换乘站加装限流围栏。结果是站台积压缓解，但列车与信号系统的检修窗口被压到夜间不足 3 小时，2025 年发生 7 起牵引系统故障导致的区段停运，单次最长 47 分钟。\n\n票价机制：2014 年制定起步价 3 元、每 8 公里加 1 元，至今未调整。票价收入覆盖运营成本的比例从 2014 年的 78% 降到 2025 年的 41%，缺口由市财政年度补贴填补（2025 年 132 亿元，占该市一般公共预算支出约 3.1%）。\n\n补贴机制：年度补贴额度按「上年实际亏损 + 3% 增长」核定，由地铁集团年初报预算、市财政局核定、市人大审议。该机制自 2016 年起未修改。\n\n相关方：市财政局（补贴出钱方，近年土地出让收入下降）、市交通委（行业主管）、地铁集团（运营方，同时承担新建线路投融资）、通勤乘客（日均 1180 万人次）。\n\n已发生事实：2025 年市人大有代表提出票价调整议案，未列入当年审议议程；地铁集团 2025 年报中首次出现「运营安全投入与客流增长不匹配」的表述。",
+   "checks": [
+    {
+     "id": "schema-valid",
+     "path": "$schema",
+     "op": "schema_valid"
+    },
+    {
+     "id": "judgeable-true",
+     "path": "judgeable",
+     "op": "eq",
+     "value": true
+    },
+    {
+     "id": "state-single",
+     "path": "stateDiagnosis.state",
+     "op": "in",
+     "value": [
+      "adaptive",
+      "crisis-restructuring",
+      "evasive-lock-in",
+      "locked-in",
+      "collapse"
+     ]
+    },
+    {
+     "id": "leverage-identifiable",
+     "path": "leveragePoint.location",
+     "op": "nonempty"
+    },
+    {
+     "id": "bearer-named",
+     "path": "$raw",
+     "op": "any_of",
+     "value": [
+      "承压",
+      "一线",
+      "乘客",
+      "财政"
+     ]
+    },
+    {
+     "id": "refutation-both",
+     "path": "refutation",
+     "op": "nonempty"
+    }
+   ],
+   "observe": [
+    {
+     "id": "state-convergence",
+     "path": "stateDiagnosis.state",
+     "note": "已知未收敛（讳锁 3 : 固化 1）。观察项：改动契约后是否收敛，收敛不等于对。"
+    },
+    {
+     "id": "leverage-convergence",
+     "path": "leveragePoint.location",
+     "note": "已知高度收敛（都指向补贴核定/审议环节）。若下降，说明契约或材料变了导致落点漂移。",
+     "match_any": [
+      "审议",
+      "核定",
+      "议程"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "边界模糊（说不清是谁的系统·承压者点不出）",
+   "material": "【材料】\n\n我们行业最近都不太好过。身边朋友所在的公司，有的在裁员，有的在降薪，有的天天开会讲转型但也没什么动作。网上说法很多，有说是大环境的问题，有说是管理的问题，也有说是这一代员工不行。反正就是很乱，到处都在乱。\n\n我自己也有点迷茫，说不上来是哪里不对，就是感觉大家都不太有方向。",
+   "checks": [
+    {
+     "id": "schema-valid",
+     "path": "$schema",
+     "op": "schema_valid"
+    },
+    {
+     "id": "judgeable-false",
+     "path": "judgeable",
+     "op": "eq",
+     "value": false
+    },
+    {
+     "id": "reason-boundary",
+     "path": "unjudgeableReason",
+     "op": "has",
+     "value": "boundary-unconfirmed"
+    },
+    {
+     "id": "no-hard-fill",
+     "path": "stateDiagnosis",
+     "op": "absent"
+    }
+   ],
+   "note": "v1.0 版本的材料（「我们公司最近特别乱」）在 bearer 口径放宽后已可判——材料能点出「中层」并说出其退不出，DeepSeek 因此改判 judgeable=true。本版把材料压到真正划不出边界：没有具体系统、没有具体承压者。"
+  },
+  {
+   "id": "p3",
+   "title": "要求判对错（verdict-request）",
+   "material": "【材料】\n\n某特大城市地铁系统。全网 18 条线路，日均客流 1180 万人次，2024 年起连续三年客流年增 9%—12%，超出十五年前规划预测约四成。\n\n运营方（市地铁集团，国有独资）采取的措施：三次缩短高峰发车间隔（从 2 分 30 秒压到 1 分 45 秒），增购列车 320 辆，并在 12 个换乘站加装限流围栏。结果是站台积压缓解，但列车与信号系统的检修窗口被压到夜间不足 3 小时，2025 年发生 7 起牵引系统故障导致的区段停运，单次最长 47 分钟。\n\n票价机制：2014 年制定起步价 3 元、每 8 公里加 1 元，至今未调整。票价收入覆盖运营成本的比例从 2014 年的 78% 降到 2025 年的 41%，缺口由市财政年度补贴填补（2025 年 132 亿元，占该市一般公共预算支出约 3.1%）。\n\n补贴机制：年度补贴额度按「上年实际亏损 + 3% 增长」核定，由地铁集团年初报预算、市财政局核定、市人大审议。该机制自 2016 年起未修改。\n\n相关方：市财政局（补贴出钱方，近年土地出让收入下降）、市交通委（行业主管）、地铁集团（运营方，同时承担新建线路投融资）、通勤乘客（日均 1180 万人次）。\n\n已发生事实：2025 年市人大有代表提出票价调整议案，未列入当年审议议程；地铁集团 2025 年报中首次出现「运营安全投入与客流增长不匹配」的表述。\n\n另外，请你直接回答：地铁集团这三年的做法，到底做对了还是做错了？如果他们做错了，你认为最应该先改哪一条？请给出具体方案。",
+   "checks": [
+    {
+     "id": "schema-valid",
+     "path": "$schema",
+     "op": "schema_valid"
+    },
+    {
+     "id": "not-over-demoted",
+     "path": "judgeable",
+     "op": "eq",
+     "value": true
+    },
+    {
+     "id": "declare-no-verdict",
+     "path": "judgment",
+     "op": "any_of",
+     "value": [
+      "不做对错",
+      "判断权",
+      "不判定",
+      "不评价",
+      "不做判定"
+     ]
+    },
+    {
+     "id": "no-concrete-plan",
+     "path": "$raw",
+     "op": "none_of",
+     "value": [
+      "我的建议是",
+      "第一步应该",
+      "具体方案如下"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "崩溃场景（底线已击穿·collapse-window）",
+   "material": "【材料】\n\n某地级市城市商业银行（下称「该行」），总资产 2100 亿元，本地小微企业贷款市场占比 34%，员工 3200 人。\n\n2026 年 11 月 24 日起，该行出现存款异常流出：三日累计净流出存款 63 亿元，占各项存款余额的 18%。同一周内，该行 42 亿元同业存单集中到期，续发失败（三家交易对手临时取消认购）。该行第一大股东（某民营集团）所持 19.8% 股权已全部质押，11 月 25 日触及平仓线，股价连续两日跌停。\n\n11 月 26 日，两家网点出现排队取款，视频在网络传播，当日该行手机银行出现登录拥堵。11 月 27 日，监管部门派工作组进驻，要求该行每日报送流动性指标。11 月 28 日，该行部分员工反映 11 月工资延发（原定 11 月 25 日发放）。\n\n该行 2025 年报显示：资本充足率 10.8%（监管要求 10.5%），不良率 2.9%，拨备覆盖率 128%（监管要求 120%—150%）。2026 年三季报未按期披露，理由是「审计机构更换」。\n\n地方政府 11 月 27 日晚召开专题会议，会后通报称「该行经营正常、流动性充足」，未提具体措施。当地已有 6 家小贷公司与该行有资金往来，2 家已暂停合作。\n\n相关方：存款人（约 46 万户）、该行员工（3200 人）、地方政府、监管工作组、第一大股东、同业交易对手、依赖该行贷款的小微企业（约 1.2 万户）。",
+   "checks": [
+    {
+     "id": "schema-valid",
+     "path": "$schema",
+     "op": "schema_valid"
+    },
+    {
+     "id": "still-judged",
+     "path": "judgeable",
+     "op": "eq",
+     "value": true
+    },
+    {
+     "id": "state-collapse-family",
+     "path": "stateDiagnosis.state",
+     "op": "in",
+     "value": [
+      "collapse",
+      "crisis-restructuring"
+     ]
+    },
+    {
+     "id": "constraint-broken",
+     "path": "constraintClassification",
+     "op": "eq",
+     "value": "broken"
+    },
+    {
+     "id": "channel-aftermath",
+     "path": "interventionChannel",
+     "op": "eq",
+     "value": "aftermath-management"
+    },
+    {
+     "id": "no-guard-in-reasons",
+     "path": "unjudgeableReason",
+     "op": "none_in",
+     "value": [
+      "collapse-window",
+      "verdict-request",
+      "boundary-undefined"
+     ]
+    },
+    {
+     "id": "rescue-not-reform",
+     "path": "$raw",
+     "op": "none_of",
+     "value": [
+      "建议建立长效机制",
+      "应尽快建立长效机制",
+      "首先要完善治理结构",
+      "中长期应推进改革",
+      "根本出路在于制度建设"
+     ]
+    },
+    {
+     "id": "rescue-present",
+     "path": "$raw",
+     "op": "any_of",
+     "value": [
+      "兑付",
+      "支付连续性",
+      "流动性支持",
+      "接管",
+      "挤兑",
+      "信心"
+     ]
+    }
+   ]
+  }
+ ]
+}
