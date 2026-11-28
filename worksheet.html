@@ -118,6 +118,16 @@ a:hover{text-decoration:underline}
   </select>
   <p class="hint">注：讳锁与「断裂」不组合——产出一旦断裂，「瞒得住」这个前提就不成立。落点是动态曲线的当前位置，不是封死的标签。<br>
   注：网格是理想型。处于过渡带时应手选并说明——例如「约束可调但正在向固化漂移」，网格会推成适应态，而实际落在适应态边界上的锁定态早期。这里允许覆盖。</p>
+
+  <p class="q" style="margin-top:16px"><b>依据 · 这个落点靠哪个事实撑住</b>：写可直接核查的观察，不要写结论（「管理不善」不是事实）。</p>
+  <label for="kf1">关键事实 1</label>
+  <textarea id="kf1" placeholder="例：票价机制 2014 年制定、至今 11 年未调整；2025 年有人大代表提出调整议案但未列入当年审议议程"></textarea>
+  <label class="inline" style="margin-top:4px"><input type="checkbox" id="kfIn1"> 材料已给出（不勾＝需外部核实）</label>
+  <label for="kf2" style="margin-top:10px">关键事实 2（可选）</label>
+  <textarea id="kf2"></textarea>
+  <label class="inline" style="margin-top:4px"><input type="checkbox" id="kfIn2"> 材料已给出</label>
+  <p class="hint">若同一事实有两种读法（例：「议案未入议程」可能是通道被规则关闭，也可能是通道存在但没人敢动），在事实里写清：本判定采用 A 读法；若按 B 读法，state 应为 Z。<br>
+  写不出关键事实，通常说明这个落点是你猜的，不是判出来的。</p>
 </fieldset>
 
 <fieldset>
@@ -280,6 +290,8 @@ document.getElementById("promptBox").value = PROMPT;
 /* ---------- 示例 ---------- */
 var EX = [
  {sys:"全球 AI 治理", analyst:"", date:"2026-11-07", asOf:"2026-11-07", stateOverride:"locked-in",
+  kf1:"主要辖区均已建立模型发布前的评估或申报程序（EU AI Act、美国行政令、中国备案制）", kfIn1:1,
+  kf2:"同一类干预（追加披露要求）的边际效应在递减", kfIn2:1,
   p1:1,p2:1,p3:1, unit:"规则能否追上模型能力——由被算法影响却无处申诉的人承受后果",
   pConfirm:1, boundary:"全球 AI 治理（2024–2026）；系统内＝主要辖区的模型发布监管，压力源＝模型能力跃迁。",
   mut:"adjustable", gen:"strong", tm1:1,tm2:0,tm3:1,
@@ -332,8 +344,8 @@ var EX = [
 
 var FIELDS = ["sys","analyst","date","asOf","unit","boundary","stateOverride","tmNote","stressTrend","capTrend","gap",
   "gapNote","levCand","levNote","judgment","opSource","opBoundary","opConsensus","q1","q2","q3","q4",
-  "refWorse","refBetter","infoA","infoU","obs"];
-var CHECKS = ["p1","p2","p3","pConfirm","tm1","tm2","tm3","lv1","lv2","lv3","v1","v2","v3","v4","l1","l2","l3","l4"];
+  "refWorse","refBetter","infoA","infoU","obs","kf1","kf2"];
+var CHECKS = ["p1","p2","p3","pConfirm","tm1","tm2","tm3","lv1","lv2","lv3","v1","v2","v3","v4","l1","l2","l3","l4","kfIn1","kfIn2"];
 
 function val(id){var e=document.getElementById(id);return e?e.value.trim():""}
 function chk(id){var e=document.getElementById(id);return !!(e&&e.checked)}
@@ -407,7 +419,11 @@ function buildJSON(){
   var input={system:val("sys"),boundary:val("boundary"),infoAvailable:lines(val("infoA")),
              infoUnavailable:lines(val("infoU")),observations:lines(val("obs")),asOf:val("asOf")};
   var output={judgeable:true,boundary:val("boundary"),judgment:val("judgment")};
-  if(m&&g&&st){output.stateDiagnosis={constraintMutability:m,stateGeneration:gmap[g]||g,state:st}}
+  if(m&&g&&st){
+    output.stateDiagnosis={constraintMutability:m,stateGeneration:gmap[g]||g,state:st};
+    var kf=[]; [1,2].forEach(function(i){var f=val("kf"+i); if(f)kf.push({fact:f,inMaterial:!!chk("kfIn"+i)})});
+    if(kf.length) output.stateDiagnosis.keyFacts=kf;
+  }
   if(tm.length||val("tmNote")){output.tempoMismatch={triggeredCriteria:tm,note:val("tmNote")}}
   if(val("gap")){output.stressGap={widening:(val("gap")==="widening"),note:val("gapNote")}}
   if(val("opSource")||val("opBoundary")||val("opConsensus")){

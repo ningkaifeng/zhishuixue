@@ -234,6 +234,13 @@ def main():
     summary(res, cases)
 
     if a.baseline:
+        bad = [k for k, v in res['results'].items() if any(r.get('error') for r in v['runs'])]
+        if bad:
+            print(f'\n⛔ 拒绝写入基线：{len(bad)} 组存在 API 错误（失败不等于判分 0）')
+            for k in bad[:8]:
+                print(f'   {k}: {res["results"][k]["runs"][0].get("error","")[:90]}')
+            print('   修好接口后重跑 --baseline。')
+            return
         slim = {'run_at': res['run_at'], 'schema_sha': res['schema_sha'], 'repeat': res['repeat'],
                 'note': '只存分数与失败项，不存原始输出（原始输出见 out/latest.json，不入库）。',
                 'results': {k: {'score': v['score'],
@@ -264,7 +271,11 @@ def summary(res, cases):
         row = f"{c['id']:6s}"
         for m in MODELS:
             r = res['results'].get(f"{c['id']}:{m}")
-            row += f"{(str(r['score']) if r else '-'):>14s}"
+            if r and any(x.get('error') for x in r.get('runs', [])):
+                cell = 'ERR'
+            else:
+                cell = str(r['score']) if r else '-'
+            row += f"{cell:>14s}"
         print(row)
     print('\n== 观察项（不计分）==')
     for c in cases['cases']:
