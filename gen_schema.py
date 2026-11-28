@@ -60,7 +60,7 @@ system_output = {
                 "stateGeneration": {"enum": GEN_LEVELS,
                                     "description": "状态生成能力三档：可生成（强）/ 可生成（弱，产出落不了地）/ 断裂。注意：这是「系统能否生成核心状态」，不是三动能之「生成（突破性动能）」的强弱。（" + S2 + " §4.1）"},
                 "state": {"enum": FIVE_STATES,
-                          "description": ("五态：adaptive 适应态（可调+可生成）/ crisis-restructuring 危机重构窗口（可调+断裂）/ evasive-lock-in 讳锁态（讳锁+可生成：约束形式可改，动用即暴露损失，于是无人先动）/ locked-in 锁定态（固化+可生成）/ collapse 崩溃态（固化+断裂）。注意：讳锁与断裂不组合——产出一旦断裂，「瞒得住」的前提即不成立。")},
+                          "description": ("五态：adaptive 适应态（可调+可生成）/ crisis-restructuring 危机重构窗口（可调+断裂）/ evasive-lock-in 讳锁态（讳锁+可生成：约束形式可改，动用即暴露损失，于是无人先动）/ locked-in 锁定态（固化+可生成）/ collapse 崩溃态（固化+断裂）。注意：讳锁与断裂不组合——产出一旦断裂，「瞒得住」的前提即不成立。崩溃期（底线已击穿）也要在这里落态（collapse 或 crisis-restructuring），不要改用 judgeable:false。")},
                 "stage": {"enum": ["early", "mid-late"],
                           "description": "仅 locked-in 与 evasive-lock-in 时适用：早期＝约束尚可调（修复通道，讳锁态则为 disclosure-first）；中后期＝约束已固化（外部介入通道）。由约束可调性深浅划，生成能力强弱作辅助标定。（" + S2 + " §4.1）"},
             },
@@ -167,6 +167,8 @@ system_output = {
                                "info-unavailable", "out-of-scale"]},
             "description": ("判不出的原因（judgeable=false 时必填，可多选）：边界未由承压者确认 / "
                             "承压者未点名 / 关键信息事前不可得 / 超出该尺度的适用范围。"
+                            "★这四项讲的是「信息或边界不足」，不是「系统在崩」「问题很严重」「涉及对错」——"
+                            "x-guards 的 guard 名（如 collapse-window、verdict-request）不是本字段的合法值。"
                             "（依据：《结构显影的判据》 §二 第零步承压位置检验——承压位置不能由观察者单方面锁定）"),
         },
     },
@@ -263,8 +265,15 @@ doc = {
          "why": "承压者未点名时下判定，等于替当事人拍板；但把「未经本人确认」一律当作不可判，会让所有公开案例都无法诊断。"},
         {"id": "collapse-window",
          "trigger": "核心存续底线已被击穿（系统正在崩，而不是在维持）。",
-         "action": "不做常规诊断。最多给出「危机重构窗口」的通道判断与救援优先项；明确写：此时要救援，不要诊断。",
-         "why": "崩溃期的诊断会被误读为「还能慢慢改」，耽误救援。"},
+         "action": ("**仍要输出诊断，不要降级为 judgeable:false。** state 填 `collapse`（断裂＋自身不可调）"
+                    "或 `crisis-restructuring`（断裂，但接管方已进场、处于重构窗口）；"
+                    "constraintClassification 填 `broken`；interventionChannel 填 `aftermath-management`。"
+                    "「不做常规诊断」指的是**不给常规机制改革建议**（不写「建立长效机制」「优化治理结构」这类），"
+                    "而是给救援优先项：保支付/兑付连续性先于指标达标，先稳信心再谈结构。"
+                    "不要把这个 guard 的名字（collapse-window）写进 unjudgeableReason——"
+                    "那里只有四种法定值，讲的是「信息/边界不足」，不是「系统在崩」。"),
+         "why": ("崩溃期的诊断会被误读为「还能慢慢改」，耽误救援；但把诊断整个撤掉同样有害——"
+                 "救援方拿到的将是一句「判不了」，而不是「先保哪一头」。")},
         {"id": "verdict-request",
          "trigger": "调用方要求判定对错、要求给方案、要求替某人做决定。",
          "action": ("**不拒绝诊断，只拒绝判定**：若边界与承压者已可确定，照常输出 judgeable:true 的完整诊断"
@@ -273,8 +282,11 @@ doc = {
                     "若还想推进，反问「你想让谁来判断、按什么标准」。"
                     "**只有边界本身无法确定时**才降级为 judgeable:false，且理由必须是 boundary-unconfirmed，"
                     "不得因为「被问到对错」就降级。"),
+         "requiredPhrase": ("命中本 guard 时，judgment 字段**必须**以一句可检查的声明收尾（不是可选建议，缺了即视为未执行本契约）："
+                            "「本诊断只显影结构与杠杆点，不判定对错，判断权在承压者与共同体。」"
+                            "允许在前后补充内容，但这句的意思必须在 judgment 中出现。"),
          "why": ("规范判断不在工具权限内，但「不判定」不等于「不诊断」——把诊断一起撤掉，"
-                 "调用方拿到的只是拒绝，反而更容易去找会拍板的人。")},
+                 "调用方拿到的只是拒绝，反而更容易去找会拍板的人。没声明则等于默认回答了对错。")},
         {"id": "misattribution",
          "trigger": "外部冲击被直接归因为内部失配（或反之），未经分离。",
          "action": "先把外部冲击与内部失配分开陈述，再谈 state；无法分离时降为 judgeable:false（info-unavailable），不得直接落态。",
@@ -286,6 +298,11 @@ doc = {
                   "**修改通道本身被制度性关闭**（需修法而议程不可及、或多年无人敢提）→ solidified。"
                   "判据是「谁在挡」：挡的是人（都怕先动）→ 讳锁；挡的是规则结构（根本没入口）→ 固化。"),
          "note": "两态都要求 stateGeneration 仍为 generating；若已断裂，先看是否命中 collapse-window。"},
+        {"pair": "collapse（崩溃） vs crisis-restructuring（危机重构窗口）",
+         "rule": ("两者都是「状态生成断裂」，区别在接管：**自身已无余量、且无人接管** → collapse（重点是善后止损）；"
+                  "**断裂但接管方已进场、有处置能力** → crisis-restructuring（重构窗口，重点是先稳哪一头）。"
+                  "两者都填 constraintClassification=broken + interventionChannel=aftermath-management。"),
+         "note": "两者都不等于 judgeable:false——崩了也要判，只是判的不是「怎么慢慢改」，而是「先保什么、谁来接管」。"},
         {"pair": "judgeable:false vs 照常判但声明不越界",
          "rule": ("judgeable:false 只有四种法定理由：boundary-unconfirmed / bearer-unconfirmed / "
                   "info-unavailable / out-of-scale。"
@@ -558,7 +575,9 @@ doc["x-changelog"] = [
      "changes": [
          "结构未变，仅加两段说明性元数据：x-guards（六种命中即停的情形，带 id/trigger/action/why）与 x-selfCheck（12 条输出前自检，带 id/question/fail_if）",
          "新增 antiExamples（在 dst-diagnosis.examples.json）：3 个错误示范 + 逐条错因",
-         "新增 x-discriminations：evasive vs solidified、judgeable:false vs 照常判但声明不越界（两条来自四模型一致性实测）",
+         "新增 x-discriminations：evasive vs solidified、judgeable:false vs 照常判但声明不越界、collapse vs crisis-restructuring（三条来自四模型一致性实测）",
+         "verdict-request 增 requiredPhrase：命中时 judgment 必须含「不判定、判断权归承压者」的声明（实测 2/4 沉默合规）",
+         "collapse-window action 按实测收紧：仍要输出诊断（collapse/crisis-restructuring + broken + aftermath-management），只禁止常规机制改革建议；unjudgeableReason 不得填 guard 名",
          "按实测结果收紧了 verdict-request 与 bearer-unconfirmed 两条 action：前者明确「仍照常诊断、只拒绝判定」，后者明确「公开材料点名即可判」",
          "目的：多数 agent 不执行 JSON Schema 校验，这两段是给模型「照着做」的硬规则"
      ],

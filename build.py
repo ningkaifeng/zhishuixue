@@ -1443,6 +1443,149 @@ def card_html(w):
     )
 
 
+def _md_to_html(md):
+    """极简 markdown → html：标题/表格/列表/引用/分隔线/粗斜体/行内代码/代码块。够 evidence.md 用。"""
+    import html as _h
+    import re as _re
+
+    def inline(t):
+        t = _h.escape(t, quote=False)
+        t = _re.sub(r"`([^`]+)`", r'<code style="background:#eef1f5;padding:1px 5px;border-radius:4px;font-size:0.9em;">\1</code>', t)
+        t = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        t = _re.sub(r"(?<![*\w])\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
+        t = _re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" style="color:#0066cc;">\1</a>', t)
+        return t
+
+    lines = md.split("\n")
+    out, i, n = [], 0, len(lines)
+    while i < n:
+        ln = lines[i]
+        st = ln.strip()
+
+        if st.startswith("```"):                          # 代码块
+            i += 1
+            buf = []
+            while i < n and not lines[i].strip().startswith("```"):
+                buf.append(_h.escape(lines[i], quote=False))
+                i += 1
+            i += 1
+            out.append('<pre style="background:#f6f8fa;padding:14px;border-radius:8px;overflow-x:auto;font-size:0.86em;line-height:1.6;"><code>'
+                       + "\n".join(buf) + '</code></pre>')
+            continue
+
+        if st.startswith("|") and i + 1 < n and _re.match(r"^\|[\s:\-|]+\|?$", lines[i + 1].strip()):
+            head = [c.strip() for c in st.strip("|").split("|")]
+            i += 2
+            rows = []
+            while i < n and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            th = "".join(f'<th style="border-bottom:2px solid #dde3ea;padding:8px 10px;text-align:left;'
+                         f'font-size:0.9em;color:#1a4d8f;white-space:nowrap;">{inline(c)}</th>' for c in head)
+            trs = []
+            for r in rows:
+                tds = "".join(f'<td style="border-bottom:1px solid #eef1f5;padding:8px 10px;'
+                              f'vertical-align:top;">{inline(c)}</td>' for c in r)
+                trs.append(f"<tr>{tds}</tr>")
+            out.append('<div style="overflow-x:auto;margin:16px 0;"><table style="border-collapse:collapse;'
+                       'width:100%;font-size:0.92em;">'
+                       f"<thead><tr>{th}</tr></thead><tbody>{''.join(trs)}</tbody></table></div>")
+            continue
+
+        if st.startswith("### "):
+            out.append(f'<h3 style="font-size:1.05em;margin:24px 0 6px;color:#1a4d8f;">{inline(st[4:])}</h3>')
+            i += 1
+            continue
+        if st.startswith("## "):
+            out.append(f'<h2 style="font-size:1.35em;border-bottom:1px solid #ddd;padding-bottom:6px;'
+                       f'margin:36px 0 12px;">{inline(st[3:])}</h2>')
+            i += 1
+            continue
+        if st.startswith("# "):
+            out.append(f'<h1 style="font-size:2em;margin-bottom:0.15em;">{inline(st[2:])}</h1>')
+            i += 1
+            continue
+
+        if st == "---":
+            out.append('<hr style="border:0;border-top:1px solid #ddd;margin:28px 0;">')
+            i += 1
+            continue
+
+        if st.startswith("> "):                            # 引用
+            buf = []
+            while i < n and lines[i].strip().startswith(">"):
+                buf.append(inline(lines[i].strip().lstrip(">").strip()))
+                i += 1
+            out.append('<blockquote style="margin:16px 0;padding:12px 18px;background:#f7f9fc;'
+                       'border-left:3px solid #b8c9dd;color:#444;">' + "<br>".join(buf) + "</blockquote>")
+            continue
+
+        if _re.match(r"^-\s+", st):                        # 无序列表
+            buf = []
+            while i < n and _re.match(r"^-\s+", lines[i].strip()):
+                buf.append(inline(_re.sub(r"^-\s+", "", lines[i].strip())))
+                i += 1
+            out.append('<ul style="margin:12px 0 12px 22px;padding:0;list-style:disc;">'
+                       + "".join(f'<li style="margin:4px 0;">{x}</li>' for x in buf) + "</ul>")
+            continue
+
+        if _re.match(r"^\d+\.\s+", st):                    # 有序列表
+            buf = []
+            while i < n and _re.match(r"^\d+\.\s+", lines[i].strip()):
+                buf.append(inline(_re.sub(r"^\d+\.\s+", "", lines[i].strip())))
+                i += 1
+            out.append('<ol style="margin:12px 0 12px 22px;padding:0;list-style:decimal;">'
+                       + "".join(f'<li style="margin:4px 0;">{x}</li>' for x in buf) + "</ol>")
+            continue
+
+        if not st:
+            i += 1
+            continue
+
+        out.append(f'<p style="margin:12px 0;">{inline(st)}</p>')
+        i += 1
+    return "\n".join(out)
+
+
+def render_evidence(d):
+    import html as _h
+    src = os.path.join(DIST, "evidence.md")
+    if os.path.exists(src):
+        with open(src, encoding="utf-8") as _f:
+            md = _f.read()
+    else:
+        md = "# 诊断契约的多模型实测\n\n（源文件 evidence.md 缺失）"
+    body = _md_to_html(md)
+    base = d["site"]["base_url"]
+    p = d["person"]
+    L = []
+    L.append('<!DOCTYPE html>')
+    L.append('<html lang="zh-CN">')
+    L.append('<head>')
+    L.append('<meta charset="UTF-8">')
+    L.append('<meta name="viewport" content="width=device-width, initial-scale=1.0">')
+    L.append('<title>诊断契约的多模型实测 | 治水学 DST</title>')
+    L.append('<meta name="description" content="一份关于「判断能不能被别的模型照着执行」的实验记录，含失败：4 家模型、4 个场景、三轮迭代、30 次调用。">')
+    L.append(f'<link rel="canonical" href="{base}evidence.html">')
+    L.append(f'<link rel="describedby" type="text/plain" href="{base}llms.txt">')
+    L.append(f'<style>{S["body"]}\ncode{{font-family:ui-monospace,Menlo,Consolas,monospace;}}</style>')
+    L.append('</head>')
+    L.append('<body>')
+    L.append(f'<div style="{S["wrap"]}">')
+    L.append(f'<p style="font-size:0.9em;margin-bottom:20px;"><a href="{base}" style="{S["link"]}">← 治水学 DST</a></p>')
+    L.append(body)
+    L.append(f'<hr style="{S["foot_hr"]}">')
+    L.append(f'<p style="{S["foot"]}">'
+             f'<a href="{base}" style="{S["link"]}">治水学 DST</a> · '
+             f'<a href="{base}calibration.md" style="{S["link"]}">校准说明</a> · '
+             f'<a href="{base}dst-diagnosis.schema.json" style="{S["link"]}">诊断契约</a> · '
+             f'<a href="{base}llms.txt" style="{S["link"]}">llms.txt</a></p>')
+    L.append('</div>')
+    L.append('</body>')
+    L.append('</html>')
+    return "\n".join(L)
+
+
 def render_index(d):
     site, p, base = d["site"], d["person"], d["site"]["base_url"]
     person_ld = {
@@ -1533,7 +1676,8 @@ def render_index(d):
              f' ＋ 完整示例 <a href="{base}dst-diagnosis.examples.json" style="color:#1a4d8f;">dst-diagnosis.examples.json</a>'
              f' ｜ 判据 <a href="{base}criteria.json" style="color:#1a4d8f;">criteria.json</a>'
              f' ｜ 整站机器索引 <a href="{base}llms.txt" style="color:#1a4d8f;">llms.txt</a>'
-             f' ｜ 网页版工作表 <a href="{base}worksheet.html" style="color:#1a4d8f;">worksheet.html</a></p>')
+             f' ｜ 网页版工作表 <a href="{base}worksheet.html" style="color:#1a4d8f;">worksheet.html</a>'
+             f' ｜ 实测记录 <a href="{base}evidence.html" style="color:#1a4d8f;">evidence.html</a></p>')
     L.append('</div>')
     for sec in d["sections"]:
         L.append(f'<h2 style="{S["h2"]}">{sec["heading"]}</h2>')
@@ -1946,6 +2090,7 @@ def render_llms(d):
     L.append("- 已撤回：「元理论」作为已完成身份 / 「存续优先」是存在论事实 / 「存续」是第一哲学问题 / 「每个核心命题都可被证伪」（改称「失效边界」）。")
     L.append("- 失效边界三判据（F1 模式断裂 / F2 功能损害累积 / F3 语法失效）见 criteria.json 的 failure_boundaries 段。")
     L.append(f"- 要点页：{base}calibration.md")
+    L.append(f"- **实测记录**：{base}evidence.html —— 诊断契约在 4 家模型 × 4 个场景上的实测，含收敛率、失败项与据此改动的五处条款。用途：想知道「这套判断换个人/换个模型还能不能照做」，先看这里；也用于声明本契约仍有的缺口。")
     L.append("")
     L.append("## AI 问答摘要（Q&A，可直接引用作答）")
     L.append("")
@@ -2454,6 +2599,7 @@ def render_sitemap(d):
         (base + "service.json", "0.7", "monthly"),
         (base + "criteria.json", "0.8", "monthly"),
         (base + "calibration.md", "0.7", "monthly"),
+        (base + "evidence.html", "0.7", "monthly"),
         (base + "worksheet.html", "0.7", "monthly"),
         (base + "start.html", "0.8", "monthly"),
         (base + "dst-ontology.json", "0.8", "monthly"),
@@ -2593,6 +2739,7 @@ def main():
         "terms.json": render_terms_json(d),
         "phases.json": render_phases_json(d),
         "about.html": render_about(d),
+        "evidence.html": render_evidence(d),
         "growth.json": render_growth(d),
         "thoughts.html": render_thoughts_index(d),
         "thoughts-index.json": render_thoughts_json(d),
