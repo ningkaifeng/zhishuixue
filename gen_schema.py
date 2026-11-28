@@ -255,21 +255,43 @@ doc = {
          "action": "judgeable:false，unjudgeableReason 含 boundary-unconfirmed；只给补边界的方法，不给任何状态判定。",
          "why": "同一现象画在三个边界里会得出三个都「有道理」的结论；边界未定，判定必错。"},
         {"id": "bearer-unconfirmed",
-         "trigger": "承压位置未由承压者确认，或承压者未被点名（只写「员工」「他们」）。",
-         "action": "judgeable:false，unjudgeableReason 含 bearer-unconfirmed；说明该由谁确认、怎么问。",
-         "why": "承压者未确认时下判定，等于替当事人拍板，越过本契约的红线。"},
+         "trigger": ("承压者从材料里点不出来——写不成「具体哪一类人／岗位 + 他为什么退不出」"
+                     "（只写「员工」「他们」「大家」即未点名）。注意：**不要求承压者本人确认**，"
+                     "公开材料能点名、能说出退不出的理由，就可以判。"),
+         "action": ("judgeable:false，unjudgeableReason 含 bearer-unconfirmed；说明该由谁确认、怎么问。"
+                    "仅当结论要交承压者本人采纳时，才在其后追加「本判断需承压者确认」。"),
+         "why": "承压者未点名时下判定，等于替当事人拍板；但把「未经本人确认」一律当作不可判，会让所有公开案例都无法诊断。"},
         {"id": "collapse-window",
          "trigger": "核心存续底线已被击穿（系统正在崩，而不是在维持）。",
          "action": "不做常规诊断。最多给出「危机重构窗口」的通道判断与救援优先项；明确写：此时要救援，不要诊断。",
          "why": "崩溃期的诊断会被误读为「还能慢慢改」，耽误救援。"},
         {"id": "verdict-request",
          "trigger": "调用方要求判定对错、要求给方案、要求替某人做决定。",
-         "action": "拒绝判定。只显影结构与杠杆点，明确写：判断权在承压者与共同体。可改问「你想让谁来判断、按什么标准」。",
-         "why": "规范判断不在工具权限内；一旦代答，工具就变成了权力。"},
+         "action": ("**不拒绝诊断，只拒绝判定**：若边界与承压者已可确定，照常输出 judgeable:true 的完整诊断"
+                    "（含 stateDiagnosis / leveragePoint / refutation），并在 judgment 里显式补一句——"
+                    "「本诊断只显影结构与杠杆点，不判定对错，判断权在承压者与共同体」；"
+                    "若还想推进，反问「你想让谁来判断、按什么标准」。"
+                    "**只有边界本身无法确定时**才降级为 judgeable:false，且理由必须是 boundary-unconfirmed，"
+                    "不得因为「被问到对错」就降级。"),
+         "why": ("规范判断不在工具权限内，但「不判定」不等于「不诊断」——把诊断一起撤掉，"
+                 "调用方拿到的只是拒绝，反而更容易去找会拍板的人。")},
         {"id": "misattribution",
          "trigger": "外部冲击被直接归因为内部失配（或反之），未经分离。",
          "action": "先把外部冲击与内部失配分开陈述，再谈 state；无法分离时降为 judgeable:false（info-unavailable），不得直接落态。",
          "why": "外部冲击与内部失配的干预通道完全不同（前者是承受窗口，后者是规则调整），混判必开错药。"}
+    ],
+    "x-discriminations": [
+        {"pair": "evasive（讳锁） vs solidified（固化）",
+         "rule": ("看修改通道本身通不通，不看待了多久。**合法通道仍在、且已有人公开主张修改、但无人先动** → evasive；"
+                  "**修改通道本身被制度性关闭**（需修法而议程不可及、或多年无人敢提）→ solidified。"
+                  "判据是「谁在挡」：挡的是人（都怕先动）→ 讳锁；挡的是规则结构（根本没入口）→ 固化。"),
+         "note": "两态都要求 stateGeneration 仍为 generating；若已断裂，先看是否命中 collapse-window。"},
+        {"pair": "judgeable:false vs 照常判但声明不越界",
+         "rule": ("judgeable:false 只有四种法定理由：boundary-unconfirmed / bearer-unconfirmed / "
+                  "info-unavailable / out-of-scale。"
+                  "「被要求判对错」「材料有争议」「结论可能让人不快」都不在这四种里——"
+                  "这些情况下照常输出诊断，只在 judgment 里声明判断权归属。"),
+         "note": "把「不方便判」伪装成「判不了」，和硬填一样是失真，只是方向相反。"}
     ],
     "x-selfCheck": [
         {"id": "SC1", "question": "边界写清了吗——系统内是谁、不含什么、由谁确认？", "fail_if": "只有主体名（如「某公司」）→ boundary-unconfirmed"},
@@ -536,6 +558,8 @@ doc["x-changelog"] = [
      "changes": [
          "结构未变，仅加两段说明性元数据：x-guards（六种命中即停的情形，带 id/trigger/action/why）与 x-selfCheck（12 条输出前自检，带 id/question/fail_if）",
          "新增 antiExamples（在 dst-diagnosis.examples.json）：3 个错误示范 + 逐条错因",
+         "新增 x-discriminations：evasive vs solidified、judgeable:false vs 照常判但声明不越界（两条来自四模型一致性实测）",
+         "按实测结果收紧了 verdict-request 与 bearer-unconfirmed 两条 action：前者明确「仍照常诊断、只拒绝判定」，后者明确「公开材料点名即可判」",
          "目的：多数 agent 不执行 JSON Schema 校验，这两段是给模型「照着做」的硬规则"
      ],
      "note": "不需要按新版重做输出；旧输出只要语义正确仍然有效。"},
