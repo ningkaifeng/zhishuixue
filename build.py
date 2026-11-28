@@ -1993,7 +1993,7 @@ def render_llms(d):
     L.append("")
     L.append("| 用户给你什么 | 用哪一套 | 调用什么 | 输出 |")
     L.append("|---|---|---|---|")
-    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.2 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
+    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.3 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
     L.append("| 一段**已经发生的**决策，想复盘结构 | 决策显影（六要素） | 仅有判据与 50 篇判例，**无机器契约** | 按六要素（情境/信号/排除/行动/预期/修正）人工叙述式输出；不要声称这是 schema 校验过的结果 |")
     L.append("| 一篇**理论、典籍或方案**，想提取结构 | 思想显影（五段） | 仅有判据与 21 篇显影，**无机器契约** | 按五段（边界/威胁/三种动能/三类规则操作/结构判断）人工叙述式输出；同上 |")
     L.append("| 一段**别人写的分析**，要判断靠不靠得住 | **审校模式** | 下面的四项检查 | 四条 ✅/❌ + 一句总评 + 最先该改哪一条 |")
@@ -2071,7 +2071,7 @@ def render_llms(d):
                 L.append(f'  ⚠ {w["calibration_note"]} 见 {base}calibration.md')
         if sec["id"] == "grammar":
             L.append("")
-            L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json v1.2 的 JSON）：")
+            L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：")
             L.append(f"  {base}worksheet.html")
             L.append(f"  {base}start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）")
             L.append("  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。")
