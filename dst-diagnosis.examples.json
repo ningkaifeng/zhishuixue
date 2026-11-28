@@ -34,7 +34,18 @@
         "stateDiagnosis": {
           "constraintMutability": "adjustable",
           "stateGeneration": "generating-strong",
-          "state": "locked-in"
+          "state": "locked-in",
+          "stage": "early",
+          "keyFacts": [
+            {
+              "fact": "主要辖区均已建立模型发布前的评估或申报程序（欧盟 AI Act、美国行政令、中国备案制）",
+              "inMaterial": true
+            },
+            {
+              "fact": "同一类干预（追加披露要求）的边际效应在递减",
+              "inMaterial": true
+            }
+          ]
         },
         "tempoMismatch": {
           "triggeredCriteria": [
@@ -156,7 +167,22 @@
         "stateDiagnosis": {
           "constraintMutability": "evasive",
           "stateGeneration": "generating-strong",
-          "state": "evasive-lock-in"
+          "state": "evasive-lock-in",
+          "stage": "early",
+          "keyFacts": [
+            {
+              "fact": "GPU 折旧年限（5–6 年）显著长于其经济寿命（约 3 年），且折旧假设由公司自行确定、审计师确认即可改",
+              "inMaterial": true
+            },
+            {
+              "fact": "没有任何一家厂商先改折旧假设（改了就立刻在利润表与杠杆率上暴露损失）",
+              "inMaterial": true
+            },
+            {
+              "fact": "若折旧假设已由监管统一强制规定，则该约束不再是「形式可改、无人先动」，state 应改为 locked-in",
+              "inMaterial": false
+            }
+          ]
         },
         "tempoMismatch": {
           "triggeredCriteria": [

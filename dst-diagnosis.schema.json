@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://zhishuixue.com/dst-diagnosis.schema.json",
   "title": "治水学诊断接口契约",
-  "version": "v1.2",
+  "version": "v1.3",
   "generatedAt": "2026-11-28",
   "license": "CC BY 4.0",
   "maintainer": "宁凯峰（独立研究者）· ORCID 0009-0001-4414-6058",
@@ -130,6 +130,11 @@
       "id": "SC12",
       "question": "通篇有没有给建议、评对错、给量化阈值？（应无）",
       "fail_if": "出现任一项 → 删除后再输出"
+    },
+    {
+      "id": "SC13",
+      "question": "stateDiagnosis.keyFacts 写了吗——本态判定到底依赖哪一两个事实，材料给了没有？",
+      "fail_if": "没写，或写成结论而非可核查的事实（如「管理不善」）。★若关键事实材料没给（inMaterial=false），仍要给一个态，并在该条 fact 里写明「若此事实相反，state 应改为 X」——若同一个事实有两种读法且都自洽，必须在该条里声明「本判定采用 A 读法；若按 B 读法，state 应为 Z」——不许因为读法有歧义就在两个态之间摇摆，也不许只给结论不说依赖哪种读法。"
     }
   ],
   "x-toolDefinitions": [
@@ -245,6 +250,30 @@
                 "collapse"
               ],
               "description": "五态：adaptive 适应态（可调+可生成）/ crisis-restructuring 危机重构窗口（可调+断裂）/ evasive-lock-in 讳锁态（讳锁+可生成：约束形式可改，动用即暴露损失，于是无人先动）/ locked-in 锁定态（固化+可生成）/ collapse 崩溃态（固化+断裂）。注意：讳锁与断裂不组合——产出一旦断裂，「瞒得住」的前提即不成立。崩溃期（底线已击穿）也要在这里落态（collapse 或 crisis-restructuring），不要改用 judgeable:false。"
+            },
+            "keyFacts": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 3,
+              "description": "本态判定所依赖的关键事实，逐条注明材料是否给出。用途：把「两种读法都说得通」的边界案例显式化——判据没变，但依据摊开了，读者能自己看出分歧来自事实缺口还是定义分歧。★若同一个事实有两种读法且都自洽（例如「议案未入议程」：可能是通道被规则关闭，也可能是通道存在但没人敢动），必须在该条 fact 里写明「本判定采用 A 读法（理由：…）；若按 B 读法，state 应为 Z」。仍要给一个态，不要因为读法有歧义就 judgeable:false。",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "fact": {
+                    "type": "string",
+                    "description": "一句话说清这个事实（不是结论，是可直接核查的观察）"
+                  },
+                  "inMaterial": {
+                    "type": "boolean",
+                    "description": "该事实是否由材料给出（true）／需外部核实（false）"
+                  }
+                },
+                "required": [
+                  "fact",
+                  "inMaterial"
+                ],
+                "additionalProperties": false
+              }
             },
             "stage": {
               "enum": [
@@ -645,6 +674,17 @@
   },
   "x-validationNote": "本文件是「契约清单」，顶层不自带 type，不能直接用顶层校验实例。校验时请取 $defs 中的子 schema：{\"$schema\": ..., \"$ref\": \"#/$defs/SystemDiagnosisOutput\", \"$defs\": <本文件 $defs>}。所有 object 均已封死 additionalProperties，混入另一把尺的字段会被拒绝（依据：判据 v1.1 §七）。",
   "x-changelog": [
+    {
+      "version": "v1.3",
+      "date": "2026-11-29",
+      "changes": [
+        "stateDiagnosis 新增可选字段 keyFacts：列出本态判定依赖的关键事实，逐条注明材料是否给出（inMaterial）",
+        "x-selfCheck 增 SC13：keyFacts 必写；同一事实有两种读法时必须声明采用哪种、另一种对应什么态",
+        "示例 example-1 / example-3 补 keyFacts 示范",
+        "依据：方差实验发现 p1 的分歧不是「四家各有看法」，而是「一个模型在同温度下三种读法都自洽」——把读法摊开比强迫给一个确定态更有用"
+      ],
+      "note": "keyFacts 为可选字段，旧输出仍有效；但新输出建议都填——不填则分歧无法追溯。"
+    },
     {
       "version": "v1.2+",
       "date": "2026-11-28",

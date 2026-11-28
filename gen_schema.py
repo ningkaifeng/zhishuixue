@@ -61,6 +61,24 @@ system_output = {
                                     "description": "状态生成能力三档：可生成（强）/ 可生成（弱，产出落不了地）/ 断裂。注意：这是「系统能否生成核心状态」，不是三动能之「生成（突破性动能）」的强弱。（" + S2 + " §4.1）"},
                 "state": {"enum": FIVE_STATES,
                           "description": ("五态：adaptive 适应态（可调+可生成）/ crisis-restructuring 危机重构窗口（可调+断裂）/ evasive-lock-in 讳锁态（讳锁+可生成：约束形式可改，动用即暴露损失，于是无人先动）/ locked-in 锁定态（固化+可生成）/ collapse 崩溃态（固化+断裂）。注意：讳锁与断裂不组合——产出一旦断裂，「瞒得住」的前提即不成立。崩溃期（底线已击穿）也要在这里落态（collapse 或 crisis-restructuring），不要改用 judgeable:false。")},
+                "keyFacts": {
+                    "type": "array", "minItems": 1, "maxItems": 3,
+                    "description": ("本态判定所依赖的关键事实，逐条注明材料是否给出。"
+                                    "用途：把「两种读法都说得通」的边界案例显式化——判据没变，但依据摊开了，"
+                                    "读者能自己看出分歧来自事实缺口还是定义分歧。"
+                                    "★若同一个事实有两种读法且都自洽（例如「议案未入议程」：可能是通道被规则关闭，也可能是通道存在但没人敢动），"
+                                    "必须在该条 fact 里写明「本判定采用 A 读法（理由：…）；若按 B 读法，state 应为 Z」。"
+                                    "仍要给一个态，不要因为读法有歧义就 judgeable:false。"),
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "fact": {"type": "string", "description": "一句话说清这个事实（不是结论，是可直接核查的观察）"},
+                            "inMaterial": {"type": "boolean", "description": "该事实是否由材料给出（true）／需外部核实（false）"},
+                        },
+                        "required": ["fact", "inMaterial"],
+                        "additionalProperties": False,
+                    },
+                },
                 "stage": {"enum": ["early", "mid-late"],
                           "description": "仅 locked-in 与 evasive-lock-in 时适用：早期＝约束尚可调（修复通道，讳锁态则为 disclosure-first）；中后期＝约束已固化（外部介入通道）。由约束可调性深浅划，生成能力强弱作辅助标定。（" + S2 + " §4.1）"},
             },
@@ -322,7 +340,12 @@ doc = {
         {"id": "SC9", "question": "干预四问的 verification 可观测吗？rollback 有没有写政治刚性？", "fail_if": "验证标志是「效果变好」这类不可观测表述"},
         {"id": "SC10", "question": "refutation 双向都写了吗，且都是可观测事件？", "fail_if": "任一方向为空 → falsifiable 应为 false"},
         {"id": "SC11", "question": "infoUnavailable 如实列了吗？有没有拿「其实不知道」的信息当依据？", "fail_if": "关键依据不在 infoAvailable 中 → 重做"},
-        {"id": "SC12", "question": "通篇有没有给建议、评对错、给量化阈值？（应无）", "fail_if": "出现任一项 → 删除后再输出"}
+        {"id": "SC12", "question": "通篇有没有给建议、评对错、给量化阈值？（应无）", "fail_if": "出现任一项 → 删除后再输出"},
+        {"id": "SC13", "question": "stateDiagnosis.keyFacts 写了吗——本态判定到底依赖哪一两个事实，材料给了没有？",
+         "fail_if": ("没写，或写成结论而非可核查的事实（如「管理不善」）。"
+                     "★若关键事实材料没给（inMaterial=false），仍要给一个态，并在该条 fact 里写明「若此事实相反，state 应改为 X」——"
+                     "若同一个事实有两种读法且都自洽，必须在该条里声明「本判定采用 A 读法；若按 B 读法，state 应为 Z」——"
+                     "不许因为读法有歧义就在两个态之间摇摆，也不许只给结论不说依赖哪种读法。")}
     ],
     "x-toolDefinitions": [
         {
@@ -407,7 +430,12 @@ EXAMPLES = [
             "stateDiagnosis": {
                 "constraintMutability": "adjustable",
                 "stateGeneration": "generating-strong",
-                "state": "locked-in"
+                "state": "locked-in",
+                "stage": "early",
+                "keyFacts": [
+                    {"fact": "主要辖区均已建立模型发布前的评估或申报程序（欧盟 AI Act、美国行政令、中国备案制）", "inMaterial": True},
+                    {"fact": "同一类干预（追加披露要求）的边际效应在递减", "inMaterial": True},
+                ]
             },
             "tempoMismatch": {
                 "triggeredCriteria": ["transmission-delay", "response-attenuation"],
@@ -515,7 +543,13 @@ EXAMPLES = [
             "stateDiagnosis": {
                 "constraintMutability": "evasive",
                 "stateGeneration": "generating-strong",
-                "state": "evasive-lock-in"
+                "state": "evasive-lock-in",
+                "stage": "early",
+                "keyFacts": [
+                    {"fact": "GPU 折旧年限（5–6 年）显著长于其经济寿命（约 3 年），且折旧假设由公司自行确定、审计师确认即可改", "inMaterial": True},
+                    {"fact": "没有任何一家厂商先改折旧假设（改了就立刻在利润表与杠杆率上暴露损失）", "inMaterial": True},
+                    {"fact": "若折旧假设已由监管统一强制规定，则该约束不再是「形式可改、无人先动」，state 应改为 locked-in", "inMaterial": False},
+                ]
             },
             "tempoMismatch": {
                 "triggeredCriteria": ["feedback-time-constant"],
@@ -569,8 +603,16 @@ EXAMPLES = [
         }
     }
 ]
-doc["version"] = "v1.2"
+doc["version"] = "v1.3"
 doc["x-changelog"] = [
+    {"version": "v1.3", "date": "2026-11-29",
+     "changes": [
+         "stateDiagnosis 新增可选字段 keyFacts：列出本态判定依赖的关键事实，逐条注明材料是否给出（inMaterial）",
+         "x-selfCheck 增 SC13：keyFacts 必写；同一事实有两种读法时必须声明采用哪种、另一种对应什么态",
+         "示例 example-1 / example-3 补 keyFacts 示范",
+         "依据：方差实验发现 p1 的分歧不是「四家各有看法」，而是「一个模型在同温度下三种读法都自洽」——把读法摊开比强迫给一个确定态更有用"
+     ],
+     "note": "keyFacts 为可选字段，旧输出仍有效；但新输出建议都填——不填则分歧无法追溯。"},
     {"version": "v1.2+", "date": "2026-11-28",
      "changes": [
          "结构未变，仅加两段说明性元数据：x-guards（六种命中即停的情形，带 id/trigger/action/why）与 x-selfCheck（12 条输出前自检，带 id/question/fail_if）",
