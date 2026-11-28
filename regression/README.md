@@ -81,6 +81,8 @@ python3 run.py --baseline
 
 **p1 的教训**：同一材料、同一契约、同一温度，两次跑出不同的 `state`（Qwen 从 locked-in 变成 evasive-lock-in）。所以历史上那个 3:1 不能直接当成「契约歧义」的证据。
 
+**p3:glm 的教训**：两次运行，一次合规、一次在 `tempoMismatch` 里多写了一个 `wideningNote` 字段（`additionalProperties:false` 抓住了它）。**这类抖动会让 `--compare` 报出假的「退步」**——所以看到退步先看 `fails` 里是不是只有 `schema-valid`，再决定是契约问题还是模型手滑。
+
 ---
 
 ## 改用例的规矩

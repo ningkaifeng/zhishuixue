@@ -234,9 +234,19 @@ def main():
     summary(res, cases)
 
     if a.baseline:
-        json.dump(res, open(os.path.join(HERE, 'baseline.json'), 'w', encoding='utf-8'),
+        slim = {'run_at': res['run_at'], 'schema_sha': res['schema_sha'], 'repeat': res['repeat'],
+                'note': '只存分数与失败项，不存原始输出（原始输出见 out/latest.json，不入库）。',
+                'results': {k: {'score': v['score'],
+                                'fails': sorted({i['id'] for r in v['runs']
+                                                 for i in r['judge']['items'] if not i['ok']}),
+                                'states': [((r.get('raw') or '') and None) or None for r in v['runs']][:0] or
+                                          [r['judge']['items'] and None for r in v['runs']][:0] or None}
+                            for k, v in res['results'].items()}}
+        for k, v in slim['results'].items():
+            v.pop('states', None)
+        json.dump(slim, open(os.path.join(HERE, 'baseline.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, indent=1)
-        print('已写为 baseline.json')
+        print('已写为 baseline.json（精简版）')
     if a.compare:
         sys.exit(compare(res))
 
