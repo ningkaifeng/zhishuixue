@@ -1,0 +1,220 @@
+[
+ {
+  "cell": "p1:deepseek@0.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   10.5,
+   8.5,
+   8.5
+  ]
+ },
+ {
+  "cell": "p1:deepseek@1.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   10.8,
+   11.6,
+   9.7
+  ]
+ },
+ {
+  "cell": "p1:glm@0.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 0.944,
+  "score_min": 0.833,
+  "secs": [
+   107.7,
+   92.9,
+   112.6
+  ]
+ },
+ {
+  "cell": "p1:glm@1.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   83.9,
+   112.9,
+   115.2
+  ]
+ },
+ {
+  "cell": "p1:qwen@0.0",
+  "n": 3,
+  "state_stab": "2/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 2,
+   "locked-in": 1
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   24.2,
+   21.5,
+   22.2
+  ]
+ },
+ {
+  "cell": "p1:qwen@1.0",
+  "n": 3,
+  "state_stab": "2/3",
+  "state_top": "evasive-lock-in",
+  "state_all": {
+   "evasive-lock-in": 2,
+   "locked-in": 1
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   24.7,
+   22.1,
+   22.2
+  ]
+ },
+ {
+  "cell": "p4:deepseek@0.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   9.9,
+   11.1,
+   10.6
+  ]
+ },
+ {
+  "cell": "p4:deepseek@1.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   9.6,
+   13.1,
+   10.8
+  ]
+ },
+ {
+  "cell": "p4:glm@0.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 0.958,
+  "score_min": 0.875,
+  "secs": [
+   95.5,
+   124.6,
+   102.2
+  ]
+ },
+ {
+  "cell": "p4:glm@1.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 0.917,
+  "score_min": 0.875,
+  "secs": [
+   121.5,
+   120.8,
+   132.1
+  ]
+ },
+ {
+  "cell": "p4:qwen@0.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   17.4,
+   17.9,
+   22.5
+  ]
+ },
+ {
+  "cell": "p4:qwen@1.0",
+  "n": 3,
+  "state_stab": "3/3",
+  "state_top": "crisis-restructuring",
+  "state_all": {
+   "crisis-restructuring": 3
+  },
+  "judge_stab": "3/3",
+  "judge_top": true,
+  "score_avg": 1.0,
+  "score_min": 1.0,
+  "secs": [
+   18.3,
+   19.0,
+   18.0
+  ]
+ }
+]

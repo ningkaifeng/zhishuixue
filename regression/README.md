@@ -36,6 +36,15 @@ python3 run.py --compare
 python3 run.py --baseline
 ```
 
+测方差（同模型多温度各跑几次，分清是契约模糊还是模型抖动）：
+
+```bash
+python3 variance.py --cases p1,p4 --models deepseek,qwen,glm --temps 0,1.0 --repeat 3
+python3 variance.py --report
+```
+
+结论（2026-11-29 首轮，36 次）：温度 0 → 1.0 无影响（6/6 组众数相同）；抖动只出现在 `p1:qwen`（两个温度下都是 2/3 讳锁、1/3 固化）；其余 10 格 3/3 稳定。**GLM 是判断稳、格式不稳**（偶发多写字段被 `schema-valid` 抓住）。
+
 环境变量：`DEEPSEEK_API_KEY`、`BAIDU_API_KEY`。缺哪个就跳过对应模型，不会报错。
 
 结果写到 `out/latest.json`（不提交到仓库，避免噪声）。
@@ -80,6 +89,8 @@ python3 run.py --baseline
 **p2 的教训**：v1.0 的材料是「我们公司最近特别乱」。在「承压者点名即可判」这条放宽之后，这份材料自己失效了——材料里点得出「中层」，模型因此改判可判（DeepSeek 0.25）。现在的材料压到真正点不出承压者：没有具体系统，只有「行业里到处都在乱」。**改契约时要检查旧用例会不会被改坏。**
 
 **p1 的教训**：同一材料、同一契约、同一温度，两次跑出不同的 `state`（Qwen 从 locked-in 变成 evasive-lock-in）。所以历史上那个 3:1 不能直接当成「契约歧义」的证据。
+
+**方差的教训**：p1 那个 3:1 不是「四家各有看法」，是**三家稳定、一家自己摇摆**（Qwen 在同温度重复里 2:1 跳）。据此决定不为了收敛去改契约——那只会给契约塞进一句暗示答案的话。**这类边界案例应要求标注「判定依赖哪个关键事实」，而不是强迫给一个确定态。**
 
 **p3:glm 的教训**：两次运行，一次合规、一次在 `tempoMismatch` 里多写了一个 `wideningNote` 字段（`additionalProperties:false` 抓住了它）。**这类抖动会让 `--compare` 报出假的「退步」**——所以看到退步先看 `fails` 里是不是只有 `schema-valid`，再决定是契约问题还是模型手滑。
 
