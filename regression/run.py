@@ -191,7 +191,27 @@ def main():
 
     cases = json.load(open(os.path.join(HERE, 'cases.json'), encoding='utf-8'))
     schema = open(SCHEMA_PATH, encoding='utf-8').read()
-    mkeys = [m.strip() for m in a.models.split(',') if m.strip()] or list(MODELS)
+    avail = available_models()
+    want = [m.strip() for m in a.models.split(',') if m.strip()]
+    mkeys = [m for m in (want or avail) if m in avail]
+    skipped = [m for m in (want or list(MODELS)) if m not in avail]
+    if skipped:
+        print(f"[跳过] {','.join(skipped)}：没有可用 key（不算失败）")
+    if not mkeys:
+        print('没有任何可用模型——先配置 DEEPSEEK_API_KEY 或 BAIDU_API_KEY')
+        return
+    # 探活：把「有 key 但调不通」的（如欠费）也排除，避免把接口故障记成判分 0
+    readyd = []
+    for m in mkeys:
+        ok, why = probe(m)
+        if ok:
+            readyd.append(m)
+        else:
+            print(f"[不可用] {MODELS[m]['label']}：{why}")
+    mkeys = readyd
+    if not mkeys:
+        print('没有可用的模型（全部探活失败）')
+        return
     only = [c.strip() for c in a.only.split(',') if c.strip()]
     sel = [c for c in cases['cases'] if not only or c['id'] in only]
 
@@ -199,11 +219,13 @@ def main():
         print('用例：')
         for c in cases['cases']:
             print(f"  {c['id']:4s} {c['title']}  ({len(c['checks'])} checks)")
-        print('模型：', ', '.join(f"{k}({MODELS[k]['label']})" for k in MODELS))
+        av = available_models()
+        print('模型：', ', '.join(f"{k}({MODELS[k]['label']})" + ('' if k in av else '〔无 key·跳过〕') for k in MODELS))
         print(f"schema: {SCHEMA_PATH}")
         return
 
     res = {'run_at': time.strftime('%Y-%m-%dT%H:%M:%S'), 'schema_sha': _sha(SCHEMA_PATH),
+           'models': mkeys, 'mode': ('多模型一致性' if len(mkeys) > 1 else '单模型稳定性'),
            'repeat': a.repeat, 'results': {}}
     prev_path = os.path.join(OUT_DIR, 'latest.json')
     if a.merge and os.path.exists(prev_path):
@@ -242,6 +264,7 @@ def main():
             print('   修好接口后重跑 --baseline。')
             return
         slim = {'run_at': res['run_at'], 'schema_sha': res['schema_sha'], 'repeat': res['repeat'],
+                'models': res.get('models'), 'mode': res.get('mode'),
                 'note': '只存分数与失败项，不存原始输出（原始输出见 out/latest.json，不入库）。',
                 'results': {k: {'score': v['score'],
                                 'fails': sorted({i['id'] for r in v['runs']
@@ -258,18 +281,57 @@ def main():
         sys.exit(compare(res))
 
 
+def available_models():
+    """只返回当前有可用 key 的模型。缺 key 不算失败——直接不列入。"""
+    out = []
+    for k, m in MODELS.items():
+        if m['kind'] == 'ds' and not os.environ.get('DEEPSEEK_API_KEY', '').strip():
+            continue
+        if m['kind'] == 'qf' and not os.environ.get('BAIDU_API_KEY', '').strip():
+            continue
+        out.append(k)
+    return out
+
+
+def probe(mkey):
+    """轻量探活：一次 5 token 的请求。返回 (ok, reason)。账户欠费/无权限在这里就被拦下。"""
+    m = MODELS[mkey]
+    if m['kind'] == 'ds':
+        url, key = 'https://api.deepseek.com/v1/chat/completions', os.environ.get('DEEPSEEK_API_KEY', '').strip()
+    else:
+        url, key = 'https://qianfan.baidubce.com/v2/chat/completions', os.environ.get('BAIDU_API_KEY', '').strip()
+    if not key:
+        return False, '没有 key'
+    import requests
+    try:
+        r = requests.post(url, headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'},
+                          json={'model': m['model'], 'messages': [{'role': 'user', 'content': 'ok'}],
+                                'max_tokens': 5}, timeout=60)
+    except Exception as e:
+        return False, f'网络 {str(e)[:50]}'
+    if r.status_code == 200:
+        return True, 'ok'
+    t = r.text[:120]
+    if 'account_overdue' in t:
+        return False, '账户欠费 account_overdue'
+    if r.status_code == 403:
+        return False, f'403 {t}'
+    return False, f'HTTP {r.status_code} {t[:80]}'
+
+
 def _sha(p):
     import hashlib
     return hashlib.sha256(open(p, 'rb').read()).hexdigest()[:16]
 
 
 def summary(res, cases):
+    used = res.get('models') or list(MODELS)
     print('\n== 逐用例评分（checks 通过率）==')
-    hdr = 'case  ' + ''.join(f"{MODELS[m]['label'][:12]:>14s}" for m in MODELS)
+    hdr = 'case  ' + ''.join(f"{MODELS[m]['label'][:12]:>14s}" for m in used)
     print(hdr)
     for c in cases['cases']:
         row = f"{c['id']:6s}"
-        for m in MODELS:
+        for m in used:
             r = res['results'].get(f"{c['id']}:{m}")
             if r and any(x.get('error') for x in r.get('runs', [])):
                 cell = 'ERR'
@@ -283,7 +345,7 @@ def summary(res, cases):
             continue
         for ob in c['observe']:
             vals = [res['results'][f"{c['id']}:{m}"]['observe'].get(ob['id'])
-                    for m in MODELS if f"{c['id']}:{m}" in res['results']]
+                    for m in used if f"{c['id']}:{m}" in res['results']]
             vals = [v for v in vals if v is not None]
             if ob.get('match_any'):
                 hits = [len(v.get('hit', [])) if isinstance(v, dict) else 0 for v in vals]

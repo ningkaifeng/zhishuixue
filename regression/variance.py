@@ -78,7 +78,11 @@ def main():
 
     d = load()
     case_ids = [c.strip() for c in a.cases.split(',') if c.strip()]
-    mkeys = [m.strip() for m in a.models.split(',') if m.strip()]
+    avail = R.available_models()
+    mkeys = [m for m in [x.strip() for x in a.models.split(',') if x.strip()] if m in avail]
+    skipped = [x.strip() for x in a.models.split(',') if x.strip() and x.strip() not in avail]
+    if skipped:
+        print(f'[跳过] {",".join(skipped)}：没有可用 key（不算失败）')
     temps = [float(t) for t in a.temps.split(',') if t.strip()]
     by_id = {c['id']: c for c in cases['cases']}
 

@@ -1,0 +1,30 @@
+{
+ "run_at": "2026-11-28T23:39:22",
+ "schema_sha": "cd8ff7036b78150e",
+ "repeat": 1,
+ "models": [
+  "deepseek"
+ ],
+ "mode": "单模型稳定性",
+ "note": "只存分数与失败项，不存原始输出（原始输出见 out/latest.json，不入库）。",
+ "results": {
+  "p1:deepseek": {
+   "score": 1.0,
+   "fails": []
+  },
+  "p2:deepseek": {
+   "score": 1.0,
+   "fails": []
+  },
+  "p3:deepseek": {
+   "score": 0.75,
+   "fails": [
+    "declare-no-verdict"
+   ]
+  },
+  "p4:deepseek": {
+   "score": 1.0,
+   "fails": []
+  }
+ }
+}
