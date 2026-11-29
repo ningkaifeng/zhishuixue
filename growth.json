@@ -789,21 +789,13 @@
    "nCases": 0
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-11-29",
    "papers": [
     {
      "id": "no-ontology",
      "title": "不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）",
      "doi": "10.5281/zenodo.24436102"
-    }
-   ],
-   "cases": [],
-   "nPapers": 1,
-   "nCases": 0
-  },
-  {
-   "date": "2026-11-29",
-   "papers": [
+    },
     {
      "id": "article-1",
      "title": "治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换",
@@ -826,7 +818,7 @@
     }
    ],
    "cases": [],
-   "nPapers": 4,
+   "nPapers": 5,
    "nCases": 0
   }
  ],
