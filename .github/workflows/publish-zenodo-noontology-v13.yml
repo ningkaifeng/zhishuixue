@@ -1,0 +1,23 @@
+name: Publish No-Ontology v1.3
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/noontology/v13/publish.py"
+      - "zenodo-release/noontology/v13/DST-No-Ontology-v1.3.pdf"
+      - "zenodo-release/noontology/v13/DST-No-Ontology-v1.3.docx"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish v1.3
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/noontology/v13/publish.py
