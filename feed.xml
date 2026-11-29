@@ -5,7 +5,7 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-11-24T00:00:00Z</updated>
+  <updated>2026-11-29T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
@@ -16,8 +16,8 @@
     <title>治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换</title>
     <link href="https://doi.org/10.5281/zenodo.22088570"/>
     <id>https://doi.org/10.5281/zenodo.22088570</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-29T00:00:00Z</published>
     <category term="论文"/>
     <summary>哲学长期以“存在是什么”为唯一入口，另有一类追问被反复触及却未被主题化：“系统如何在流变中维持自身”。本文不主张这一追问比“存在是什么”更根本——两者在形式上对称，谁都可以说对方预设了自己。本文主张的是一件更小的事：问题域可以替换，替换之后，答案的形态也随之改变。</summary>
   </entry>
@@ -25,8 +25,8 @@
     <title>治水学论纲·第二篇：存续优先——一个践言冲突论证</title>
     <link href="https://doi.org/10.5281/zenodo.22783959"/>
     <id>https://doi.org/10.5281/zenodo.22783959</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-29T00:00:00Z</published>
     <category term="论文"/>
     <summary>本文以践言冲突论证作为选择“存续优先”这一工作假设的核心理由。本文不试图终结“存续与存在谁更底层”的哲学争论，只展示：一旦接受这个工作假设，能推出什么——任何断言行为本身都是时间性过程，否定存续的断言必须依赖自身的存续才能被说出。</summary>
   </entry>
@@ -34,10 +34,19 @@
     <title>治水学论纲·第三篇：模式连续性——流变中的同一性如何可能</title>
     <link href="https://doi.org/10.5281/zenodo.22785124"/>
     <id>https://doi.org/10.5281/zenodo.22785124</id>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <published>2026-11-24T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-29T00:00:00Z</published>
     <category term="论文"/>
     <summary>本文提出一个存在论工作假设：同一性不是流变的对立面，而是流变的一种特定形态——动力-规则协同模式在时间中的连续性。判据为不变项—变化项分析（Identity–Variance Analysis）：看哪些项在多次显影中始终可被指认、哪些在变。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持</title>
+    <link href="https://doi.org/10.5281/zenodo.22789922"/>
+    <id>https://doi.org/10.5281/zenodo.22789922</id>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <published>2026-11-29T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文论证系统的存续相关属性在治水实践中生成并维持。</summary>
   </entry>
   <entry>
     <title>不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）</title>
@@ -362,14 +371,5 @@
     <published>2026-10-31T00:00:00Z</published>
     <category term="判例"/>
     <summary>南宋开禧二年，毕再遇与金人对垒，金兵日益增多、宋军难与争锋。毕再遇判断「敌势全胜、不能战」，走为上：一夜拔营撤退，留旗帜于营、缚生羊悬于鼓上，羊挣扎击鼓不断，金人数日方觉是空营，追之已远，宋军全师而退。走为上的核心是「降则全败、和则半败、走则未败」——全军还在，才有转机。</summary>
-  </entry>
-  <entry>
-    <title>B-0035｜连环计</title>
-    <link href="https://zhishuixue.com/cases/B-0035.html"/>
-    <id>https://zhishuixue.com/cases/B-0035.html</id>
-    <updated>2026-10-30T00:00:00Z</updated>
-    <published>2026-10-30T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>赤壁之战，曹操率大军南下，孙刘联军兵少不能力敌。周瑜黄盖用连环计：曹军北方士卒不习水战，曹操下令战船首尾相连以稳军心，正是"自累"；黄盖诈降，以数十艘装满薪草膏油的蒙冲斗舰，借东南风纵火，一船着火、全营连烧，烧尽北船。连环计是"一计累敌、一计攻敌"，让敌人自己捆住自己，再乘势而击。</summary>
   </entry>
 </feed>

@@ -547,16 +547,16 @@ works:
     title: "治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换"
     card_title: "第一篇：从“是什么”到“如何存续”——问题域的一次替换"
     doi: "10.5281/zenodo.22088570"
-    doi_version: "10.5281/zenodo.24499779"
-    version_label: "v2.0"
-    date: "2026-11-24"
+    doi_version: "10.5281/zenodo.24643143"
+    version_label: "v2.1"
+    date: "2026-11-29"
     lang: "zh-CN"
-    card_meta: "v2.0 · Zenodo, 2026"
+    card_meta: "v2.1 · Zenodo, 2026"
     abstract: "哲学长期以“存在是什么”为唯一入口，另有一类追问被反复触及却未被主题化：“系统如何在流变中维持自身”。本文不主张这一追问比“存在是什么”更根本——两者在形式上对称，谁都可以说对方预设了自己。本文主张的是一件更小的事：问题域可以替换，替换之后，答案的形态也随之改变。"
     jsonld_abstract: "（本文提出一次问题域替换：从“存在是什么”到“系统如何存续”。本文不主张后者比前者更根本——两者在形式上对称；本文主张的是一件更小的事，问题域可以被替换，而替换之后答案的形态随之改变。第一章辨两种问题域的根本差异，并处理斯宾诺莎、海德格尔、自创生理论等先驱的局限；第二章专论两次最接近本次翻转的努力——赵汀阳的“天下体系”与“旋涡模式”、孙向晨的“双重本体”，指出其共同的止步处在边界；第三章给出翻转本身，附体相关系框架（工作框架），并以全球 AI 治理为标本做一次实际判定，最后做自我指涉检验；第四章交代翻转的开放性与失效条件。v2.0 与《治水学自我校准说明》口径对齐：标题去“存在论”，翻转被说成“问题域的一次替换”而非一次本体论扩张，并新增“本域的工作假设（非本体论承诺）”与“使用条件与不适用场合”。）"
     keywords: ["治水学论纲", "问题域", "存续", "工作假设", "边界批判", "question domain", "sustenance", "philosophy", "宁凯峰"]
     bib_key: ning2026d1
-    calibration_note: "v2.0 已把《治水学自我校准说明 v1.0》§3 的层级校准写进正文（原标题中的“存在论问题域的扩展”改为“问题域的一次替换”）；此处保留指针供旧引用对照。"
+    calibration_note: "v2.1 补写「本篇的失效边界」，落在 F3 语法失效：拿一份具体材料分别用两种问法各判一次，若两次判断完全相同，本篇的入口即空转。v2.0 已把 §3 的层级校准写进正文（原标题「存在论问题域的扩展」改为「问题域的一次替换」）。"
     bib_type: misc
     bib_publisher: Zenodo
 
@@ -566,16 +566,16 @@ works:
     title: "治水学论纲·第二篇：存续优先——一个践言冲突论证"
     card_title: "第二篇：存续优先——一个践言冲突论证"
     doi: "10.5281/zenodo.22783959"
-    doi_version: "10.5281/zenodo.24499784"
-    version_label: "v2.0"
-    date: "2026-11-24"
+    doi_version: "10.5281/zenodo.24643149"
+    version_label: "v2.1"
+    date: "2026-11-29"
     lang: "zh-CN"
-    card_meta: "v2.0 · Zenodo, 2026"
+    card_meta: "v2.1 · Zenodo, 2026"
     abstract: "本文以践言冲突论证作为选择“存续优先”这一工作假设的核心理由。本文不试图终结“存续与存在谁更底层”的哲学争论，只展示：一旦接受这个工作假设，能推出什么——任何断言行为本身都是时间性过程，否定存续的断言必须依赖自身的存续才能被说出。"
     jsonld_abstract: "（本文以践言冲突论证为选择“存续优先”作为工作假设的核心理由。所谓践言冲突：任何断言行为本身都是一个时间性过程，它在被做出的那一刻已经预设了自己所否定之物的成立。本文先对自由、幸福、真理、神圣性、正义、美等七类竞争性第一前提做存续论条件分析，并区分“真理本身”与“真理事业”；再以五步结构展开践言冲突论证，并与笛卡尔“我思故我在”作同构性与根本差异的对照。v2.0 新增“第零部分：本文的工作假设定位”，在开篇交代本文不做什么、做什么、选择存续优先的三层理由与与第一篇的关系，并新增“为什么是工作假设，不是先验证明”“工作假设的承诺性质”两节。本文的姿态是邀请，不是普遍要求。）"
     keywords: ["治水学论纲", "存续优先", "践言冲突", "工作假设", "sustenance priority", "performative contradiction", "philosophy", "宁凯峰"]
     bib_key: ning2026d2
-    calibration_note: "v2.0 已按《治水学自我校准说明 v1.0》§3 重写：原“确立存续优先为系统先在约束”改述为工作假设的选择理由；原 §6 的“可证伪条件”统一改称“失效边界”。"
+    calibration_note: "v2.1 补写 6.7「本篇的失效边界」，落在 F3：若接受存续优先后推不出任何可检验的结构判断，它只是换了一个第一前提；并说明为何不是 F2（F2 属标本层，不在本篇射程）。v2.0 已把「确立存续优先为系统先在约束」改述为工作假设的选择理由。"
     bib_type: misc
     bib_publisher: Zenodo
 
@@ -585,16 +585,16 @@ works:
     title: "治水学论纲·第三篇：模式连续性——流变中的同一性如何可能"
     card_title: "第三篇：模式连续性——流变中的同一性如何可能"
     doi: "10.5281/zenodo.22785124"
-    doi_version: "10.5281/zenodo.24499789"
-    version_label: "v2.0"
-    date: "2026-11-24"
+    doi_version: "10.5281/zenodo.24643150"
+    version_label: "v2.1"
+    date: "2026-11-29"
     lang: "zh-CN"
-    card_meta: "v2.0 · Zenodo, 2026"
+    card_meta: "v2.1 · Zenodo, 2026"
     abstract: "本文提出一个存在论工作假设：同一性不是流变的对立面，而是流变的一种特定形态——动力-规则协同模式在时间中的连续性。判据为不变项—变化项分析（Identity–Variance Analysis）：看哪些项在多次显影中始终可被指认、哪些在变。"
     jsonld_abstract: "（本文提出并论证一个存在论工作假设：同一性不是流变的对立面，而是流变的一种特定形态——动力-规则协同模式（即系统生成变化的能力与约束变化的秩序之间的耦合结构）在时间中的连续性。本文从哲学史的流变与同一性张力出发，与赫拉克利特、巴门尼德、怀特海、柏格森、黑格尔及马克思实践哲学逐一对谈，指出其未完全解决的同一性难题；判据为不变项—变化项分析（Identity–Variance Analysis），并在个人（《治水图》）、企业（比亚迪）、技术系统（大模型上下文管理）、文明（中华文明的连续性与罗马文明的断裂）四个尺度展示解释力。v2.0 新增第五部分“可证伪条件与理论边界”，含方法论过渡、停止使用条件与对“模糊说法”质疑的回应：不变项消失即模式断裂；字段升版后不可跨版本比较；变化项若全表现为“缺失”，那是未观测而非变化。）"
     keywords: ["治水学论纲", "模式连续性", "同一性", "流变", "动力-规则协同", "pattern continuity", "identity", "philosophy", "宁凯峰"]
     bib_key: ning2026d3
-    calibration_note: "v2.0 新增第五部分“可证伪条件与理论边界”，把《治水学自我校准说明 v1.0》§4 的失效边界落到本篇判据上（不变项消失即模式断裂）。"
+    calibration_note: "v2.1 把原「第五部分：可证伪条件与理论边界」改为「本篇的失效边界与停用条件」，落在 F1 模式断裂（不变项消失即模式断裂），并区分「停用条件（面向使用者）」与「失效边界（面向框架）」两种刻度。"
     bib_type: misc
     bib_publisher: Zenodo
 
@@ -603,10 +603,13 @@ works:
     type: ScholarlyArticle
     title: "治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持"
     card_title: "第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持"
-    doi: "10.5281/zenodo.22789923"
-    date: "2026-09-16"
+    doi: "10.5281/zenodo.22789922"
+    doi_version: "10.5281/zenodo.24643153"
+    version_label: "v2.1"
+    date: "2026-11-29"
     lang: "zh-CN"
-    card_meta: "DOI: 10.5281/zenodo.22789923"
+    card_meta: "v2.1 · Zenodo, 2026"
+    calibration_note: "v2.1 首次与本系列对齐：新增 5.4「本篇的失效边界」，落在两层——F1（存续相关属性在材料上不可观测，则总设定没有对象）与 F3（分析框架不产生可反驳判断，则只是一句方法论口号），并说明前者先于后者。另：doi 字段原误填首版版本 DOI（22789923），已修正为概念 DOI（22789922）。"
     abstract: "本文论证系统的存续相关属性在治水实践中生成并维持。"
     jsonld_abstract: "（本文提出并确立一个分析框架的总设定：实践是理解存续相关属性的构成性方式。本文不证明“实践先于属性”，而是如同第二篇不证明“存续优先于存在”——改变问题的性质，把争辩转为分析框架的内部设定。任何试图否定实践先在的行为，本身已经在用实践的方式处理关于属性的事务。总设定的自我确证依赖于一个关键论证：认知困惑是一种流变压力——系统要存续，必须对环境有可工作的理解；构造解释框架正是系统应对认知洪水的自我调节。）"
     keywords: ["治水学论纲", "治水实践先在", "存续相关属性", "practice theory", "sustenance", "philosophy of practice", "宁凯峰"]
@@ -912,7 +915,7 @@ terms:
   - {anchor: meta-question, cat: "A · 理论总称", code: "DST-A-03", name: "元问题", en: "the Meta-Question", desc: "治水学的起点问题——系统如何在永恒流变中维持存续。", level: "A", tier: "支柱", broader: "治水学", part_of: "", doi: "10.5281/zenodo.22088570"}
   - {anchor: sustenance, cat: "B · 本体论", code: "DST-B-01", name: "存续", en: "Sustenance", desc: "存在在可观测层面的唯一形式：系统通过持续对抗失序压力以维持自身运作完整性。", level: "B", tier: "核心", broader: "治水学", part_of: "", doi: "10.5281/zenodo.22088570"}
   - {anchor: flood, cat: "B · 本体论", code: "DST-B-02", name: "洪水", en: "Flood (Disruption Pressure)", desc: "系统面对的持续失序压力——永远存在、不可根除的扰动来源。", level: "B", tier: "核心", broader: "存续", part_of: "", doi: "10.5281/zenodo.20372186"}
-  - {anchor: sustenance-practice, cat: "B · 本体论", code: "DST-B-03", name: "治水实践", en: "Sustenance Practice", desc: "系统在洪水条件下，通过三浪动力与三元规则的协同，维持自身模式连续性的全部能动活动。", level: "B", tier: "支柱", broader: "存续", part_of: "", doi: "10.5281/zenodo.22789923"}
+  - {anchor: sustenance-practice, cat: "B · 本体论", code: "DST-B-03", name: "治水实践", en: "Sustenance Practice", desc: "系统在洪水条件下，通过三浪动力与三元规则的协同，维持自身模式连续性的全部能动活动。", level: "B", tier: "支柱", broader: "存续", part_of: "", doi: "10.5281/zenodo.22789922"}
   - {anchor: force-rule-coordination, cat: "B · 本体论", code: "DST-B-04", name: "动力-规则协同", en: "Force-Rule Coordination", desc: "动力层与规则层之间的动态适配——系统存续的核心机制。", level: "B", tier: "核心", broader: "存续", part_of: "", doi: "10.5281/zenodo.22842961"}
   - {anchor: force-rule-symbiosis, cat: "B · 本体论", code: "DST-B-05", name: "动力-规则共生", en: "Force-Rule Symbiosis", desc: "二级命题（母本 2.6）——动力系统与规则系统的共生循环。", level: "B", tier: "核心", broader: "体", part_of: "", doi: "10.5281/zenodo.22842961"}
   - {anchor: force-rule-adaptability, cat: "B · 本体论", code: "DST-B-06", name: "动力-规则适配度", en: "Force-Rule Coordination (K-value)", desc: "衡量动力层与规则层适配程度的指标（K 值）。", level: "B", tier: "支柱", broader: "体", part_of: "", doi: "10.5281/zenodo.22842961"}
@@ -922,7 +925,7 @@ terms:
   - {anchor: structure, cat: "B · 本体论", code: "DST-B-10", name: "结构", en: "Structure", desc: "分析性视角——动力-规则协同的构成；与“模式”是同一协同的两种视角。", level: "B", tier: "支柱", broader: "体", part_of: "", doi: "10.5281/zenodo.23056450", traditional: "结构通常指系统各组成部分之间相对稳定的关系与组织方式；结构主义强调关系先于要素（索绪尔、列维-斯特劳斯），系统论则把结构与功能并置。", traditional_en: "Structure conventionally denotes the relatively stable relations and organization among a system’s components; structuralism holds that relations precede elements (Saussure, Lévi-Strauss), while systems theory pairs structure with function.", dst_full: "结构不是静态骨架，而是动力与规则协同的动态构成——它是存续域知识的单位。结构看构成、模式看连续性，二者是同一协同的两种视角。治水学的关键主张：知识的最小单位不是命题，而是结构判断。", dst_full_en: "Structure is not a static skeleton but the dynamic constitution of force-rule coordination — the unit of sustenance-domain knowledge. Structure sees composition, pattern sees continuity: two views of the same coordination. DST’s key claim: the minimal unit of knowledge is not the proposition but the structural judgement.", boundary: "两种读法并存；治水学的「结构」是存续域的知识单位，不取代结构主义或系统论的结构概念。", boundary_en: "Both readings coexist; DST’s structure is a unit of sustenance-domain knowledge and does not displace structuralist or systems-theoretic notions."}
   - {anchor: sustenance-priority, cat: "B · 本体论", code: "DST-B-11", name: "存续优先", en: "Sustenance Priority", desc: "治水学的工作假设：在哲学根本追问中，将“系统如何存续”置于“存在是什么”之前。", level: "B", tier: "支柱", broader: "存续", part_of: "三条命题", doi: "10.5281/zenodo.22783959"}
   - {anchor: perpetuity-of-flood, cat: "B · 本体论", code: "DST-B-12", name: "洪水永恒", en: "the Perpetuity of Flood", desc: "洪水（失序压力）永远存在、不可根除——治水的前提认知。", level: "B", tier: "支柱", broader: "洪水", part_of: "三条命题", doi: "10.5281/zenodo.20372186"}
-  - {anchor: practice-precedence, cat: "B · 本体论", code: "DST-B-13", name: "治水实践先在", en: "the Primacy of Sustenance Practice", desc: "实践是理解存续相关属性的构成性方式，系统的存续属性在治水实践中生成并维持。", level: "B", tier: "支柱", broader: "治水实践", part_of: "三条命题", doi: "10.5281/zenodo.22789923"}
+  - {anchor: practice-precedence, cat: "B · 本体论", code: "DST-B-13", name: "治水实践先在", en: "the Primacy of Sustenance Practice", desc: "实践是理解存续相关属性的构成性方式，系统的存续属性在治水实践中生成并维持。", level: "B", tier: "支柱", broader: "治水实践", part_of: "三条命题", doi: "10.5281/zenodo.22789922"}
   - {anchor: three-waves, cat: "C · 动力层", code: "DST-C-01", name: "三浪", en: "the Three Waves", desc: "三种普适动能——突破性动能、稳定性动能、方向性动能；“技术浪／制度浪／思想浪”是隐喻命名，非定义本身。", level: "C", tier: "核心", broader: "体", part_of: "", doi: "10.5281/zenodo.22795174"}
   - {anchor: breakthrough-force, cat: "C · 动力层", code: "DST-C-02", name: "突破性动能", en: "Breakthrough Force", desc: "三浪之一：提供“能改变”的能力，服从累积-加速逻辑，变动周期以月-季计。", level: "C", tier: "延伸", broader: "三浪", part_of: "三浪", doi: "10.5281/zenodo.22795174"}
   - {anchor: stability-force, cat: "C · 动力层", code: "DST-C-03", name: "稳定性动能", en: "Stability Force", desc: "三浪之一：提供“能持续”的能力，服从程序-周期逻辑，变动周期以年-十年计。", level: "C", tier: "延伸", broader: "三浪", part_of: "三浪", doi: "10.5281/zenodo.22795174"}
