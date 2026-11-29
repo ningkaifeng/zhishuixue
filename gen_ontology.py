@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""生成 dst-ontology.json —— 治水学诊断本体（v0.1）
+"""生成 dst-ontology.json —— 治水学诊断本体（v0.2）
 
 铁律：每一条概念/关系/取值/判据都来自知识库已有文档，逐条标注 source，
 不虚拟创造。三条权威源：
@@ -59,11 +59,11 @@ entities = [
     {"id": "op-consensus", "name": "共识凝聚（祭祀）", "en": "Consensus Cohesion (Sacrificing)",
      "definition": "规则引导动力去凝聚共识、校准方向、协调集体行动；作用对象是主体间关系。",
      "termId": "DST-D-04", "termUrl": "https://zhishuixue.com/glossary.html#sacrificing", "source": S1},
-    {"id": "state", "name": "状态（四态）", "en": "State",
-     "definition": "系统能否维持自身。由「约束可调性 × 状态生成能力」两维度组合出四个互斥且穷尽态。落点是动态张力曲线在当下的位置标注，不是封死的静态标签。",
+    {"id": "state", "name": "状态（五态）", "en": "State",
+     "definition": "系统能否维持自身。由「约束可调性 × 状态生成能力」两维度组合出五个互斥且穷尽态（适应／危机重构／讳锁／锁定／崩溃）。落点是动态张力曲线在当下的位置标注，不是封死的静态标签。",
      "source": S2 + " §4.1"},
     {"id": "constraint-mutability", "name": "约束可调性", "en": "Constraint Mutability",
-     "definition": "约束本身是否还可调（可调／固化），是状态诊断的第一维度。",
+     "definition": "约束本身是否还可调，是状态诊断的第一维度。四分类：可调／讳锁／固化／破裂（broken）。",
      "source": S2 + " §4.1"},
     {"id": "state-generation", "name": "状态生成能力", "en": "State Generation",
      "definition": "系统能否正常生成核心状态，以「产出能不能成活」为准（不是「有没有在动」）。",
@@ -189,7 +189,7 @@ ontology = {
     "schema": "dst-ontology/1.0",
     "title": "治水学诊断本体",
     "titleEn": "DST Diagnosis Ontology",
-    "version": "v0.1",
+    "version": "v0.2",
     "generatedAt": NOW,
     "license": "CC BY 4.0",
     "maintainer": "宁凯峰（独立研究者）· ORCID 0009-0001-4414-6058",
