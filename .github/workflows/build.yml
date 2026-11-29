@@ -6,6 +6,7 @@ on:
     paths:
       - "papers.yml"
       - "cases.yml"
+      - "questions.json"
       - "thoughts.yml"
       - "specimens.yml"
       - "build.py"

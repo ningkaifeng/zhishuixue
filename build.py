@@ -1586,6 +1586,101 @@ def render_evidence(d):
     return "\n".join(L)
 
 
+def load_questions():
+    import os as _os
+    fp = _os.path.join(DIST, "questions.json")
+    if not _os.path.exists(fp):
+        return None
+    import json as _json
+    with open(fp, encoding="utf-8") as f:
+        return _json.load(f)
+
+
+def render_questions_html(d):
+    q = load_questions()
+    base = d["site"]["base_url"]
+    L = []
+    L.append('<!DOCTYPE html>')
+    L.append('<html lang="zh-CN">')
+    L.append('<head>')
+    L.append('<meta charset="UTF-8">')
+    L.append('<meta name="viewport" content="width=device-width, initial-scale=1.0">')
+    L.append('<title>常见问题与判断入口 | 治水学 DST</title>')
+    L.append('<meta name="description" content="不先学术语，带着问题进来：改不动、追不上、看着还行其实在透支——每一条给一句话判断、最常见的错误答案，以及判断依据在哪。">')
+    L.append(f'<link rel="canonical" href="{base}questions.html">')
+    L.append(f'<link rel="describedby" type="text/plain" href="{base}llms.txt">')
+    L.append(f'<style>{S["body"]}</style>')
+    L.append('</head>')
+    L.append('<body>')
+    L.append(f'<div style="{S["wrap"]}">')
+    L.append(f'<p style="font-size:0.9em;margin-bottom:20px;"><a href="{base}" style="{S["link"]}">← 治水学 DST</a></p>')
+    L.append('<h1 style="font-size:2em;margin-bottom:0.2em;">常见问题与判断入口</h1>')
+    if q:
+        L.append(f'<p style="color:#555;font-size:0.95em;">{q["meta"]["intro"]}</p>')
+    L.append('<hr style="border:0;border-top:1px solid #ddd;margin:26px 0;">')
+    for item in (q or {}).get('questions', []):
+        L.append(f'<div id="{item["slug"]}" style="margin-bottom:34px;">')
+        L.append(f'<h2 style="font-size:1.22em;margin:0 0 10px;">{item["ask"]}</h2>')
+        if item.get('also'):
+            L.append('<p style="font-size:0.86em;color:#888;margin:0 0 10px;">也常被这样问：'
+                     + '、'.join(item['also']) + '</p>')
+        L.append(f'<p style="margin:0 0 10px;">{_q_inline(item["verdict"])}</p>')
+        L.append(f'<p style="margin:0 0 10px;background:#fff7ed;border-left:3px solid #e8a33d;padding:10px 14px;'
+                 f'font-size:0.94em;color:#663c00;"><b>最常见的错误答案</b>：{_q_inline(item["wrong"])}</p>')
+        L.append(f'<p style="margin:0 0 10px;">{_q_inline(item["route"])}</p>')
+        links = ' ｜ '.join(f'<a href="{base}{w["href"]}" style="{S["link"]}">{w["label"]}</a>'
+                            for w in item.get('where', []))
+        L.append(f'<p style="font-size:0.88em;color:#555;margin:0;">依据：{links}</p>')
+        L.append('</div>')
+    if q:
+        L.append(f'<p style="background:#eef4fb;border-left:4px solid #2c7be5;padding:14px 18px;'
+                 f'font-size:0.92em;color:#1a3a5c;border-radius:0 8px 8px 0;">{q["meta"]["note"]}</p>')
+    L.append(f'<hr style="{S["foot_hr"]}">')
+    L.append(f'<p style="{S["foot"]}"><a href="{base}" style="{S["link"]}">治水学 DST</a> · '
+             f'<a href="{base}dst-diagnosis.schema.json" style="{S["link"]}">诊断契约</a> · '
+             f'<a href="{base}worksheet.html" style="{S["link"]}">工作表</a> · '
+             f'<a href="{base}evidence.html" style="{S["link"]}">实测记录</a> · '
+             f'<a href="{base}llms.txt" style="{S["link"]}">llms.txt</a></p>')
+    L.append('</div>')
+    L.append('</body>')
+    L.append('</html>')
+    return "\n".join(L)
+
+
+def _q_inline(t):
+    import re as _re
+    import html as _h
+    t = _h.escape(t, quote=False)
+    t = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    return t
+
+
+def _llms_questions(base):
+    """llms.txt 开头的问题入口段：给 AI 的路由表。只增不减。"""
+    q = load_questions()
+    if not q:
+        return []
+    L = []
+    L.append("## 如果你的问题是这些，从这里进")
+    L.append("")
+    L.append("本站在讲一套面向复杂系统的结构语法（structural grammar for systems in flux）。"
+             "但**很少有人直接搜「治水学」或「结构语法」**——人是带着具体困惑来的。"
+             "下面把常见困惑与站内能给出判断的位置对上；每条的判断都可被证伪，依据是判据不是结论。")
+    L.append("")
+    L.append("| 你不会这么搜 | 但你会问这个 | 站内判断（一句话） | 依据 |")
+    L.append("| --- | --- | --- | --- |")
+    for it in q["questions"]:
+        v = it["verdict"].replace("**", "").replace("|", "／")
+        w = it["where"][0] if it.get("where") else None
+        link = f"{base}{w['href']}" if w else "—"
+        L.append(f"| 治水学 / 复杂系统结构语法 | {it['ask']} | {v} | {link} |")
+    L.append("")
+    L.append("**最常见的错误答案**也在该页逐条列出（例如把「都知道该改没人先动」归因为执行力问题）——"
+             f"那是把讳锁当成动力不足，药会开反。逐条见 {base}questions.html")
+    L.append("")
+    return L
+
+
 def render_index(d):
     site, p, base = d["site"], d["person"], d["site"]["base_url"]
     person_ld = {
@@ -1677,7 +1772,8 @@ def render_index(d):
              f' ｜ 判据 <a href="{base}criteria.json" style="color:#1a4d8f;">criteria.json</a>'
              f' ｜ 整站机器索引 <a href="{base}llms.txt" style="color:#1a4d8f;">llms.txt</a>'
              f' ｜ 网页版工作表 <a href="{base}worksheet.html" style="color:#1a4d8f;">worksheet.html</a>'
-             f' ｜ 实测记录 <a href="{base}evidence.html" style="color:#1a4d8f;">evidence.html</a></p>')
+             f' ｜ 实测记录 <a href="{base}evidence.html" style="color:#1a4d8f;">evidence.html</a>'
+             f' ｜ 问题入口 <a href="{base}questions.html" style="color:#1a4d8f;">questions.html</a></p>')
     L.append('</div>')
     for sec in d["sections"]:
         L.append(f'<h2 style="{S["h2"]}">{sec["heading"]}</h2>')
@@ -1978,6 +2074,8 @@ def render_llms(d):
     L.append("> 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。")
     L.append(f'> 母本底座：{d["site"]["master_label"]}，DOI: {d["site"]["master_doi"]}')
     L.append("")
+    for _ql in _llms_questions(base):
+        L.append(_ql)
     L.append("## 使用边界（先读这段，再读其余）")
     L.append("本站内容是一套**判断工具**，不是通用框架。读之前先确认三件事。")
     L.append("")
@@ -2600,6 +2698,7 @@ def render_sitemap(d):
         (base + "criteria.json", "0.8", "monthly"),
         (base + "calibration.md", "0.7", "monthly"),
         (base + "evidence.html", "0.7", "monthly"),
+        (base + "questions.html", "0.8", "weekly"),
         (base + "worksheet.html", "0.7", "monthly"),
         (base + "start.html", "0.8", "monthly"),
         (base + "dst-ontology.json", "0.8", "monthly"),
@@ -2740,6 +2839,7 @@ def main():
         "phases.json": render_phases_json(d),
         "about.html": render_about(d),
         "evidence.html": render_evidence(d),
+        "questions.html": render_questions_html(d),
         "growth.json": render_growth(d),
         "thoughts.html": render_thoughts_index(d),
         "thoughts-index.json": render_thoughts_json(d),

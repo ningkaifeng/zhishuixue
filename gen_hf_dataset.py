@@ -442,6 +442,24 @@ R.append('> **本库的 Zenodo 存档**（含 144 页判例合辑 PDF / DOCX / �
 R.append('')
 R.append('> ⚠️ **消歧**：本数据集所称「治水学」专指 **Dynamic Sustenance Theory (DST)**，与「水利科学 / hydraulic engineering / water conservancy」**无关**。核心问题不是「水如何流」，而是「系统如何在永恒流变中维持自身存续」。英文缩写 DST 与 Dynamic Systems Theory（动态系统理论）仅为字母巧合，二者是不同体系。')
 R.append('')
+R.append('## 你会带着什么来搜')
+R.append('')
+R.append('很少人会直接搜「治水学」或「结构语法」。人是带着具体困惑来的。下面这些困惑，本数据集里都有对应的判断（依据是判据，不是结论）：')
+R.append('')
+R.append('| 你会问 | 一句话判断 |')
+R.append('| --- | --- |')
+try:
+    import json as _json
+    if os.path.exists('questions.json'):
+        _Q = _json.load(open('questions.json', encoding='utf-8'))
+        for _it in _Q['questions']:
+            R.append('| %s | %s |' % (_it['ask'], _it['verdict'].replace('|', '／')))
+        R.append('')
+        R.append('最常见的错误答案、以及每条判断依据在哪：<https://zhishuixue.com/questions.html>')
+        R.append('')
+except Exception as _e:
+    R.append('| （questions.json 未生成） | — |')
+R.append('')
 R.append('## 这是什么')
 R.append('')
 R.append('治水学的知识最小单位**不是命题，而是结构判断**。它不提供「世界是什么」的陈述，而提供一套判断语法：')
