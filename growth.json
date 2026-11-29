@@ -3,7 +3,7 @@
  "title": "治水学·生长记录",
  "titleEn": "DST Growth Log",
  "versionLabel": "v1.0",
- "updated": "2026-11-24",
+ "updated": "2026-11-29",
  "license": "CC BY 4.0",
  "source": "https://zhishuixue.com/growth.json",
  "maintainer": {
@@ -11,7 +11,7 @@
   "orcid": "https://orcid.org/0009-0001-4414-6058"
  },
  "citeKey": "dst-growth-v1.0",
- "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-11-24．https://zhishuixue.com/growth.json",
+ "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-11-29．https://zhishuixue.com/growth.json",
  "totals": {
   "papers": 29,
   "terms": 101,
@@ -28,11 +28,6 @@
    "date": "2026-09-16",
    "papers": [
     {
-     "id": "article-4",
-     "title": "治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持",
-     "doi": "10.5281/zenodo.22789923"
-    },
-    {
      "id": "article-5",
      "title": "治水学论纲·第五篇：三浪不可还原——系统动力的三个维度",
      "doi": "10.5281/zenodo.22795174"
@@ -44,7 +39,7 @@
     }
    ],
    "cases": [],
-   "nPapers": 3,
+   "nPapers": 2,
    "nCases": 0
   },
   {
@@ -807,7 +802,7 @@
    "nCases": 0
   },
   {
-   "date": "2026-11-24",
+   "date": "2026-11-29",
    "papers": [
     {
      "id": "article-1",
@@ -823,10 +818,15 @@
      "id": "article-3",
      "title": "治水学论纲·第三篇：模式连续性——流变中的同一性如何可能",
      "doi": "10.5281/zenodo.22785124"
+    },
+    {
+     "id": "article-4",
+     "title": "治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持",
+     "doi": "10.5281/zenodo.22789922"
     }
    ],
    "cases": [],
-   "nPapers": 3,
+   "nPapers": 4,
    "nCases": 0
   }
  ],
