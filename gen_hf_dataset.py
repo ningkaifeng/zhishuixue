@@ -374,6 +374,16 @@ L.append('\n---\n')
 L.append('引用：%s\n' % crit['citedAs'])
 io.open(f'{OUT}/dst-criteria.md', 'w', encoding='utf-8').write('\n'.join(L))
 
+# ---------------- 3.5 诊断契约（可直接照做的机器文件） ----------------
+import shutil as _sh
+for _f in ['dst-diagnosis.schema.json', 'dst-diagnosis.examples.json']:
+    if os.path.exists(_f):
+        _sh.copy(_f, f'{OUT}/{_f}')
+        print('  契约文件', _f, os.path.getsize(f'{OUT}/{_f}'), 'B')
+    else:
+        print('  [warn] 缺少', _f)
+
+
 # ---------------- 4. README.md ----------------
 R = []
 R.append('---')
@@ -452,6 +462,8 @@ R.append('| `dst-thoughts.jsonl` | 思想显影：五段框架（边界 / 威胁
 R.append('| `dst-specimens.jsonl` | 复杂治理标本：T0 事前判断 / 四态落点 / 杠杆点 / 双向证伪条件 / T1 观测节点 | %d |' % len(specimens))
 R.append('| `dst-concepts.jsonl` | 概念卡：定义 + 层级位置 + 真实判例实例 + 适用／不适用条件 + DOI | %d |' % len(terms['terms']))
 R.append('| `dst-criteria.md` | 结构显影判据：第零步承压检验 / 六要素逐项判据 / 换承载物测试 / 可传承四问 / 质检清单 / **失效边界三判据 / 校准说明** | 1 份 |')
+R.append('| `dst-diagnosis.schema.json` | **诊断契约（机器可读）**：系统诊断 / 事件显影的输入输出 JSON Schema，含六条命中即停的守卫、13 条输出前自检、三条边界区分 | 1 份 |')
+R.append('| `dst-diagnosis.examples.json` | **契约的完整示例**：3 个正例（可判 / 判不了 / 讳锁）+ 3 个负例（含逐条错因）——多数 agent 照抄示例甚于执行 schema | 1 份 |')
 R.append('')
 R.append('## 数据结构')
 R.append('')
@@ -520,7 +532,20 @@ R.append('for c in hits:')
 R.append('    print(c["id"], c["title"], "|", c["reusable_condition"])')
 R.append('```')
 R.append('')
-R.append('### 3. 直接读完整知识包')
+R.append('### 3. 让 Agent 照契约做一次诊断（推荐）')
+R.append('')
+R.append('本数据集带两个可直接抓取的契约文件：`dst-diagnosis.schema.json`（接口定义）与 `dst-diagnosis.examples.json`（正反例）。')
+R.append('')
+R.append('用法：把两份文件全文喂给模型，再附上一段材料，要求它按 schema 输出——模型就会给出结构化的诊断，')
+R.append('包含五态落点、三动能与三类操作的状态、杠杆点、双向证伪条件，并在 `keyFacts` 里交代「凭什么这么判、材料给没给」。')
+R.append('')
+R.append('**契约里写死的东西（模型不必推测）**：什么时候不该用（六条守卫）、输出前自检什么（13 条）、')
+R.append('讳锁与固化怎么分（看「谁在挡」）、崩溃了不能撤诊断（要判 collapse / crisis-restructuring 并给救援优先项）、')
+R.append('被要求判对错时必须声明「判断权在承压者」、`judgeable:false` 只有四种法定理由。')
+R.append('')
+R.append('实测记录（含失败项与据此改动的条款）：<https://zhishuixue.com/evidence.html>；用例与判分脚本：<https://github.com/ningkaifeng/zhishuixue/tree/main/regression>')
+R.append('')
+R.append('### 4. 直接读完整知识包')
 R.append('')
 R.append('单文件全量版（判据 + %d 篇判例 + %d 术语 + 治水历）：<https://zhishuixue.com/knowledge-pack.json>' % (CASE_COUNT, TERM_COUNT))
 R.append('')
