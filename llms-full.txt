@@ -3658,11 +3658,11 @@
   衡量动力层与规则层适配程度的指标（K 值）。
   > https://zhishuixue.com/glossary.html#force-rule-adaptability
 - **体**（Ti (the force–rule coordination structure)）｜ DST-B-07 ｜ 核心 ｜ 上位：存续
-  动力-规则协同的内在结构（不是动力层）；由动力层（三浪）与规则层（三元）协同构成。
+  动力-规则协同的内在结构（不是动力层）；由动力层（三浪）与规则层（三元）协同构成。体不可直接观察，只能由相（可观察的结构事实）往回推；推不出时须标 judgeable: false，不许硬填。
   > 与 动力-规则协同 是同一协同的两种视角。
   > https://zhishuixue.com/glossary.html#ti
 - **相**（Xiang (characteristic states)）｜ DST-B-08 ｜ 支柱 ｜ 上位：体
-  体（动力-规则协同结构）所呈现出的特征状态（事后描述的观察视角，不是独立层）；按三元操作归类为疏浚型／方舟型／祭祀型（形容词性）。
+  体（动力-规则协同结构）所呈现出的特征状态（事后描述的观察视角，不是独立层）；按三元操作归类为疏浚型／方舟型／祭祀型（形容词性）。相即关于系统结构的事实判断（五态即其具体形态），其依据是体。
   > https://zhishuixue.com/glossary.html#xiang
 - **体相关系**（Ti-Xiang Correlation）｜ DST-B-09 ｜ 支柱 ｜ 上位：体
   体（动力-规则协同的内在结构）与其呈现出的特征状态（相）之间的关系；特征是体的征兆，特征失衡须回溯至动力-规则失配来处理。
