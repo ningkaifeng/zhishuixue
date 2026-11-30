@@ -59,11 +59,14 @@ def main():
     prev = call("GET", f"{API}/{PREV}").json()
     cur = str(prev["metadata"].get("version", ""))
     print("旧记录:", prev.get("doi"), "| version:", cur, "| files:", len(prev.get("files", [])))
+    def vt(v):
+        return tuple(int(x) for x in str(v).split(".") if x.isdigit()) or (0,)
+
     if cur.startswith(VERSION):
         print(f"已是 {VERSION}，跳过")
         return
-    if cur.startswith("2.") and cur != VERSION:
-        print(f"!! 当前是 {cur}，比目标高，跳过以免版本倒退")
+    if vt(cur) > vt(VERSION):
+        print(f"!! 当前 {cur} 高于目标 {VERSION}，跳过以免版本倒退")
         return
 
     draft = call("POST", f"{API}/{PREV}/actions/newversion").json()
