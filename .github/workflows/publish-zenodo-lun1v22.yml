@@ -1,0 +1,26 @@
+name: Publish DST Outline Ch.1 (v2.2 体相补句)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/lun1v22/publish.py"
+      - "zenodo-release/lun1v22/DST-Outline-1-Question-Domain-Replacement-v2.2.pdf"
+      - "zenodo-release/lun1v22/DST-Outline-1-Question-Domain-Replacement-v2.2.docx"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish v2.2 (Ch.1)
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/lun1v22/publish.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/lun1v22/result.json || true
