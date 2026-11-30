@@ -131,13 +131,17 @@
   （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24643153）
   ⚠ v2.1 首次与本系列对齐：新增 5.4「本篇的失效边界」，落在两层——F1（存续相关属性在材料上不可观测，则总设定没有对象）与 F3（分析框架不产生可反驳判断，则只是一句方法论口号），并说明前者先于后者。另：doi 字段原误填首版版本 DOI（22789923），已修正为概念 DOI（22789922）。 见 https://zhishuixue.com/calibration.md
 - 第五篇：三浪不可还原——系统动力的三个维度
-  https://doi.org/10.5281/zenodo.22795174
+  https://doi.org/10.5281/zenodo.22795173
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688711）
 - 第六篇：三元互斥穷尽——规则约束的三种元操作
-  https://doi.org/10.5281/zenodo.22805434
+  https://doi.org/10.5281/zenodo.22805433
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688718）
 - 第七篇：体相关系——动力层与特征层的生成耦合
-  https://doi.org/10.5281/zenodo.22821896
+  https://doi.org/10.5281/zenodo.22821895
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688723）
 - 第八篇：分层异步——动力-规则共生的核心机制
-  https://doi.org/10.5281/zenodo.22842961
+  https://doi.org/10.5281/zenodo.22842960
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688727）
 - 第九篇：语法锁定——失配在结构层的制度化沉淀
   https://doi.org/10.5281/zenodo.23113642
 
