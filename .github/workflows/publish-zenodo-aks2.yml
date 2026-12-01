@@ -1,0 +1,28 @@
+name: Publish AKS Books (v2.0)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/aks2/publish.py"
+      - "zenodo-release/aks2/DST-Civilization-Carrier-Independence-v2.0.pdf"
+      - "zenodo-release/aks2/DST-Civilization-Carrier-Independence-v2.0.docx"
+      - "zenodo-release/aks2/DST-Civilization-Autonomous-Knowledge-v2.0.pdf"
+      - "zenodo-release/aks2/DST-Civilization-Autonomous-Knowledge-v2.0.docx"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish v2.0
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/aks2/publish.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/aks2/result.json || true
