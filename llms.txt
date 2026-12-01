@@ -126,16 +126,16 @@
   （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688711）
 - 第六篇：三元互斥穷尽——规则约束的三种元操作
   https://doi.org/10.5281/zenodo.22805433
-  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688718）
+  （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24733453）
 - 第七篇：体相关系——体与相的生成耦合
   https://doi.org/10.5281/zenodo.22821895
-  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688723）
+  （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24733454）
 - 第八篇：分层异步——动力-规则共生的核心机制
   https://doi.org/10.5281/zenodo.22842960
-  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24688727）
+  （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24733456）
 - 第九篇：语法锁定——失配在结构层的制度化沉淀
   https://doi.org/10.5281/zenodo.23113641
-  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24702636）
+  （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24733461）
 
 **零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：
   https://zhishuixue.com/worksheet.html

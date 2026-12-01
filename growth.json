@@ -3,7 +3,7 @@
  "title": "治水学·生长记录",
  "titleEn": "DST Growth Log",
  "versionLabel": "v1.0",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "license": "CC BY 4.0",
  "source": "https://zhishuixue.com/growth.json",
  "maintainer": {
@@ -11,7 +11,7 @@
   "orcid": "https://orcid.org/0009-0001-4414-6058"
  },
  "citeKey": "dst-growth-v1.0",
- "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-01．https://zhishuixue.com/growth.json",
+ "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-02．https://zhishuixue.com/growth.json",
  "totals": {
   "papers": 26,
   "terms": 101,
@@ -780,7 +780,7 @@
    "nCases": 0
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "papers": [
     {
      "id": "article-6",
@@ -796,15 +796,7 @@
      "id": "article-8",
      "title": "治水学论纲·第八篇：分层异步——动力-规则共生的核心机制",
      "doi": "10.5281/zenodo.22842960"
-    }
-   ],
-   "cases": [],
-   "nPapers": 3,
-   "nCases": 0
-  },
-  {
-   "date": "2026-12-01",
-   "papers": [
+    },
     {
      "id": "article-9",
      "title": "治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀",
@@ -812,7 +804,7 @@
     }
    ],
    "cases": [],
-   "nPapers": 1,
+   "nPapers": 4,
    "nCases": 0
   }
  ],
