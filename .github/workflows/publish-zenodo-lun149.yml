@@ -1,0 +1,30 @@
+name: Publish DST Outline Ch.1/4/9 (2026-12-01 口径轮)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/lun149/publish.py"
+      - "zenodo-release/lun149/DST-Outline-1-Question-Domain-Replacement-v2.3.pdf"
+      - "zenodo-release/lun149/DST-Outline-1-Question-Domain-Replacement-v2.3.docx"
+      - "zenodo-release/lun149/DST-Outline-4-Practice-Primacy-v2.2.pdf"
+      - "zenodo-release/lun149/DST-Outline-4-Practice-Primacy-v2.2.docx"
+      - "zenodo-release/lun149/DST-Outline-9-Syntax-Lock-v2.0.pdf"
+      - "zenodo-release/lun149/DST-Outline-9-Syntax-Lock-v2.0.docx"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish Ch.1/4/9
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/lun149/publish.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/lun149/result.json || true
