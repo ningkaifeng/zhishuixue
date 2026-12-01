@@ -76,11 +76,14 @@ DETAILS_CSS = (
 
 # llms.txt 里的区块标题（与主页可见标题可不同）
 LLMS_HEADINGS = {
-    "volume-0": "治水学论纲·第零卷",
-    "main": "论文（治水学论纲系列）",
+    "theory": "理论体系（论纲第一至九篇 + 复杂系统治理语法）",
+    "epistemology": "认识论（从哪来 / 到哪为止）",
     "aks": "自主知识体系",
     "ai-gov": "英文扩展篇（AI治理）",
-    "genesis": "治水学·发生学卷",
+    "shadowing": "决策显影库·作业层",
+    "thought-shadowing": "思想显影库",
+    "calibration": "效力与校准",
+    "archive": "存档（早期文献，未在首页展示）",
 }
 CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
 
@@ -1776,12 +1779,10 @@ def render_index(d):
              f' ｜ 问题入口 <a href="{base}questions.html" style="color:#1a4d8f;">questions.html</a></p>')
     L.append('</div>')
     for sec in d["sections"]:
+        if sec.get("hidden"):
+            continue
         L.append(f'<h2 style="{S["h2"]}">{sec["heading"]}</h2>')
         intro = sec.get("intro")
-        if sec["id"] == "main":
-            _n = len([w for w in d["works"] if w["section"] == "main"])
-            _total = d["site"].get("series_total", 38)
-            intro = f'以下为已发布篇目，各篇独立成文，共享同一套核心框架。第{cn_num(_n + 1)}至第{cn_num(_total)}篇陆续发布中。'
         if intro:
             L.append(f'<p style="margin-top:0; color:#555;">{intro}</p>')
         _sec_works = [w for w in d["works"] if w["section"] == sec["id"]]
@@ -2072,7 +2073,8 @@ def render_llms(d):
         L.append("> " + m["positioning_en"])
         L.append("")
     L.append("> 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。")
-    L.append(f'> 母本底座：{d["site"]["master_label"]}，DOI: {d["site"]["master_doi"]}')
+    L.append('> 理论体系：以《治水学论纲》第一至九篇为准（逐篇 DOI，见下）。')
+    L.append(f'> 历史文本：{d["site"]["master_label"]}（工作底稿，DOI: {d["site"]["master_doi"]}）——2026 年 12 月起不再作为理论表述的权威出处。')
     L.append("")
     for _ql in _llms_questions(base):
         L.append(_ql)
@@ -2167,18 +2169,17 @@ def render_llms(d):
                 L.append(f'  （引用一律用概念 DOI；{_vl} 的版本记录：{doi_url(w["doi_version"])}）')
             if w.get("calibration_note"):
                 L.append(f'  ⚠ {w["calibration_note"]} 见 {base}calibration.md')
-        if sec["id"] == "grammar":
+        if sec["id"] == "theory":
             L.append("")
             L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：")
             L.append(f"  {base}worksheet.html")
             L.append(f"  {base}start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）")
             L.append("  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。")
-        if sec["id"] == "main":
-            _n = len([w for w in d["works"] if w["section"] == "main"])
+        if sec["id"] == "theory":
             _total = d["site"].get("series_total", 38)
             L.append("")
             L.append("## 系列说明")
-            L.append(f"治水学论纲共 {_total} 篇，最终形成完整理论体系。当前已发布至第 {_n} 篇，第 {_n + 1} 至第 {_total} 篇陆续发布中。")
+            L.append(f"治水学论纲共 {_total} 篇，最终形成完整理论体系。当前已发布至第 9 篇，第 10 至第 {_total} 篇陆续发布中。")
     L.append("")
     L.append("## 校准说明（2026-11-19，重要）")
     L.append("")
@@ -2334,7 +2335,7 @@ def render_llms(d):
     L.append("")
     L.append("## 引用规范（如何引用治水学）")
     L.append("引用治水学分四类，各有唯一口径；引用时**务必带上版本号 / 编号 / 锚点**，以保证精度。")
-    L.append(f'- **论文**：按 Zenodo DOI 版本化引用（每篇一个 DOI）。母本 DOI：{doi_url(d["site"]["master_doi"])}')
+    L.append(f'- **论文**：按 Zenodo DOI 版本化引用（每篇一个 DOI）。历史文本（工作底稿）DOI：{doi_url(d["site"]["master_doi"])}')
     L.append(f'- **术语母表（整表）**：{_author}．{_g_title}{_g_ver}．{_g_date}．{base}terms.json'
              + (f'（定义锚点：{g["definition_anchor"]}；英译锚点：{g["translation_anchor"]}）' if g.get("definition_anchor") else ''))
     L.append(f'- **单条术语**：在术语母表版次后附锚点 —— 例：{_author}．「疏浚」．{_g_title}{_g_ver}（{_g_date}）．{base}glossary.html#dredging')
@@ -2605,7 +2606,7 @@ def render_about(d):
         L.append(f'<li>Academia.edu：<a href="{p["academia"]}">{p["academia"]}</a></li>')
     if p.get("huggingface"):
         L.append(f'<li>Hugging Face 数据集：<a href="{p["huggingface"]}">{p["huggingface"]}</a></li>')
-    L.append(f'<li>母本 DOI：<a href="{doi_url(site["master_doi"])}">{site["master_doi"]}</a>（{site.get("master_label", "")}）</li>')
+    L.append(f'<li>历史文本（工作底稿）DOI：<a href="{doi_url(site["master_doi"])}">{site["master_doi"]}</a>（{site.get("master_label", "")}）</li>')
     L.append("</ul>")
     L.append("<h2>如何引用</h2>")
     L.append('<ul style="padding-left:20px;">')
