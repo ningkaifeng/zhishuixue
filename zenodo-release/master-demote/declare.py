@@ -74,6 +74,18 @@ def main():
     if not did:
         sys.exit("未定位到母本记录（20372186 及其邻号均未命中），需人工确认 deposition id")
     print("   命中:", did, "| doi:", rec.get("doi"), "| state:", rec.get("state"))
+    # 版本体检：确认这条是不是概念下的最新版本，否则读者看到的最新版不会有声明
+    try:
+        pub = requests.get(f"https://zenodo.org/api/records/{did}", timeout=60).json()
+        vers = pub.get("versions", {})
+        allv = vers.get("hits", {}).get("hits", []) if isinstance(vers, dict) else []
+        print(f"   概念 DOI: {pub.get('conceptdoi') or pub.get('conceptrecid')} | 是否最新版 is_latest={pub.get('is_latest')} | 版本数={len(allv)}")
+        for v in allv:
+            print(f"      - {v.get('id')} | v{v.get('metadata',{}).get('version')} | latest={v.get('is_latest')} | {v.get('metadata',{}).get('publication_date')}")
+        if pub.get("is_latest") is False:
+            print("   ⚠️ 这条不是最新版本 —— 声明需同时加到最新版本记录上")
+    except Exception as e:
+        print("   版本体检失败:", str(e)[:80])
 
     old = rec.get("metadata", {}).get("description", "")
     print("   当前描述长度:", len(old))
