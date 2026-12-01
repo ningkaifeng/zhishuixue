@@ -5,13 +5,49 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
   </author>
   <rights>CC BY 4.0 — 署名「宁凯峰 / 治水学（DST）」即可自由使用</rights>
   <generator uri="https://zhishuixue.com/">build.py</generator>
+  <entry>
+    <title>治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀</title>
+    <link href="https://doi.org/10.5281/zenodo.23113641"/>
+    <id>https://doi.org/10.5281/zenodo.23113641</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <published>2026-12-01T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出并论证语法锁定——失配在结构层的制度化沉淀。本文论证：失配到锁定之间，不是时间量的延长，而是两次质性跃迁——第一次是系统丧失动态调整能力（失配沉淀为锁定模式），第二次是这种状态在语法结构中制度化（锁定模式沉淀为语法锁定）。语法锁定的本质是耦合停止工作：动力层已经变化，规则权重不再据此调整，二者不再互为条件。判断共生是否断裂，看的不是权重的高低，是权重还动没动——动，则强也是共生；不动，则均也是断裂。据此，语法锁定分为三种类型（疏浚锁定、方舟锁定、祭祀锁定），各断裂一条核心命题。本文进一步论证两项限定：其一，型只修饰特征、不修饰系统，锁定不是某一型特征的样子，是两个时点之间的关系，静态的权重分布判不出锁定；其二，本概念在效力上是诊断类型，与病理学的分类相当，是经验性的、可修订的，不是真值判断。本文并为语法锁定的判定规则提供理论根据与完整形态，给出可证伪条件与诊断边界。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作</title>
+    <link href="https://doi.org/10.5281/zenodo.22805433"/>
+    <id>https://doi.org/10.5281/zenodo.22805433</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出规则约束的三种元操作——源头改造（疏浚）、底线守护（方舟）、共识凝聚（祭祀）——并证明三者互斥且穷尽。本文证明：同一规则操作在同一时间的主导意图只能属于三类之一，其可观测代理是资源流向；不存在第四种作用对象；学习、奖惩、规划等复杂操作均可归约为三元的组合。本文进一步论证三元操作与三浪的体相关系——三浪是动力层，三元操作是规则层，三元特征构成相；体是动力-规则协同的内在结构，相是这一结构呈现出的特征状态。本文与奥斯特罗姆制度理论、帕森斯AGIL框架、路径依赖理论进行对话，并在个人、组织、国家、文明四个尺度上展示框架的经验可及性。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第七篇：体相关系——体与相的生成耦合</title>
+    <link href="https://doi.org/10.5281/zenodo.22821895"/>
+    <id>https://doi.org/10.5281/zenodo.22821895</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出并论证体相关系——体与相之间的生成耦合关系。本文表明：三元特征不是与三浪并列的另一套动力，而是三浪被规则约束引导后呈现出的特征状态。体是动力-规则协同的内在结构，相是这一结构呈现出的特征状态。动力是“是什么”，特征是“动力被管成了什么样”。本文进一步论证：三元特征的结构性失衡不能直接通过“调整三元特征”来修复——因为特征的结构性状态不是可直接调整的，它是被生成的。必须追溯到三浪的失配，调整规则约束引导的配置，进而改变三元特征。这是治水学诊断逻辑的核心机制：从相往动力层追，再看规则配置动没动。本文论证体相耦合的三种模式——匹配、失配、锁定——并揭示语法锁定作为体相耦合断裂的结构性条件。本文与帕森斯AGIL框架、结构功能主义、系统动力学进行对话，并在个人、组织、国家、文明四个尺度上展示体相耦合的经验可及性。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第八篇：分层异步——动力-规则共生的核心机制</title>
+    <link href="https://doi.org/10.5281/zenodo.22842960"/>
+    <id>https://doi.org/10.5281/zenodo.22842960</id>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <published>2026-11-30T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出并论证分层异步——动力-规则共生的核心机制。本文论证：无动力则系统僵化消亡，无规则则动力崩溃失控。动力需要规则提供稳定预期和协作框架，规则需要动力突破旧规则、建立新规则。本文进一步论证：动力与规则的动态适配不是静态均衡，而是持续的相互调整过程。这个过程永远无法完全闭合，因为三浪异步（时间维度的不同步）与分层异步（结构维度的非同步耦合）共同构成了结构性条件。本文在分层异步条件下重新定义“三浪失配”——动力层与规则层之间持续进行的、永远无法完全闭合的动态适配过程，其可观测形态是“响应缺口”。匹配是响应缺口未导致功能损害持续累积的状态，不是失配的消除。失配才是系统的结构性常态。本文与系统动力学、复杂适应系统理论、结构功能主义进行对话，并在个人、组织、国家、文明四个尺度上展示动力-规则共生的经验可及性。</summary>
+  </entry>
   <entry>
     <title>不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）</title>
     <link href="https://doi.org/10.5281/zenodo.24436102"/>
@@ -335,41 +371,5 @@
     <published>2026-11-03T00:00:00Z</published>
     <category term="判例"/>
     <summary>秦二世时，丞相赵高图谋作乱、恐群臣不听，乃设验：牵鹿献于二世，当众说"这是马"。二世说"丞相误邪？谓鹿为马"，问左右，群臣或默、或言马以阿顺赵高、或言鹿。赵高暗中以法陷害那些说鹿的人，此后群臣皆畏高。核心是：用荒谬命题逼出附与抗，一次清点出"谁可用、谁要除"。</summary>
-  </entry>
-  <entry>
-    <title>B-0038｜约法三章</title>
-    <link href="https://zhishuixue.com/cases/B-0038.html"/>
-    <id>https://zhishuixue.com/cases/B-0038.html</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <published>2026-11-02T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>秦末刘邦先入关中，面对"父老苦秦苛法久矣"的旧秩序，没有沿用秦法、杀降立威或据宫享乐，而是约法三章：废秦苛法、只留"杀人者死、伤人及盗抵罪"三条底线，还军霸上、封存府库、推辞犒劳以证诚意。秦人大喜，争献牛酒，"唯恐沛公不为秦王"。核心是：旧法已失人心时，用"做减法"删到恰到好处，最能换回民心。</summary>
-  </entry>
-  <entry>
-    <title>决策显影库 · 结构判例集</title>
-    <link href="https://doi.org/10.5281/zenodo.23664767"/>
-    <id>https://doi.org/10.5281/zenodo.23664767</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>把治水学的显影方法用于真实历史、商业与治理决策，把每个决策还原成一套可检验的六要素结构（情境／信号／排除／行动／预期／修正）。Zenodo v1.1 合辑定本收录 43 篇：A 基层治理 4 篇、B 历史判例（三十六计系列，全 36 篇已完结）36 篇、C 企业管理 2 篇、E 宏观案例 1 篇。v1.1 相对 v1.0 新增 B-0032 空城计至 B-0036 走为上 5 篇；判例接口统一为「族·细分（通俗解释）」格式，并同步登记 41 条全词到治水历刻度的映射，案例挂载精度不变。每篇含六要素全文、接口与杠杆落点、信源备注与记录人备注。附 216 页合辑 PDF、可编辑 DOCX 与结构化索引 cases-index.json。只显影结构，不判对错。</summary>
-  </entry>
-  <entry>
-    <title>B-0037｜萧规曹随</title>
-    <link href="https://zhishuixue.com/cases/B-0037.html"/>
-    <id>https://zhishuixue.com/cases/B-0037.html</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>西汉初年，萧何任相国定下一整套制度后去世，曹参继任，面对「新官上任要不要改旧制」的节点，选择「举事无所变更，一遵萧何约束」：日夜饮酒挡下提意见的人，用「高帝与萧何定天下、法令既明」回应惠帝质疑，并选厚重长者、斥务名之吏。守旧制三年，「载其清净，民以宁一」，为文景之治铺路。核心是：系统刚稳定、还在恢复期时，「不改」就是最有效的作为。</summary>
-  </entry>
-  <entry>
-    <title>B-0036｜走为上</title>
-    <link href="https://zhishuixue.com/cases/B-0036.html"/>
-    <id>https://zhishuixue.com/cases/B-0036.html</id>
-    <updated>2026-10-31T00:00:00Z</updated>
-    <published>2026-10-31T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>南宋开禧二年，毕再遇与金人对垒，金兵日益增多、宋军难与争锋。毕再遇判断「敌势全胜、不能战」，走为上：一夜拔营撤退，留旗帜于营、缚生羊悬于鼓上，羊挣扎击鼓不断，金人数日方觉是空营，追之已远，宋军全师而退。走为上的核心是「降则全败、和则半败、走则未败」——全军还在，才有转机。</summary>
   </entry>
 </feed>
