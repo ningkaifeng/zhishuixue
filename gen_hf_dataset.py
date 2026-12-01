@@ -34,6 +34,16 @@ CASE_LATEST = max((c.get('date', '') for c in cases), default='')
 CASE_COUNT = len(cases)
 TERM_COUNT = terms.get('count') or len(terms.get('terms', []))
 
+# ---- 母表 / 判据 / 数据集自身版本（一律读源，勿硬编码）----
+_GL = _pd.get('glossary', {}) or {}
+GLOSS_VER = _GL.get('version_label', 'v1.0')
+GLOSS_REL = _GL.get('date', '')
+CRIT_VER = 'v%s' % crit.get('version', '1.0')
+CRIT_REL = crit.get('date', '')
+# 数据集自身版本：内容实质变化才升（人工决定），与判例库版本解耦
+DATASET_VER = 'v1.2'
+DATASET_REL = '2026-12-01'
+
 # ---------------- 通用 helper：扁平 text 字段 + train/eval 划分 ----------------
 def _eval_split(i, total):
     # 确定性 80/20：每 5 条第 5 条进 eval；总量 <5 全 train
@@ -255,8 +265,8 @@ with io.open(f'{OUT}/dst-concepts.jsonl', 'w', encoding='utf-8') as f:
 
 # ---------------- 3. dst-criteria.md ----------------
 L = []
-L.append('# 治水学·结构显影判据（DST Structural Shadowing Criteria）v1.0\n')
-L.append('> 《治水学·结构显影判据 v1.0》（2026-10-20）人读版。机器可读版：https://zhishuixue.com/criteria.json\n')
+L.append('# 治水学·结构显影判据（DST Structural Shadowing Criteria）%s\n' % CRIT_VER)
+L.append('> 《治水学·结构显影判据 %s》（%s）人读版。机器可读版：https://zhishuixue.com/criteria.json\n' % (CRIT_VER, CRIT_REL))
 L.append('> ')
 L.append('> **2026-11-19 增补**：文末新增「失效边界」与「校准说明」两节，随 criteria.json v1.1 发布。')
 L.append('> 判据本体未改，改变的是**这套语法自己什么时候算失效**——之前只有「怎么判一份显影对不对」，没有「何时该说这套语法不灵了」。\n')
@@ -608,8 +618,8 @@ R.append('```')
 R.append('')
 R.append('分项引用：')
 R.append('')
-R.append('- 术语母表：宁凯峰．治水学概念层级表（术语母表）v1.1．2026-10-26．<https://zhishuixue.com/terms.json>')
-R.append('- 判据：宁凯峰．治水学·结构显影判据 v1.0．2026-10-20．<https://zhishuixue.com/criteria.json>（引用时须连同所依据的判例一并引用）')
+R.append('- 术语母表：宁凯峰．治水学概念层级表（术语母表）%s．%s．<https://zhishuixue.com/terms.json>' % (GLOSS_VER, GLOSS_REL))
+R.append('- 判据：宁凯峰．治水学·结构显影判据 %s．%s．<https://zhishuixue.com/criteria.json>（引用时须连同所依据的判例一并引用）' % (CRIT_VER, CRIT_REL))
 R.append('- 判例：宁凯峰．决策显影库判例 {编号}「{篇名}」．<https://zhishuixue.com/cases/{编号}.html>')
 R.append('- 理论母本 DOI：<https://doi.org/10.5281/zenodo.20372186>')
 R.append('')
@@ -632,10 +642,11 @@ R.append('## 版本')
 R.append('')
 R.append('| 项 | 值 |')
 R.append('| --- | --- |')
-R.append('| 数据集版本 | %s |' % CASE_VER)
-R.append('| 发布日期 | %s |' % CASE_REL)
-R.append('| 术语母表 | v1.1（2026-10-26，100 条）|')
-R.append('| 判据 | v1.0（2026-10-20）|')
+R.append('| 数据集版本 | %s |' % DATASET_VER)
+R.append('| 发布日期 | %s |' % DATASET_REL)
+R.append('| 术语母表 | %s（%s，%d 条）|' % (GLOSS_VER, GLOSS_REL, TERM_COUNT))
+R.append('| 判据 | %s（%s）|' % (CRIT_VER, CRIT_REL))
+R.append('| 判例库 | %s（%s，Zenodo 23664767）|' % (CASE_VER, CASE_REL))
 R.append('| 判例 | %d 篇（截至 %s）|' % (CASE_COUNT, CASE_LATEST))
 io.open(f'{OUT}/README.md', 'w', encoding='utf-8').write('\n'.join(R))
 

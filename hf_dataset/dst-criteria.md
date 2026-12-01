@@ -1,6 +1,6 @@
-# 治水学·结构显影判据（DST Structural Shadowing Criteria）v1.0
+# 治水学·结构显影判据（DST Structural Shadowing Criteria）v1.1
 
-> 《治水学·结构显影判据 v1.0》（2026-10-20）人读版。机器可读版：https://zhishuixue.com/criteria.json
+> 《治水学·结构显影判据 v1.1》（2026-11-19）人读版。机器可读版：https://zhishuixue.com/criteria.json
 
 > 
 > **2026-11-19 增补**：文末新增「失效边界」与「校准说明」两节，随 criteria.json v1.1 发布。
