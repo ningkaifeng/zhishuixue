@@ -13,7 +13,7 @@
  "citeKey": "dst-growth-v1.0",
  "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-11-29．https://zhishuixue.com/growth.json",
  "totals": {
-  "papers": 29,
+  "papers": 27,
   "terms": 101,
   "cases": 50
  },
@@ -536,7 +536,7 @@
     {
      "id": "aks-1b",
      "title": "治水文明与载体独立性",
-     "doi": "10.5281/zenodo.23613865"
+     "doi": "10.5281/zenodo.23613864"
     }
    ],
    "cases": [

@@ -152,13 +152,11 @@
 ## 自主知识体系
 
 - 治水文明与自主知识体系建设
-  https://doi.org/10.5281/zenodo.21753086
+  https://doi.org/10.5281/zenodo.21753085
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24707522）
 - 治水文明与载体独立性
-  https://doi.org/10.5281/zenodo.23613865
-- 自主知识体系的概念重构与六维能力框架
-  https://doi.org/10.5281/zenodo.21897465
-- 关于“文明”、“国家”与“自主知识体系”的重定义
-  https://doi.org/10.5281/zenodo.22301915
+  https://doi.org/10.5281/zenodo.23613864
+  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24707518）
 
 ## 英文扩展篇（AI治理）
 

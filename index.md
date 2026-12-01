@@ -42,10 +42,8 @@
 
 ### 自主知识体系建设
 
-- **治水文明与自主知识体系建设** ｜ 专著 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.21753086
-- **治水文明与载体独立性** ｜ 专著 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23613865
-- **自主知识体系的概念重构与六维能力框架** ｜ 论文 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.21897465
-- **关于“文明”、“国家”与“自主知识体系”的重定义** ｜ 论文 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22301915
+- **治水文明与自主知识体系建设** ｜ v2.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.21753085
+- **治水文明与载体独立性** ｜ v2.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23613864
 
 ### AI治理（AI Governance）
 
