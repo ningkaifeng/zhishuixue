@@ -26,7 +26,7 @@ hero:
   subhead: 'Dynamic Sustenance Theory (DST) asks not "what a system is" but "how it sustains itself" — and turns that question into diagnosable, intervenable syntax. Applied to AI governance, climate, finance, and institutions.'
   ctas:
     - label: "Read the theory"
-      href: "https://doi.org/10.5281/zenodo.23328739"
+      href: "https://doi.org/10.5281/zenodo.23328738"
       primary: true
     - label: "See the method"
       href: "#core"
@@ -64,9 +64,29 @@ invariants:
       desc: "When the rule structure freezes, the system loses the ability to re-weight rules as the dynamics shift. Even if a shock breaks it temporarily, the system returns to the locked state."
   closer: "A general structural grammar for diagnosing where and how intervention can take hold."
 
+not_what:
+  heading: "What DST is not"
+  note: "Seven statements that fail on contact. Each is a common misreading, paired with how to put it instead."
+  items:
+    - wrong: "DST is an ontology — or a first philosophy."
+      right: "It does not occupy the ontological slot. Occupying it would commit the framework to answering “what is being”, and it fails on its own terms."
+    - wrong: "Sustenance is more fundamental than existence."
+      right: "Sustenance is used as an entry point. The two are formally symmetric; neither can be proven prior to the other."
+    - wrong: "This is a paradigm shift."
+      right: "It is a replaceable entry. Paradigm claims cannot be cashed out, and they invite a symmetrical rebuttal."
+    - wrong: "DST delivers solutions or answers."
+      right: "It gives a cutting plane and leverage points; the decision stays with the parties concerned. Answering for them would break the rule against deciding on their behalf."
+    - wrong: "DST judges what is good or bad."
+      right: "Direction is judged by the relevant community on ethical, institutional and empirical grounds. Normative verdicts are outside the tool's remit."
+    - wrong: "DST belongs — or does not belong — to modern knowledge."
+      right: "It cannot be fully absorbed by modern knowledge systems. “Does not belong” is an exclusion claim, and it invites a question that cannot be answered."
+    - wrong: "DST was the first to propose or discover this."
+      right: "First translation, not first discovery. The source materials have long been studied; a priority claim collapses on contact."
+  closer: "The common structure: every item on the left is an exclusion claim; every item on the right is a capacity or action description. Learning the conversion matters more than memorising the list."
+
 publications:
   heading: "Selected papers"
-  note: "Five English papers in the DST extension series. The treatise itself is written in Chinese (nine volumes); these papers translate its core moves for an international readership."
+  note: "Five English-language papers: four in the DST extension series plus the methodological overview. The treatise itself is written in Chinese (nine papers so far); these papers translate its core moves for an international readership."
   # 首屏精选 3 篇（按国际读者最易消化排序）
   featured:
     - id: "article-en-1"
@@ -88,6 +108,14 @@ machine:
       value: "dst-ontology.json"
       href: "https://zhishuixue.com/dst-ontology.json"
       desc: "18 concepts, 10 relations, value domains and decision constraints — each with its source."
+    - label: "Term base"
+      value: "terms.json"
+      href: "https://zhishuixue.com/terms.json"
+      desc: "The full glossary as data: {n_terms} terms with layer, tier, broader term, and concept contrast against standard readings."
+    - label: "Self-calibration"
+      value: "calibration.md"
+      href: "https://zhishuixue.com/calibration.md"
+      desc: "What this framework withdraws, and the three conditions under which it counts as having failed."
     - label: "Diagnosis contract"
       value: "dst-diagnosis.schema.json"
       href: "https://zhishuixue.com/dst-diagnosis.schema.json"
@@ -95,7 +123,7 @@ machine:
     - label: "Case library"
       value: "cases-index.json"
       href: "https://zhishuixue.com/cases-index.json"
-      desc: "49 annotated decision cases with interface, leverage point and six-element structure."
+      desc: "{n_cases} annotated decision cases with interface, leverage point and six-element structure."
     - label: "Specimen library"
       value: "specimens-index.json"
       href: "https://zhishuixue.com/specimens-index.json"

@@ -72,6 +72,14 @@ border:1px solid var(--accent);color:var(--accent);transition:.15s;}
 .identity{font-size:0.94em;color:#3b4652;margin:0 0 6px;}
 .trust{font-size:0.83em;color:#8a94a2;margin:0;letter-spacing:0.01em;}
 
+/* ---------- what DST is not ---------- */
+.nw{list-style:none;padding:0;margin:24px 0 0;}
+.nw li{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);}
+.nw li:last-child{border-bottom:none;}
+.nw .w{color:#98a2b0;font-style:italic;font-size:0.95em;}
+.nw .r{color:#2a3542;font-size:0.95em;}
+@media(max-width:640px){.nw li{grid-template-columns:1fr;gap:5px;}}
+
 /* ---------- sections ---------- */
 section{max-width:780px;margin:0 auto;padding:44px 22px;border-top:1px solid var(--line);}
 h2{font-size:1.42em;margin:0 0 20px;letter-spacing:-0.01em;}
@@ -252,6 +260,19 @@ def render(en, person, works, base_url):
     L.append(f'<p class="closer">{esc(inv["closer"])}</p>')
     L.append("</section>")
 
+    # ---------- what DST is not ----------
+    nw = en["not_what"]
+    L.append('<section id="notwhat">')
+    L.append(f"<h2>{esc(nw['heading'])}</h2>")
+    L.append(f'<p style="color:#5f6b7a;font-size:0.93em;">{esc(nw["note"])}</p>')
+    L.append('<ul class="nw">')
+    for it in nw["items"]:
+        L.append(f'<li><span class="w">{esc(it["wrong"])}</span>'
+                 f'<span class="r">{esc(it["right"])}</span></li>')
+    L.append("</ul>")
+    L.append(f'<p class="closer">{esc(nw["closer"])}</p>')
+    L.append("</section>")
+
     # ---------- papers ----------
     L.append('<section id="papers">')
     L.append(f"<h2>{esc(pb['heading'])}</h2>")
@@ -283,10 +304,11 @@ def render(en, person, works, base_url):
     L.append(f'<p class="note">{esc(mc["note"])}</p>')
     L.append('<div class="items">')
     for it in mc["items"]:
+        _d = it["desc"].replace("{n_terms}", str(N_TERMS)).replace("{n_cases}", str(N_CASES))
         L.append(f'<a class="row" href="{esc(it["href"])}">'
                  f'<div class="k">{esc(it["label"])}</div>'
                  f'<div class="v">{esc(it["value"])}</div>'
-                 f'<div class="d">{esc(it["desc"])}</div></a>')
+                 f'<div class="d">{esc(_d)}</div></a>')
     L.append("</div></div></section>")
 
     # ---------- footprint ----------
@@ -311,8 +333,17 @@ def render(en, person, works, base_url):
     return "\n".join(L) + "\n"
 
 
+N_TERMS = 0
+N_CASES = 0
+
+
 def main():
     papers = load_yml("papers.yml")
+    _cases = load_yml("cases.yml")
+    global N_TERMS, N_CASES
+    N_TERMS = len(papers.get("terms") or [])
+    N_CASES = len(_cases.get("cases") or [])
+    print(f"  counts: terms={N_TERMS} cases={N_CASES}")
     en = load_yml("en.yml")
 
     person = papers.get("person", {})

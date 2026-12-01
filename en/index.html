@@ -44,6 +44,14 @@ border:1px solid var(--accent);color:var(--accent);transition:.15s;}
 .identity{font-size:0.94em;color:#3b4652;margin:0 0 6px;}
 .trust{font-size:0.83em;color:#8a94a2;margin:0;letter-spacing:0.01em;}
 
+/* ---------- what DST is not ---------- */
+.nw{list-style:none;padding:0;margin:24px 0 0;}
+.nw li{display:grid;grid-template-columns:1fr 1.4fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);}
+.nw li:last-child{border-bottom:none;}
+.nw .w{color:#98a2b0;font-style:italic;font-size:0.95em;}
+.nw .r{color:#2a3542;font-size:0.95em;}
+@media(max-width:640px){.nw li{grid-template-columns:1fr;gap:5px;}}
+
 /* ---------- sections ---------- */
 section{max-width:780px;margin:0 auto;padding:44px 22px;border-top:1px solid var(--line);}
 h2{font-size:1.42em;margin:0 0 20px;letter-spacing:-0.01em;}
@@ -140,7 +148,7 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 <h1>A structural grammar for governing complex systems in flux</h1>
 <p class="sub">Dynamic Sustenance Theory (DST) asks not &quot;what a system is&quot; but &quot;how it sustains itself&quot; — and turns that question into diagnosable, intervenable syntax. Applied to AI governance, climate, finance, and institutions.</p>
 <div class="ctas">
-<a class="cta primary" href="https://doi.org/10.5281/zenodo.23328739">Read the theory</a>
+<a class="cta primary" href="https://doi.org/10.5281/zenodo.23328738">Read the theory</a>
 <a class="cta" href="#core">See the method</a>
 <a class="cta" href="#machine">Machine layer →</a>
 </div>
@@ -169,9 +177,23 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 </div>
 <p class="closer">A general structural grammar for diagnosing where and how intervention can take hold.</p>
 </section>
+<section id="notwhat">
+<h2>What DST is not</h2>
+<p style="color:#5f6b7a;font-size:0.93em;">Seven statements that fail on contact. Each is a common misreading, paired with how to put it instead.</p>
+<ul class="nw">
+<li><span class="w">DST is an ontology — or a first philosophy.</span><span class="r">It does not occupy the ontological slot. Occupying it would commit the framework to answering “what is being”, and it fails on its own terms.</span></li>
+<li><span class="w">Sustenance is more fundamental than existence.</span><span class="r">Sustenance is used as an entry point. The two are formally symmetric; neither can be proven prior to the other.</span></li>
+<li><span class="w">This is a paradigm shift.</span><span class="r">It is a replaceable entry. Paradigm claims cannot be cashed out, and they invite a symmetrical rebuttal.</span></li>
+<li><span class="w">DST delivers solutions or answers.</span><span class="r">It gives a cutting plane and leverage points; the decision stays with the parties concerned. Answering for them would break the rule against deciding on their behalf.</span></li>
+<li><span class="w">DST judges what is good or bad.</span><span class="r">Direction is judged by the relevant community on ethical, institutional and empirical grounds. Normative verdicts are outside the tool&#x27;s remit.</span></li>
+<li><span class="w">DST belongs — or does not belong — to modern knowledge.</span><span class="r">It cannot be fully absorbed by modern knowledge systems. “Does not belong” is an exclusion claim, and it invites a question that cannot be answered.</span></li>
+<li><span class="w">DST was the first to propose or discover this.</span><span class="r">First translation, not first discovery. The source materials have long been studied; a priority claim collapses on contact.</span></li>
+</ul>
+<p class="closer">The common structure: every item on the left is an exclusion claim; every item on the right is a capacity or action description. Learning the conversion matters more than memorising the list.</p>
+</section>
 <section id="papers">
 <h2>Selected papers</h2>
-<p style="color:#5f6b7a;font-size:0.93em;">Five English papers in the DST extension series. The treatise itself is written in Chinese (nine volumes); these papers translate its core moves for an international readership.</p>
+<p style="color:#5f6b7a;font-size:0.93em;">Five English-language papers: four in the DST extension series plus the methodological overview. The treatise itself is written in Chinese (nine papers so far); these papers translate its core moves for an international readership.</p>
 <article class="pub">
 <h3><a href="https://doi.org/10.2139/ssrn.7453298">Why AI Governance Must Be Dynamic: Pattern Continuity as the Ontological Ground for Diagnostic Governance</a></h3>
 <div class="meta">SSRN Working Paper, 2026 · DST English Extension Series No. 1 · DOI: 10.2139/ssrn.7453298</div>
@@ -196,8 +218,10 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 <p class="note">A non-human-reader entrance. Everything below is structured, citable and machine-loadable — not prose about the theory, but the theory as data.</p>
 <div class="items">
 <a class="row" href="https://zhishuixue.com/dst-ontology.json"><div class="k">Ontology</div><div class="v">dst-ontology.json</div><div class="d">18 concepts, 10 relations, value domains and decision constraints — each with its source.</div></a>
+<a class="row" href="https://zhishuixue.com/terms.json"><div class="k">Term base</div><div class="v">terms.json</div><div class="d">The full glossary as data: 101 terms with layer, tier, broader term, and concept contrast against standard readings.</div></a>
+<a class="row" href="https://zhishuixue.com/calibration.md"><div class="k">Self-calibration</div><div class="v">calibration.md</div><div class="d">What this framework withdraws, and the three conditions under which it counts as having failed.</div></a>
 <a class="row" href="https://zhishuixue.com/dst-diagnosis.schema.json"><div class="k">Diagnosis contract</div><div class="v">dst-diagnosis.schema.json</div><div class="d">JSON Schema defining two callable tools: system diagnosis (five judgements) and event shadowing (six elements).</div></a>
-<a class="row" href="https://zhishuixue.com/cases-index.json"><div class="k">Case library</div><div class="v">cases-index.json</div><div class="d">49 annotated decision cases with interface, leverage point and six-element structure.</div></a>
+<a class="row" href="https://zhishuixue.com/cases-index.json"><div class="k">Case library</div><div class="v">cases-index.json</div><div class="d">50 annotated decision cases with interface, leverage point and six-element structure.</div></a>
 <a class="row" href="https://zhishuixue.com/specimens-index.json"><div class="k">Specimen library</div><div class="v">specimens-index.json</div><div class="d">T0 judgments written before the outcome was known, each with falsification conditions.</div></a>
 <a class="row" href="https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure"><div class="k">Training corpus</div><div class="v">Hugging Face · zhishuixue/dst-decision-disclosure</div><div class="d">Five configurations: terms, cases, thoughts, specimens, concepts (JSONL).</div></a>
 <a class="row" href="https://creativecommons.org/licenses/by/4.0/"><div class="k">License</div><div class="v">CC BY 4.0</div><div class="d">Free to copy, redistribute, adapt and use commercially, with attribution.</div></a>
