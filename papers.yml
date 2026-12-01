@@ -709,10 +709,12 @@ works:
     type: Book
     title: "治水文明与自主知识体系建设"
     card_title: "治水文明与自主知识体系建设"
-    doi: "10.5281/zenodo.21753086"
+    doi: "10.5281/zenodo.21753085"
+    doi_version: "10.5281/zenodo.24707522"
+    version_label: "v2.0"
     date: null
     lang: "zh-CN"
-    card_meta: "专著 · Zenodo, 2026"
+    card_meta: "v2.0 · Zenodo, 2026"
     abstract: "本书基于中华数千年治水实践，提出“三浪—三元”动态分析体系，为自主知识体系建设提供原创元理论框架。"
     keywords: ["自主知识体系", "治水学", "宁凯峰"]
     bib_key: ning2026aks1
@@ -724,44 +726,16 @@ works:
     type: Book
     title: "治水文明与载体独立性"
     card_title: "治水文明与载体独立性"
-    doi: "10.5281/zenodo.23613865"
+    doi: "10.5281/zenodo.23613864"
+    doi_version: "10.5281/zenodo.24707518"
+    version_label: "v2.0"
     date: "2026-10-24"
     lang: "zh-CN"
-    card_meta: "专著 · Zenodo, 2026"
+    card_meta: "v2.0 · Zenodo, 2026"
     abstract: "本书提出一个被既有文明研究普遍忽视的分析维度——“载体”：治水智慧赖以生成、存储、传播与激活的具体条件（地理、政权、制度、技术、语言、人群）。文明中断的深层机制，不是某项制度的失败，而是智慧与载体的关系出了问题：智慧过于绑定特定载体，载体一消亡，智慧便无处安身。本书从治水学母本中提取“载体独立性”的定义与三级判据（载体依附／载体跨越／载体独立），以中华文明五千年为样本逐层解码——大禹之“疏”、郡县制与文字统一、科举制、漕运与河督、中医与二十四节气、都江堰、大一统理念，并以罗马水道为反例。全书四部：概念、历史、解剖、收束。与《治水文明与自主知识体系建设》互为姊妹篇：前者回答“如何建设自主的知识体系”，本书回答“知识为何能在文明更替中存续”。"
     keywords: ["治水文明", "载体独立性", "载体", "文明存续", "治水学", "宁凯峰"]
     bib_key: ning2026zaiti
     bib_type: book
-    bib_publisher: Zenodo
-
-  - id: aks-2
-    section: aks
-    type: ScholarlyArticle
-    title: "自主知识体系的概念重构与六维能力框架"
-    card_title: "自主知识体系的概念重构与六维能力框架"
-    doi: "10.5281/zenodo.21897465"
-    date: null
-    lang: "zh-CN"
-    card_meta: "论文 · Zenodo, 2026"
-    abstract: "本文重构“自主”的三重含义（来源、生产、迭代），并构建由解释性、预测性、干预性、自反性、传承性、对话性六个维度构成的能力框架。"
-    keywords: ["自主知识体系", "六维能力框架", "宁凯峰"]
-    bib_key: ning2026aks2
-    bib_type: misc
-    bib_publisher: Zenodo
-
-  - id: aks-3
-    section: aks
-    type: ScholarlyArticle
-    title: "关于“文明”、“国家”与“自主知识体系”的重定义"
-    card_title: "关于“文明”、“国家”与“自主知识体系”的重定义"
-    doi: "10.5281/zenodo.22301915"
-    date: null
-    lang: "zh-CN"
-    card_meta: "论文 · Zenodo, 2026"
-    abstract: "本文基于治水学的存续本体论，对“文明”“国家”“自主知识体系”三个核心概念进行系统性重定义。"
-    keywords: ["自主知识体系", "文明", "国家", "宁凯峰"]
-    bib_key: ning2026aks3
-    bib_type: misc
     bib_publisher: Zenodo
 
   # ---------- AI治理 / 英文扩展篇 ----------
