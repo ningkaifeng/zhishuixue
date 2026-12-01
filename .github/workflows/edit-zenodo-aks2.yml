@@ -1,0 +1,21 @@
+name: Edit AKS Books description (in place)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/aks2/edit_desc.py"
+  workflow_dispatch:
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Edit description
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/aks2/edit_desc.py
