@@ -95,7 +95,7 @@
    "broader": null,
    "partOf": null,
    "hyponyms": [
-    "治水学母本",
+    "治水学工作底稿",
     "元问题",
     "存续",
     "存续域认识论"
@@ -116,21 +116,21 @@
   },
   {
    "id": "DST-A-02",
-   "name": "治水学母本",
-   "en": "DST v15.0 (Master Text)",
+   "name": "治水学工作底稿",
+   "en": "DST Working Paper v15.0 (Historical)",
    "anchor": "master-text",
    "url": "https://zhishuixue.com/glossary.html#master-text",
-   "definition": "治水学的技术底座文本（对外统一称 v15.0）；其命题编号体系（2.0–2.9）作理论定位骨架。",
+   "definition": "治水学的早期工作底稿（v15.0），含概念定义库、命题论证与跨尺度诊断模板。2026 年 12 月起，本体系的理论表述以《治水学论纲》第一至九篇为准；本稿作为方法素材与历史文本保留。",
    "layer": "A",
    "layerName": "理论总称",
    "tier": "延伸",
    "broader": "治水学",
-   "partOf": "底座",
+   "partOf": "历史文本",
    "hyponyms": [],
    "members": [],
    "cases": [],
    "citeKey": "dst-term-master-text",
-   "citedAs": "宁凯峰．「治水学母本」．治水学概念层级表（术语母表）v1.3（2026-11-30）．https://zhishuixue.com/glossary.html#master-text",
+   "citedAs": "宁凯峰．「治水学工作底稿」．治水学概念层级表（术语母表）v1.3（2026-11-30）．https://zhishuixue.com/glossary.html#master-text",
    "doi": "https://doi.org/10.5281/zenodo.20372186"
   },
   {

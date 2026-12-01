@@ -13,7 +13,7 @@
  "citeKey": "dst-growth-v1.0",
  "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-11-29．https://zhishuixue.com/growth.json",
  "totals": {
-  "papers": 27,
+  "papers": 26,
   "terms": 101,
   "cases": 50
  },
@@ -67,15 +67,10 @@
      "id": "article-en-2",
      "title": "Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor",
      "doi": "10.5281/zenodo.22698811"
-    },
-    {
-     "id": "genesis-volume",
-     "title": "治水图：一个普通人的秩序重建日志",
-     "doi": "10.5281/zenodo.22821827"
     }
    ],
    "cases": [],
-   "nPapers": 3,
+   "nPapers": 2,
    "nCases": 0
   },
   {

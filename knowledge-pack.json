@@ -1410,14 +1410,14 @@
    },
    {
     "id": "DST-A-02",
-    "name": "治水学母本",
-    "en": "DST v15.0 (Master Text)",
+    "name": "治水学工作底稿",
+    "en": "DST Working Paper v15.0 (Historical)",
     "layer": "A",
     "layerName": "理论总称",
     "tier": "延伸",
     "broader": "治水学",
-    "partOf": "底座",
-    "definition": "治水学的技术底座文本（对外统一称 v15.0）；其命题编号体系（2.0–2.9）作理论定位骨架。",
+    "partOf": "历史文本",
+    "definition": "治水学的早期工作底稿（v15.0），含概念定义库、命题论证与跨尺度诊断模板。2026 年 12 月起，本体系的理论表述以《治水学论纲》第一至九篇为准；本稿作为方法素材与历史文本保留。",
     "anchor": "https://zhishuixue.com/glossary.html#master-text",
     "doi": "https://doi.org/10.5281/zenodo.20372186"
    },

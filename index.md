@@ -20,16 +20,10 @@
 
 ## 论文
 
-### 治水学论纲·第零卷
+### 理论体系
 
-- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981177
-- **大禹治水与存续域的知识形态——一种被遮蔽的认识论原型** ｜ 第零卷·认识论部分 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23185396
-- **命题式与结构式：人类知识形态的另一种读法** ｜ 第零卷·认识论部分 · 案例补充 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23609363
-- **结构到结构——治水学知识形态的认识论奠基** ｜ 第零卷·认识论部分 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23056450
-- **不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）** ｜ 第零卷·认识论延伸 · 中英双语 · v1.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24436102
-
-### 治水学论纲
-
+- **A General Structural Grammar for the Governance of Complex Systems: A Methodological Framework（复杂系统治理的通用结构语法：方法论框架）** ｜ 方法论论文 · 中英双版 · Zenodo, 2026 · 原治水学论纲·英文扩展篇 No. 4 ｜ https://doi.org/10.5281/zenodo.23328738
+- **Structural Grammar Toolkit v1.0: Diagnostic Worksheet, Prompt Card, and Worked Examples（通用结构语法·工具包 v1.0）** ｜ 配套工具包 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24327221
 - **治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换** ｜ v2.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22088570
 - **治水学论纲·第二篇：存续优先——一个践言冲突论证** ｜ v2.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22783959
 - **治水学论纲·第三篇：模式连续性——流变中的同一性如何可能** ｜ v2.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22785124
@@ -39,6 +33,11 @@
 - **治水学论纲·第七篇：体相关系——动力层与特征层的生成耦合** ｜ DOI: 10.5281/zenodo.22821895 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22821895
 - **治水学论纲·第八篇：分层异步——动力-规则共生的核心机制** ｜ DOI: 10.5281/zenodo.22842960 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22842960
 - **治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀** ｜ DOI: 10.5281/zenodo.23113641 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.23113641
+
+### 认识论
+
+- **大禹治水与存续域的知识形态——一种被遮蔽的认识论原型** ｜ 认识论 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23185396
+- **不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）** ｜ 认识论 · 中英双语 · v1.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24436102
 
 ### 自主知识体系建设
 
@@ -52,10 +51,6 @@
 - **Why Law Always Lags AI: A Dynamic Sustenance Theory Analysis of AI Governance** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 3 ｜ https://doi.org/10.5281/zenodo.22884353
 - **From the Existence Domain to the Sustenance Domain: An Alternative View** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 5 ｜ https://doi.org/10.5281/zenodo.23911374
 
-### 治水学·发生学卷
-
-- **治水图：一个普通人的秩序重建日志** ｜ 治水学·发生学卷 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22821827
-
 ### 决策显影库·作业层
 
 - **决策显影库 · 结构判例集** ｜ 决策显影库 · 判例合辑 v1.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23664767
@@ -65,14 +60,15 @@
 
 - **思想显影库 · 结构显影合辑** ｜ 思想显影库 · 合辑 v4.0 · 20 篇 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23766352
 
-### 复杂系统治理语法（Structural Grammar）
-
-- **A General Structural Grammar for the Governance of Complex Systems: A Methodological Framework（复杂系统治理的通用结构语法：方法论框架）** ｜ 方法论论文 · 中英双版 · Zenodo, 2026 · 原治水学论纲·英文扩展篇 No. 4 ｜ https://doi.org/10.5281/zenodo.23328738
-- **Structural Grammar Toolkit v1.0: Diagnostic Worksheet, Prompt Card, and Worked Examples（通用结构语法·工具包 v1.0）** ｜ 配套工具包 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24327221
-
-### 体系校准与效力说明
+### 效力与校准
 
 - **治水学自我校准说明（Self-Calibration Statement of Dynamic Sustenance Theory, v1.0）** ｜ 规范声明 · Zenodo, 2026 · 收窄四项层级表述，给出失效边界三判据 ｜ https://doi.org/10.5281/zenodo.24357738
+
+### 存档（早期文献）
+
+- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981177
+- **命题式与结构式：人类知识形态的另一种读法** ｜ 第零卷·认识论部分 · 案例补充 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23609363
+- **结构到结构——治水学知识形态的认识论奠基** ｜ 认识论 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23056450
 
 ## 决策显影库（判例）
 

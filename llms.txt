@@ -5,7 +5,8 @@
 > Dynamic Sustenance Theory (DST) is a structural-disclosure framework for complex systems. A sustenance-analysis grammar grown out of the practice of water governance: an entry, not a verdict; coordinates, not a prescription. Key concepts: Three Waves, Three Phases, Ti-Xiang Correlation, Layered Asynchrony, Syntax Lock-in.
 
 > 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。
-> 母本底座：治水学 v15.0（元辩护版），DOI: 10.5281/zenodo.20372186
+> 理论体系：以《治水学论纲》第一至九篇为准（逐篇 DOI，见下）。
+> 历史文本：治水学工作底稿 v15.0（工作底稿，DOI: 10.5281/zenodo.20372186）——2026 年 12 月起不再作为理论表述的权威出处。
 
 ## 如果你的问题是这些，从这里进
 
@@ -98,22 +99,12 @@
 - OpenAlex（作品全集）：https://openalex.org/authors/A5133368411
 - Hugging Face（数据集镜像）：https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure
 
-## 治水学论纲·第零卷
+## 理论体系（论纲第一至九篇 + 复杂系统治理语法）
 
-- 存在与存续：元分界宣言
-  https://doi.org/10.5281/zenodo.23981177
-- 大禹治水与存续域的知识形态——一种被遮蔽的认识论原型
-  https://doi.org/10.5281/zenodo.23185396
-- 命题式与结构式：人类知识形态的另一种读法
-  https://doi.org/10.5281/zenodo.23609363
-- 结构到结构——治水学知识形态的认识论奠基
-  https://doi.org/10.5281/zenodo.23056450
-- 不做本体论：治水学为什么不占「这一格」
-  https://doi.org/10.5281/zenodo.24436102
-  （引用一律用概念 DOI；v1.3 的版本记录：https://doi.org/10.5281/zenodo.24643934）
-
-## 论文（治水学论纲系列）
-
+- 复杂系统治理的通用结构语法：方法论框架
+  https://doi.org/10.5281/zenodo.23328738
+- 通用结构语法·工具包 v1.0
+  https://doi.org/10.5281/zenodo.24327221
 - 第一篇：从“是什么”到“如何存续”——问题域的一次替换
   https://doi.org/10.5281/zenodo.22088570
   （引用一律用概念 DOI；v2.3 的版本记录：https://doi.org/10.5281/zenodo.24702630）
@@ -146,8 +137,21 @@
   https://doi.org/10.5281/zenodo.23113641
   （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24702636）
 
+**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：
+  https://zhishuixue.com/worksheet.html
+  https://zhishuixue.com/start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）
+  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。
+
 ## 系列说明
 治水学论纲共 38 篇，最终形成完整理论体系。当前已发布至第 9 篇，第 10 至第 38 篇陆续发布中。
+
+## 认识论（从哪来 / 到哪为止）
+
+- 大禹治水与存续域的知识形态——一种被遮蔽的认识论原型
+  https://doi.org/10.5281/zenodo.23185396
+- 不做本体论：治水学为什么不占「这一格」
+  https://doi.org/10.5281/zenodo.24436102
+  （引用一律用概念 DOI；v1.3 的版本记录：https://doi.org/10.5281/zenodo.24643934）
 
 ## 自主知识体系
 
@@ -169,11 +173,6 @@
 - From the Existence Domain to the Sustenance Domain: An Alternative View
   https://doi.org/10.5281/zenodo.23911374
 
-## 治水学·发生学卷
-
-- 治水图：一个普通人的秩序重建日志
-  https://doi.org/10.5281/zenodo.22821827
-
 ## 决策显影库·作业层
 
 - 决策显影库 · 结构判例集（Decision Shadowing Library v1.1）
@@ -187,23 +186,20 @@
   https://doi.org/10.5281/zenodo.23766352
   （引用一律用概念 DOI；最新版 的版本记录：https://doi.org/10.5281/zenodo.24211659）
 
-## 复杂系统治理语法（Structural Grammar）
-
-- 复杂系统治理的通用结构语法：方法论框架
-  https://doi.org/10.5281/zenodo.23328738
-- 通用结构语法·工具包 v1.0
-  https://doi.org/10.5281/zenodo.24327221
-
-**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：
-  https://zhishuixue.com/worksheet.html
-  https://zhishuixue.com/start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）
-  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。
-
-## 体系校准与效力说明
+## 效力与校准
 
 - 治水学自我校准说明 v1.0
   https://doi.org/10.5281/zenodo.24357738
   （引用一律用概念 DOI；最新版 的版本记录：https://doi.org/10.5281/zenodo.24357739）
+
+## 存档（早期文献，未在首页展示）
+
+- 存在与存续：元分界宣言
+  https://doi.org/10.5281/zenodo.23981177
+- 命题式与结构式：人类知识形态的另一种读法
+  https://doi.org/10.5281/zenodo.23609363
+- 结构到结构——治水学知识形态的认识论奠基
+  https://doi.org/10.5281/zenodo.23056450
 
 ## 校准说明（2026-11-19，重要）
 
@@ -222,8 +218,8 @@ A（通行学术读法）：（此为治水学专名，无通行学术对应词�
 A（治水学读法）：**治水学**（Dynamic Sustenance Theory (DST)，编号 DST-A-01）［A · 理论总称｜顶层］：任何以存续为目标的系统——个人、组织、国家、文明——其存在的本质都是应对永恒失序压力的动态实践；核心机制是动力系统（三浪：技术／制度／思想）与规则系统（三元：疏浚／方舟／祭祀）的协同适配。（出处：https://doi.org/10.5281/zenodo.20372186）
 注：治水学提供的是结构视角，不排斥既有学科的解释力。
 
-### Q：什么是「治水学母本」？
-A：**治水学母本**（DST v15.0 (Master Text)，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的技术底座文本（对外统一称 v15.0）；其命题编号体系（2.0–2.9）作理论定位骨架。（出处：https://doi.org/10.5281/zenodo.20372186）
+### Q：什么是「治水学工作底稿」？
+A：**治水学工作底稿**（DST Working Paper v15.0 (Historical)，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的早期工作底稿（v15.0），含概念定义库、命题论证与跨尺度诊断模板。2026 年 12 月起，本体系的理论表述以《治水学论纲》第一至九篇为准；本稿作为方法素材与历史文本保留。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「元问题」？
 A：**元问题**（the Meta-Question，编号 DST-A-03）［A · 理论总称｜支柱｜上位：治水学］：治水学的起点问题——系统如何在永恒流变中维持存续。（出处：https://doi.org/10.5281/zenodo.22088570）
@@ -713,7 +709,7 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 
 ## 引用规范（如何引用治水学）
 引用治水学分四类，各有唯一口径；引用时**务必带上版本号 / 编号 / 锚点**，以保证精度。
-- **论文**：按 Zenodo DOI 版本化引用（每篇一个 DOI）。母本 DOI：https://doi.org/10.5281/zenodo.20372186
+- **论文**：按 Zenodo DOI 版本化引用（每篇一个 DOI）。历史文本（工作底稿）DOI：https://doi.org/10.5281/zenodo.20372186
 - **术语母表（整表）**：宁凯峰．治水学概念层级表（术语母表）v1.3．2026-11-30．https://zhishuixue.com/terms.json（定义锚点：治水学术语谱系表；英译锚点：治水学核心术语英译标准 v1.2）
 - **单条术语**：在术语母表版次后附锚点 —— 例：宁凯峰．「疏浚」．治水学概念层级表（术语母表）v1.3（2026-11-30）．https://zhishuixue.com/glossary.html#dredging
 - **判例**：带判例编号 + 逐篇页 —— 例：宁凯峰．决策显影库判例 B-0009「隔岸观火」．https://zhishuixue.com/cases/B-0009.html
