@@ -1,0 +1,32 @@
+name: Publish DST Outline Ch.6-9 (v2.1, 2026-12-01 定稿)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/lun2v21/publish.py"
+      - "zenodo-release/lun2v21/DST-Outline-6-Three-Operations-Exhaustive-v2.1.pdf"
+      - "zenodo-release/lun2v21/DST-Outline-6-Three-Operations-Exhaustive-v2.1.docx"
+      - "zenodo-release/lun2v21/DST-Outline-7-Ti-Xiang-Correlation-v2.1.pdf"
+      - "zenodo-release/lun2v21/DST-Outline-7-Ti-Xiang-Correlation-v2.1.docx"
+      - "zenodo-release/lun2v21/DST-Outline-8-Layered-Asynchrony-v2.1.pdf"
+      - "zenodo-release/lun2v21/DST-Outline-8-Layered-Asynchrony-v2.1.docx"
+      - "zenodo-release/lun2v21/DST-Outline-9-Syntax-Lock-v2.1.pdf"
+      - "zenodo-release/lun2v21/DST-Outline-9-Syntax-Lock-v2.1.docx"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish Ch.6-9 v2.1
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/lun2v21/publish.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/lun2v21/result.json || true
