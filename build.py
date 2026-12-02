@@ -2179,7 +2179,7 @@ def render_llms(d):
             _total = d["site"].get("series_total", 38)
             L.append("")
             L.append("## 系列说明")
-            L.append(f"治水学论纲共 {_total} 篇，最终形成完整理论体系。当前已发布至第 9 篇，第 10 至第 {_total} 篇陆续发布中。")
+            L.append(f"治水学论纲共 {_total} 篇，最终形成完整理论体系。当前已发布至第 10 篇，第 11 至第 {_total} 篇陆续发布中。")
     L.append("")
     L.append("## 校准说明（2026-11-19，重要）")
     L.append("")
