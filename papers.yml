@@ -477,7 +477,7 @@ works:
     card_meta: "认识论 · Zenodo, 2026"
     abstract: "以四千年前大禹治水为样本，显影一种被长期遮蔽的认识论原型：知识的最小单位不是命题，而是结构判断。鲧与禹的分野不是方法优劣，而是问题域的分叉——鲧在存在域追问“洪水是什么”，禹在存续域追问“洪水如何流”。大禹的“疏”，是存续域知识形态的第一次系统显影。"
     jsonld_abstract: "本文是《存续域认识论——结构到结构》的显影篇：理论版回答“为什么”，本篇回答“什么样”。以四千年前大禹治水为样本，本文展示存在域知识（命题、符合实在、逻辑推导）与存续域知识（结构判断、存续判据、结构到结构接续）两种知识形态的分叉，并以“左准绳、右规矩”的工具化姿态与“三过家门而不入”的字面同构，说明存续域知识的操作语法。大禹治水不是直觉，是另一种知识在运作。"
-    keywords: ["大禹治水", "存续域认识论", "结构判断", "知识形态", "字面同构", "epistemology", "宁凯峰"]
+    keywords: [大禹治水, 存续域认识论, 结构判断, 知识形态, 字面同构, epistemology, 宁凯峰, 治水实践, 知识原型, 存续域, "sustenance domain", "structural judgment", "Yu the Great", "water governance"]
     cite_title: "大禹治水与存续域的知识形态——一种被遮蔽的认识论原型（治水学论纲·第零卷·认识论部分）"
     bib_key: ning2026dayu
     bib_type: misc
@@ -610,7 +610,7 @@ works:
     calibration_note: "v2.2 按系列统一口径修订四处（特征层→规则层；规则抽象为三元特征→三元操作；成功／失败→有效／无效；旧站链接→zhishuixue.com），并在系列声明后加《本篇修订说明》。v2.1 首次与本系列对齐：新增 5.4「本篇的失效边界」，落在两层——F1（存续相关属性在材料上不可观测，则总设定没有对象）与 F3（分析框架不产生可反驳判断，则只是一句方法论口号），并说明前者先于后者。另：doi 字段原误填首版版本 DOI（22789923），已修正为概念 DOI（22789922）。"
     abstract: "本文论证系统的存续相关属性在治水实践中生成并维持。"
     jsonld_abstract: "（本文提出并确立一个分析框架的总设定：实践是理解存续相关属性的构成性方式。本文不证明“实践先于属性”，而是如同第二篇不证明“存续优先于存在”——改变问题的性质，把争辩转为分析框架的内部设定。任何试图否定实践先在的行为，本身已经在用实践的方式处理关于属性的事务。总设定的自我确证依赖于一个关键论证：认知困惑是一种流变压力——系统要存续，必须对环境有可工作的理解；构造解释框架正是系统应对认知洪水的自我调节。）"
-    keywords: ["治水学论纲", "治水实践先在", "存续相关属性", "practice theory", "sustenance", "philosophy of practice", "宁凯峰"]
+    keywords: [治水学论纲, 治水实践先在, 存续相关属性, "practice theory", sustenance, "philosophy of practice", 宁凯峰, 治水实践, 实践学, 动力-规则协同, 结构判断, "practice primacy", "Dynamic Sustenance Theory", "sustenance-related attributes"]
     bib_key: ning2026d4
     bib_type: misc
     bib_publisher: Zenodo
@@ -628,7 +628,7 @@ works:
     card_meta: "DOI: 10.5281/zenodo.22795173 ｜ v2.0"
     abstract: "本文论证系统动力包含三个不可还原的维度，三者相互独立又共同作用，构成系统存续与演化的底层动力结构。"
     jsonld_abstract: "（本文提出：任何以存续为目标的系统，其动力必然来自三个相互不可还原的维度——突破性动能、稳定性动能、方向性动能（在文明尺度上，这三种动能类型最典型的经验载体分别是技术、制度、思想，在治水学框架中分别以技术浪、制度浪、思想浪作为隐喻命名）。系统要改变自身状态以应对流变压力，必须同时解决三个问题：用什么手段实现改变，靠什么秩序维持改变，向什么方向发起改变。三者在功能上不可相互替代。）"
-    keywords: ["治水学论纲", "三浪不可还原", "系统动力", "three waves", "system dynamics", "technological change", "宁凯峰"]
+    keywords: [治水学论纲, 三浪不可还原, 系统动力, "three waves", "system dynamics", "technological change", 宁凯峰, 突破性动能, 稳定性动能, 方向性动能, 技术浪, 制度浪, 思想浪, "breakthrough force", "stability force", "directional force"]
     bib_key: ning2026d5
     bib_type: misc
     bib_publisher: Zenodo
@@ -645,7 +645,7 @@ works:
     lang: "zh-CN"
     card_meta: "DOI: 10.5281/zenodo.22805433 ｜ v2.0"
     abstract: "本文提出规则约束的三种元操作——源头改造（疏浚）、底线守护（方舟）、共识凝聚（祭祀）——并证明三者互斥且穷尽。"
-    keywords: ["治水学论纲", "三元互斥穷尽", "规则约束", "institutional design", "governance", "rule typology", "宁凯峰"]
+    keywords: [治水学论纲, 三元互斥穷尽, 规则约束, "institutional design", governance, "rule typology", 宁凯峰, 疏浚, 方舟, 祭祀, 规则层, dredging, arking, sacrificing, "three operations"]
     bib_key: ning2026d6
     bib_type: misc
     bib_publisher: Zenodo
@@ -731,7 +731,7 @@ works:
     lang: "zh-CN"
     card_meta: "v2.0 · Zenodo, 2026"
     abstract: "本书要回答：自主知识体系建设得好不好，该用什么标准评判。现有讨论多在应然标准上用力，本书换一条路——以「存续」为分析起点，问这套知识体系靠什么维持自身，用动力-规则协同的框架看它能否在变化中接续。全书三条线：前四章确立起点与核心语法（存续、洪水、治水实践、三浪三元）；第五至八章把语法用于三个对象（文明、国家、知识体系）并落到方法论；第九章收束，回答「凭什么用这个视角」并给出四条失效条件。本书不主张自己是本体论，不提供政策方案与量化指标，提供的是一套可被反例推翻的分析工具。"
-    keywords: ["自主知识体系", "治水学", "宁凯峰"]
+    keywords: [自主知识体系, 治水学, 宁凯峰, 元理论, 存续, 动力-规则协同, 三浪三元, 文明比较, 知识体系建构, 方法论, "Dynamic Sustenance Theory", "autonomous knowledge system", "civilizational comparison"]
     bib_key: ning2026aks1
     bib_type: book
     bib_publisher: Zenodo
@@ -748,7 +748,7 @@ works:
     lang: "zh-CN"
     card_meta: "v2.0 · Zenodo, 2026"
     abstract: "文明为什么会中断？地理、制度、文化、外部冲击，每一种解释都有坚实证据，也各自留下解释不了的反例。本书认为缺的是一个能把它们串起来的维度——载体。核心判据叫「载体独立性」：一套治水智慧能在多大程度上脱离它的初始载体（特定地域、族群、政权、语言、技术条件）继续存活。判据分三级——依附、跨越、独立；三级不是等级，是位置。全书四部：给尺子、沿时间量（大禹、郡县制、科举、漕运河督）、对结构量（中医、节气、都江堰、大一统，并设罗马水道为反例）、把尺子交出去。本书做回溯性解释而非预测检验，也不评判文明优劣。"
-    keywords: ["治水文明", "载体独立性", "载体", "文明存续", "治水学", "宁凯峰"]
+    keywords: [治水文明, 载体独立性, 载体, 文明存续, 治水学, 宁凯峰, 三级判据, 载体依附, 载体跨越, 模式连续性, 文明比较, "civilizational continuity", "carrier independence", "Dynamic Sustenance Theory", "comparative civilization"]
     bib_key: ning2026zaiti
     bib_type: book
     bib_publisher: Zenodo
@@ -764,7 +764,7 @@ works:
     lang: "en"
     card_meta: "SSRN Working Paper, 2026 · 治水学论纲·英文扩展篇 No. 1"
     abstract: "Current AI governance frameworks rely on a static-compliance paradigm, treating AI systems as discrete, bounded objects amenable to fixed classification and rule-based control. This paper argues that this paradigm rests on an ontological category mistake. Drawing upon Dynamic Sustenance Theory (DST), it proposes that AI systems are not static entities but pattern-continuous processes of sustenance: their identity persists not through unchanging components, but through the continuous, topologically recognizable coordination of forces and rules."
-    keywords: ["AI Governance", "Pattern Continuity", "Dynamic Sustenance Theory", "宁凯峰"]
+    keywords: ["AI Governance", "Pattern Continuity", "Dynamic Sustenance Theory", 宁凯峰, "Regulatory Governance", "Structural Disclosure", "Ontological Ground", "Dynamic Regulation", "Governance Design", "AI Policy", Sustenance]
     bib_key: ning2026en1
     bib_type: misc
     bib_publisher: SSRN
@@ -780,7 +780,7 @@ works:
     lang: "en"
     card_meta: "Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 2"
     abstract: "This paper presents structural disclosure (Xianying) as an operative methodology for human-AI division of labor. It replaces the vague human/AI boundary with a burden-bearing criterion: a judgment is non-delegable when a human occupies a pressure-bearing position and must bear the consequences of being wrong."
-    keywords: ["human-AI division of labor", "accountability", "structural disclosure", "knowledge preservation", "宁凯峰"]
+    keywords: ["human-AI division of labor", accountability, "structural disclosure", "knowledge preservation", 宁凯峰, "Knowledge Loss", "AI Governance", "Method Not Stance", "Practice Theory", "Dynamic Sustenance Theory", "Division of Labor", "Structural Judgment"]
     bib_key: ning2026en2
     bib_type: misc
     bib_publisher: Zenodo
@@ -810,7 +810,7 @@ works:
     lang: "en"
     card_meta: "Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 5"
     abstract: "The rise of artificial intelligence has brought a wave of epistemological discussion, yet one still-solid mainstream current remains within the \"existence domain,\" asking what knowledge is, how it is constructed, and how it is cognized. Taking three representative works as examples, this paper argues that this mainstream shares a common blind spot: they ask \"how knowledge is constructed,\" but no one asks \"how knowledge sustains itself.\" On this basis, the paper introduces the perspective of the \"sustenance domain\"—shifting the criterion of knowledge from \"true / useful\" to \"whether the system can sustain itself\"—and offers an operable prototype of that criterion. This paper is the English version of a Chinese preprint: 《从存在域到存续域：AI 时代认识论的一个视角》, DOI 10.5281/zenodo.23758139."
-    keywords: ["Existence Domain", "Sustenance Domain", "Structural Judgment", "Layered Asynchrony", "Epistemology of AI", "Dynamic Sustenance Theory", "宁凯峰"]
+    keywords: ["Existence Domain", "Sustenance Domain", "Structural Judgment", "Layered Asynchrony", "Epistemology of AI", "Dynamic Sustenance Theory", 宁凯峰, "AI Epistemology", "Sustenance Analysis", "Problem Domain", "Ontological Shift", "Domain Replacement", "Knowledge Form"]
     bib_key: ning2026en5
     bib_type: misc
     bib_publisher: Zenodo
