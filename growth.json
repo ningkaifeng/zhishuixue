@@ -13,7 +13,7 @@
  "citeKey": "dst-growth-v1.0",
  "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-02．https://zhishuixue.com/growth.json",
  "totals": {
-  "papers": 26,
+  "papers": 27,
   "terms": 101,
   "cases": 50
  },
@@ -43,12 +43,43 @@
    "nCases": 0
   },
   {
+   "date": "2026-09-17",
+   "papers": [
+    {
+     "id": "article-6",
+     "title": "治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作",
+     "doi": "10.5281/zenodo.22805433"
+    }
+   ],
+   "cases": [],
+   "nPapers": 1,
+   "nCases": 0
+  },
+  {
    "date": "2026-09-18",
    "papers": [
+    {
+     "id": "article-7",
+     "title": "治水学论纲·第七篇：体相关系——动力层与特征层的生成耦合",
+     "doi": "10.5281/zenodo.22821895"
+    },
     {
      "id": "article-en-2",
      "title": "Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor",
      "doi": "10.5281/zenodo.22698811"
+    }
+   ],
+   "cases": [],
+   "nPapers": 2,
+   "nCases": 0
+  },
+  {
+   "date": "2026-09-19",
+   "papers": [
+    {
+     "id": "article-8",
+     "title": "治水学论纲·第八篇：分层异步——动力-规则共生的核心机制",
+     "doi": "10.5281/zenodo.22842960"
     }
    ],
    "cases": [],
@@ -189,7 +220,13 @@
   },
   {
    "date": "2026-10-03",
-   "papers": [],
+   "papers": [
+    {
+     "id": "article-9",
+     "title": "治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀",
+     "doi": "10.5281/zenodo.23113641"
+    }
+   ],
    "cases": [
     {
      "id": "B-0008",
@@ -197,7 +234,7 @@
      "url": "https://zhishuixue.com/cases/B-0008.html"
     }
    ],
-   "nPapers": 0,
+   "nPapers": 1,
    "nCases": 1
   },
   {
@@ -783,28 +820,13 @@
    "date": "2026-12-02",
    "papers": [
     {
-     "id": "article-6",
-     "title": "治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作",
-     "doi": "10.5281/zenodo.22805433"
-    },
-    {
-     "id": "article-7",
-     "title": "治水学论纲·第七篇：体相关系——体与相的生成耦合",
-     "doi": "10.5281/zenodo.22821895"
-    },
-    {
-     "id": "article-8",
-     "title": "治水学论纲·第八篇：分层异步——动力-规则共生的核心机制",
-     "doi": "10.5281/zenodo.22842960"
-    },
-    {
-     "id": "article-9",
-     "title": "治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀",
-     "doi": "10.5281/zenodo.23113641"
+     "id": "article-10",
+     "title": "治水学论纲·第十篇：破局逻辑——锁定的结构条件",
+     "doi": "10.5281/zenodo.24735104"
     }
    ],
    "cases": [],
-   "nPapers": 4,
+   "nPapers": 1,
    "nCases": 0
   }
  ],
