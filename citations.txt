@@ -48,8 +48,9 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23056450},
-  url={https://doi.org/10.5281/zenodo.23056450}
+  doi={10.5281/zenodo.23056449},
+  url={https://doi.org/10.5281/zenodo.23056449},
+  note={版本 v1.2（版本 DOI: 10.5281/zenodo.24737076）；引用请用概念 DOI 10.5281/zenodo.23056449}
 }
 
 @misc{ning2026noontology,
@@ -159,7 +160,7 @@
   publisher={Zenodo},
   doi={10.5281/zenodo.24735104},
   url={https://doi.org/10.5281/zenodo.24735104},
-  note={版本 v1.0（版本 DOI: 10.5281/zenodo.24735105）；引用请用概念 DOI 10.5281/zenodo.24735104}
+  note={版本 v1.1（版本 DOI: 10.5281/zenodo.24737069）；引用请用概念 DOI 10.5281/zenodo.24735104}
 }
 
 @book{ning2026aks1,

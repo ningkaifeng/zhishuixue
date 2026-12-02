@@ -138,7 +138,7 @@
   （引用一律用概念 DOI；v2.1 的版本记录：https://doi.org/10.5281/zenodo.24735103）
 - 第十篇：破局逻辑——锁定的结构条件
   https://doi.org/10.5281/zenodo.24735104
-  （引用一律用概念 DOI；v1.0 的版本记录：https://doi.org/10.5281/zenodo.24735105）
+  （引用一律用概念 DOI；v1.1 的版本记录：https://doi.org/10.5281/zenodo.24737069）
 
 **零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：
   https://zhishuixue.com/worksheet.html
@@ -202,7 +202,8 @@
 - 命题式与结构式：人类知识形态的另一种读法
   https://doi.org/10.5281/zenodo.23609363
 - 结构到结构——治水学知识形态的认识论奠基
-  https://doi.org/10.5281/zenodo.23056450
+  https://doi.org/10.5281/zenodo.23056449
+  （引用一律用概念 DOI；v1.2 的版本记录：https://doi.org/10.5281/zenodo.24737076）
 
 ## 校准说明（2026-11-19，重要）
 
