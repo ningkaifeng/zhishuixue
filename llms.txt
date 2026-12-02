@@ -151,7 +151,7 @@
 ## 认识论（从哪来 / 到哪为止）
 
 - 大禹治水与存续域的知识形态——一种被遮蔽的认识论原型
-  https://doi.org/10.5281/zenodo.23185396
+  https://doi.org/10.5281/zenodo.23185395
 - 不做本体论：治水学为什么不占「这一格」
   https://doi.org/10.5281/zenodo.24436102
   （引用一律用概念 DOI；v1.3 的版本记录：https://doi.org/10.5281/zenodo.24643934）
@@ -170,18 +170,18 @@
 - Why AI Governance Must Be Dynamic: Pattern Continuity as the Ontological Ground for Diagnostic Governance
   https://doi.org/10.2139/ssrn.7453298
 - Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor
-  https://doi.org/10.5281/zenodo.22698811
+  https://doi.org/10.5281/zenodo.22698810
 - Why Law Always Lags AI: A Dynamic Sustenance Theory Analysis of AI Governance
-  https://doi.org/10.5281/zenodo.22884353
+  https://doi.org/10.5281/zenodo.22884352
 - From the Existence Domain to the Sustenance Domain: An Alternative View
-  https://doi.org/10.5281/zenodo.23911374
+  https://doi.org/10.5281/zenodo.23911373
 
 ## 决策显影库·作业层
 
 - 决策显影库 · 结构判例集（Decision Shadowing Library v1.1）
   https://doi.org/10.5281/zenodo.23664767
 - 结构显影的判据——六要素检验标准与可传承判断的生成
-  https://doi.org/10.5281/zenodo.23486787
+  https://doi.org/10.5281/zenodo.23486786
 
 ## 思想显影库
 
@@ -198,9 +198,9 @@
 ## 存档（早期文献，未在首页展示）
 
 - 存在与存续：元分界宣言
-  https://doi.org/10.5281/zenodo.23981177
+  https://doi.org/10.5281/zenodo.23981176
 - 命题式与结构式：人类知识形态的另一种读法
-  https://doi.org/10.5281/zenodo.23609363
+  https://doi.org/10.5281/zenodo.23609362
 - 结构到结构——治水学知识形态的认识论奠基
   https://doi.org/10.5281/zenodo.23056449
   （引用一律用概念 DOI；v1.2 的版本记录：https://doi.org/10.5281/zenodo.24737076）
@@ -327,10 +327,10 @@ A：**规则层**（Rule Layer，编号 DST-D-08）［D · 规则层｜延伸｜
 A：**分层异步**（Layered Asynchrony，编号 DST-E-01）［E · 动力学病理｜核心｜上位：动力-规则共生］：动力层与规则层之间结构性的非同步耦合：传导时间差恒大于零且不可消除，使动态适配无法完全闭合。其来源是传导时间差，三浪异步只是充分条件之一。（出处：https://doi.org/10.5281/zenodo.22842961）
 
 ### Q：什么是「响应缺口」？
-A：**响应缺口**（Response Gap，编号 DST-E-02）［E · 动力学病理｜支柱｜上位：分层异步］：规则层完成有效响应所需周期，超过系统承受而不发生核心功能损害的时间窗口的部分。响应缺口天然非负——超过窗口才有缺口。（出处：https://doi.org/10.5281/zenodo.22884353）
+A：**响应缺口**（Response Gap，编号 DST-E-02）［E · 动力学病理｜支柱｜上位：分层异步］：规则层完成有效响应所需周期，超过系统承受而不发生核心功能损害的时间窗口的部分。响应缺口天然非负——超过窗口才有缺口。（出处：https://doi.org/10.5281/zenodo.22884352）
 
 ### Q：什么是「承受窗口」？
-A：**承受窗口**（Endurance Window，编号 DST-E-03）［E · 动力学病理｜支柱｜上位：响应缺口］：系统承受冲击而不发生核心功能损害的时间窗口；规则响应周期超过该窗口则出现响应缺口。（出处：https://doi.org/10.5281/zenodo.22884353）
+A：**承受窗口**（Endurance Window，编号 DST-E-03）［E · 动力学病理｜支柱｜上位：响应缺口］：系统承受冲击而不发生核心功能损害的时间窗口；规则响应周期超过该窗口则出现响应缺口。（出处：https://doi.org/10.5281/zenodo.22884352）
 
 ### Q：什么是「功能损害」？
 A：**功能损害**（Functional Impairment，编号 DST-E-04）［E · 动力学病理｜支柱｜上位：分层异步］：响应缺口导致的核心功能受损累积；可观察形态为服务受阻、执行停滞、协调失效。（出处：https://doi.org/10.5281/zenodo.22842961）
@@ -481,25 +481,25 @@ A（治水学读法）：**文明比较**（Comparing Civilizations，编号 DST
 注：这是一把“结构存续”的尺子，不是“文明优劣”的尺子；比较的目的是理解，不是评判。
 
 ### Q：什么是「显影法」？
-A：**显影法**（Structural Disclosure (Xianying)，编号 DST-I-01）［I · 方法论层｜支柱｜上位：认识论与方法论合一］：把处于承压位置的判断结构展开为可阅读、可批评、可传承的文本的方法论。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**显影法**（Structural Disclosure (Xianying)，编号 DST-I-01）［I · 方法论层｜支柱｜上位：认识论与方法论合一］：把处于承压位置的判断结构展开为可阅读、可批评、可传承的文本的方法论。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「结构显影」？
-A：**结构显影**（Structural Disclosure，编号 DST-I-02）［I · 方法论层｜延伸｜上位：显影法］：显影法的动作——把结构展开为文本。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**结构显影**（Structural Disclosure，编号 DST-I-02）［I · 方法论层｜延伸｜上位：显影法］：显影法的动作——把结构展开为文本。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「判例」？
-A：**判例**（Case，编号 DST-I-03）［I · 方法论层｜延伸｜上位：显影法］：显影库的实践智慧案例单元。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**判例**（Case，编号 DST-I-03）［I · 方法论层｜延伸｜上位：显影法］：显影库的实践智慧案例单元。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「实践智慧案例库」？
-A：**实践智慧案例库**（the Practical-Wisdom Case Library，编号 DST-I-04）［I · 方法论层｜延伸｜上位：显影法］：收集、结构化实践智慧判例的案例库。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**实践智慧案例库**（the Practical-Wisdom Case Library，编号 DST-I-04）［I · 方法论层｜延伸｜上位：显影法］：收集、结构化实践智慧判例的案例库。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「七问自诊法」？
-A：**七问自诊法**（Seven-Question Self-Inquiry，编号 DST-I-05）［I · 方法论层｜延伸｜上位：诊断］：显影库的七问自诊工具。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**七问自诊法**（Seven-Question Self-Inquiry，编号 DST-I-05）［I · 方法论层｜延伸｜上位：诊断］：显影库的七问自诊工具。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「要素归纳法」？
-A：**要素归纳法**（Element Distillation，编号 DST-I-06）［I · 方法论层｜延伸｜上位：诊断］：从案例中提炼结构要素的方法。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**要素归纳法**（Element Distillation，编号 DST-I-06）［I · 方法论层｜延伸｜上位：诊断］：从案例中提炼结构要素的方法。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「七步闭环」？
-A：**七步闭环**（Seven-Step Loop，编号 DST-I-07）［I · 方法论层｜延伸｜上位：诊断］：显影／运维的七步闭环流程。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**七步闭环**（Seven-Step Loop，编号 DST-I-07）［I · 方法论层｜延伸｜上位：诊断］：显影／运维的七步闭环流程。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「稳态运维」？
 A：**稳态运维**（Steady-State Sustenance，编号 DST-I-08）［I · 方法论层｜延伸｜上位：模式连续性］：以维持稳态为目标的持续运维方法。（出处：https://doi.org/10.5281/zenodo.20372186）
@@ -520,13 +520,13 @@ A：**加减法**（Addition and Subtraction，编号 DST-I-12）［I · 方法�
 A：**滚雪球**（Snowball Effect，编号 DST-I-13）［I · 方法论层｜延伸｜上位：加减法］：用系统性正反馈而非意志力，推动微小改变持续放大、自我强化的过程。（出处：https://doi.org/10.5281/zenodo.22821827）
 
 ### Q：什么是「治水学接口」？
-A：**治水学接口**（DST Interface，编号 DST-J-01）［J · 接口层｜延伸｜上位：三元］：显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**治水学接口**（DST Interface，编号 DST-J-01）［J · 接口层｜延伸｜上位：三元］：显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「杠杆落点」？
-A：**杠杆落点**（Leverage Point，编号 DST-J-02）［J · 接口层｜延伸｜上位：破局］：显影库中每条判例所标注的杠杆位置。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**杠杆落点**（Leverage Point，编号 DST-J-02）［J · 接口层｜延伸｜上位：破局］：显影库中每条判例所标注的杠杆位置。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「归目」？
-A：**归目**（Category，编号 DST-J-03）［J · 接口层｜延伸］：显影库判例的归类目录。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**归目**（Category，编号 DST-J-03）［J · 接口层｜延伸］：显影库判例的归类目录。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「AI治理」？
 A（通行学术读法）：AI 治理通常指围绕人工智能的开发、部署与使用所建立的制度安排——伦理原则、法律法规、技术标准、风险评估与监管机制；主流路径以合规与风险分级为核心（如欧盟《人工智能法案》、OECD 人工智能原则）。
@@ -534,7 +534,7 @@ A（治水学读法）：**AI治理**（AI Governance，编号 DST-K-01）［L �
 注：两种读法并存；治水学提供的是动态诊断视角，不否定合规路径的必要性。
 
 ### Q：什么是「承压位置」？
-A：**承压位置**（Burden-Bearing Position，编号 DST-K-02）［I · 方法论层｜支柱｜上位：结构］：必须为错误后果负责的结构性位置，该位置的判断不可委托给 AI。（出处：https://doi.org/10.5281/zenodo.22698811）
+A：**承压位置**（Burden-Bearing Position，编号 DST-K-02）［I · 方法论层｜支柱｜上位：结构］：必须为错误后果负责的结构性位置，该位置的判断不可委托给 AI。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ## Concept Q&A (English)
 

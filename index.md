@@ -37,7 +37,7 @@
 
 ### 认识论
 
-- **大禹治水与存续域的知识形态——一种被遮蔽的认识论原型** ｜ 认识论 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23185396
+- **大禹治水与存续域的知识形态——一种被遮蔽的认识论原型** ｜ 认识论 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23185395
 - **不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）** ｜ 认识论 · 中英双语 · v1.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24436102
 
 ### 自主知识体系建设
@@ -48,14 +48,14 @@
 ### AI治理（AI Governance）
 
 - **Why AI Governance Must Be Dynamic: Pattern Continuity as the Ontological Ground for Diagnostic Governance** ｜ SSRN Working Paper, 2026 · 治水学论纲·英文扩展篇 No. 1 ｜ https://doi.org/10.2139/ssrn.7453298
-- **Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 2 ｜ https://doi.org/10.5281/zenodo.22698811
-- **Why Law Always Lags AI: A Dynamic Sustenance Theory Analysis of AI Governance** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 3 ｜ https://doi.org/10.5281/zenodo.22884353
-- **From the Existence Domain to the Sustenance Domain: An Alternative View** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 5 ｜ https://doi.org/10.5281/zenodo.23911374
+- **Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 2 ｜ https://doi.org/10.5281/zenodo.22698810
+- **Why Law Always Lags AI: A Dynamic Sustenance Theory Analysis of AI Governance** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 3 ｜ https://doi.org/10.5281/zenodo.22884352
+- **From the Existence Domain to the Sustenance Domain: An Alternative View** ｜ Zenodo, 2026 · 治水学论纲·英文扩展篇 No. 5 ｜ https://doi.org/10.5281/zenodo.23911373
 
 ### 决策显影库·作业层
 
 - **决策显影库 · 结构判例集** ｜ 决策显影库 · 判例合辑 v1.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23664767
-- **结构显影的判据——六要素检验标准与可传承判断的生成** ｜ 决策显影库·作业层 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23486787
+- **结构显影的判据——六要素检验标准与可传承判断的生成** ｜ 决策显影库·作业层 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23486786
 
 ### 思想显影库
 
@@ -67,8 +67,8 @@
 
 ### 存档（早期文献）
 
-- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981177
-- **命题式与结构式：人类知识形态的另一种读法** ｜ 第零卷·认识论部分 · 案例补充 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23609363
+- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981176
+- **命题式与结构式：人类知识形态的另一种读法** ｜ 第零卷·认识论部分 · 案例补充 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23609362
 - **结构到结构——治水学知识形态的认识论奠基** ｜ 认识论 · v1.2 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23056449
 
 ## 决策显影库（判例）

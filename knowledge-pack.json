@@ -1875,7 +1875,7 @@
     "partOf": null,
     "definition": "规则层完成有效响应所需周期，超过系统承受而不发生核心功能损害的时间窗口的部分。响应缺口天然非负——超过窗口才有缺口。",
     "anchor": "https://zhishuixue.com/glossary.html#response-gap",
-    "doi": "https://doi.org/10.5281/zenodo.22884353"
+    "doi": "https://doi.org/10.5281/zenodo.22884352"
    },
    {
     "id": "DST-E-03",
@@ -1888,7 +1888,7 @@
     "partOf": null,
     "definition": "系统承受冲击而不发生核心功能损害的时间窗口；规则响应周期超过该窗口则出现响应缺口。",
     "anchor": "https://zhishuixue.com/glossary.html#endurance-window",
-    "doi": "https://doi.org/10.5281/zenodo.22884353"
+    "doi": "https://doi.org/10.5281/zenodo.22884352"
    },
    {
     "id": "DST-E-04",
@@ -2499,7 +2499,7 @@
     "partOf": null,
     "definition": "把处于承压位置的判断结构展开为可阅读、可批评、可传承的文本的方法论。",
     "anchor": "https://zhishuixue.com/glossary.html#structural-disclosure",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-02",
@@ -2512,7 +2512,7 @@
     "partOf": null,
     "definition": "显影法的动作——把结构展开为文本。",
     "anchor": "https://zhishuixue.com/glossary.html#structural-disclosure-method",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-03",
@@ -2525,7 +2525,7 @@
     "partOf": null,
     "definition": "显影库的实践智慧案例单元。",
     "anchor": "https://zhishuixue.com/glossary.html#case",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-04",
@@ -2538,7 +2538,7 @@
     "partOf": null,
     "definition": "收集、结构化实践智慧判例的案例库。",
     "anchor": "https://zhishuixue.com/glossary.html#case-library",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-05",
@@ -2551,7 +2551,7 @@
     "partOf": null,
     "definition": "显影库的七问自诊工具。",
     "anchor": "https://zhishuixue.com/glossary.html#seven-question",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-06",
@@ -2564,7 +2564,7 @@
     "partOf": null,
     "definition": "从案例中提炼结构要素的方法。",
     "anchor": "https://zhishuixue.com/glossary.html#element-distillation",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-07",
@@ -2577,7 +2577,7 @@
     "partOf": null,
     "definition": "显影／运维的七步闭环流程。",
     "anchor": "https://zhishuixue.com/glossary.html#seven-step-loop",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-I-08",
@@ -2668,7 +2668,7 @@
     "partOf": "索引",
     "definition": "显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。",
     "anchor": "https://zhishuixue.com/glossary.html#dst-interface",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-J-02",
@@ -2681,7 +2681,7 @@
     "partOf": "索引",
     "definition": "显影库中每条判例所标注的杠杆位置。",
     "anchor": "https://zhishuixue.com/glossary.html#leverage-point",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-J-03",
@@ -2694,7 +2694,7 @@
     "partOf": "索引",
     "definition": "显影库判例的归类目录。",
     "anchor": "https://zhishuixue.com/glossary.html#category",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    },
    {
     "id": "DST-K-01",
@@ -2720,7 +2720,7 @@
     "partOf": null,
     "definition": "必须为错误后果负责的结构性位置，该位置的判断不可委托给 AI。",
     "anchor": "https://zhishuixue.com/glossary.html#burden-bearing-position",
-    "doi": "https://doi.org/10.5281/zenodo.22698811"
+    "doi": "https://doi.org/10.5281/zenodo.22698810"
    }
   ]
  },

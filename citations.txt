@@ -21,8 +21,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23981177},
-  url={https://doi.org/10.5281/zenodo.23981177}
+  doi={10.5281/zenodo.23981176},
+  url={https://doi.org/10.5281/zenodo.23981176}
 }
 
 @misc{ning2026dayu,
@@ -30,8 +30,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23185396},
-  url={https://doi.org/10.5281/zenodo.23185396}
+  doi={10.5281/zenodo.23185395},
+  url={https://doi.org/10.5281/zenodo.23185395}
 }
 
 @misc{ning2026mingti,
@@ -39,8 +39,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23609363},
-  url={https://doi.org/10.5281/zenodo.23609363}
+  doi={10.5281/zenodo.23609362},
+  url={https://doi.org/10.5281/zenodo.23609362}
 }
 
 @misc{ning2026volume0,
@@ -197,8 +197,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.22698811},
-  url={https://doi.org/10.5281/zenodo.22698811}
+  doi={10.5281/zenodo.22698810},
+  url={https://doi.org/10.5281/zenodo.22698810}
 }
 
 @misc{ning2026en3,
@@ -206,8 +206,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.22884353},
-  url={https://doi.org/10.5281/zenodo.22884353}
+  doi={10.5281/zenodo.22884352},
+  url={https://doi.org/10.5281/zenodo.22884352}
 }
 
 @misc{ning2026en5,
@@ -215,8 +215,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23911374},
-  url={https://doi.org/10.5281/zenodo.23911374}
+  doi={10.5281/zenodo.23911373},
+  url={https://doi.org/10.5281/zenodo.23911373}
 }
 
 @misc{ning2026cases,
@@ -243,8 +243,8 @@
   author={宁凯峰},
   year={2026},
   publisher={Zenodo},
-  doi={10.5281/zenodo.23486787},
-  url={https://doi.org/10.5281/zenodo.23486787}
+  doi={10.5281/zenodo.23486786},
+  url={https://doi.org/10.5281/zenodo.23486786}
 }
 
 @techreport{ning2026calibration,
