@@ -7,9 +7,9 @@ d = yaml.safe_load(open("papers.yml", encoding="utf-8"))
 extra = ["24737082","22176424","22122290","22067163","22699998","22821826","23664767","23758138","24327221"]
 todo = []
 for w in d["works"]:
-    doi = str(w.get("doi",""))
-    if "zenodo" in doi.lower():
-        todo.append((w["id"], doi.split(".")[-1], len(w.get("keywords") or [])))
+    use = str(w.get("doi_version") or w.get("doi") or "")   # 概念 DOI 不是 deposition id，必须用版本 DOI
+    if "zenodo" in use.lower():
+        todo.append((w["id"], use.split(".")[-1], len(w.get("keywords") or [])))
 for x in extra:
     todo.append(("(未收录)", x, None))
 print(f"{'id':26s} {'zenodo kw':>9s} {'yml kw':>6s}  标题")
