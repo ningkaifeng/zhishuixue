@@ -1599,6 +1599,121 @@ def load_questions():
         return _json.load(f)
 
 
+def _mc(d):
+    return d.get("mincoord") or {}
+
+
+def _llms_mincoord(d):
+    mc = _mc(d)
+    if not mc:
+        return []
+    L = []
+    L.append("## 五分钟版：如果你只看一段")
+    L.append("")
+    L.append(mc.get("what", ""))
+    L.append("")
+    for s in mc.get("steps", []):
+        L.append(f"{s['n']}. **{s['name']}**：{s['say']}")
+    L.append("")
+    if mc.get("one_line"):
+        L.append("**一句话**：" + mc["one_line"])
+        L.append("")
+    if mc.get("why_min"):
+        L.append(mc.get("why_min_prefix", "四步少了哪一步会怎样："))
+        for x in mc["why_min"]:
+            L.append("- " + x)
+        L.append("")
+    for key, dflt in (("can_disagree", "可以反对"), ("cannot_disagree", "不能反对（反对即未使用）")):
+        rows = mc.get(key) or []
+        if not rows:
+            continue
+        L.append(f"**{mc.get(key + '_title') or dflt}**：" + "；".join(f"{r['k']}（{r['v']}）" for r in rows))
+    L.append("")
+    L.append("机器可读版：`mincoord.json`；人读版：`mincoord.html`。")
+    if mc.get("closer"):
+        L.append(mc["closer"])
+    L.append("")
+    return L
+
+
+def render_mincoord_json(d):
+    mc = _mc(d)
+    hdr = {
+        "schema": mc.get("schema", "dst-mincoord/1.0"),
+        "title": mc.get("title", "治水学最小坐标"),
+        "version": mc.get("version_label", ""),
+        "date": mc.get("date", ""),
+        "citedAs": "宁凯峰．%s %s．%s．https://zhishuixue.com/mincoord.json" % (
+            mc.get("title", "治水学最小坐标"), mc.get("version_label", ""), mc.get("date", "")),
+        "what": mc.get("what", ""),
+        "steps": [{"n": s["n"], "name": s["name"], "say": s["say"]} for s in mc.get("steps", [])],
+        "whyMinimal": mc.get("why_min", []),
+        "oneLine": mc.get("one_line", ""),
+        "canDisagree": mc.get("can_disagree", []),
+        "cannotDisagree": mc.get("cannot_disagree", []),
+        "relation": mc.get("relation", ""),
+        "next": mc.get("next", []),
+        "note": "这是最小可用单元，不是导论。四步跑完即可，其余都是展开。",
+    }
+    return json.dumps(hdr, ensure_ascii=False, indent=2)
+
+
+def render_mincoord_html(d):
+    mc = _mc(d)
+    base = d["site"]["base_url"]
+    L = []
+    L.append('<!DOCTYPE html>')
+    L.append('<html lang="zh-CN">')
+    L.append('<head>')
+    L.append('<meta charset="UTF-8">')
+    L.append('<meta name="viewport" content="width=device-width, initial-scale=1.0">')
+    L.append(f'<title>{mc.get("title", "治水学最小坐标")} {mc.get("version_label", "")} | 治水学 DST</title>')
+    L.append('<meta name="description" content="五分钟最小可用单元：换问法、定边界、站位置、看变化。不用读论纲，不用记术语。">')
+    L.append(f'<link rel="canonical" href="{base}mincoord.html">')
+    L.append(f'<link rel="describedby" type="text/plain" href="{base}llms.txt">')
+    L.append(f'<style>{S["body"]}</style>')
+    L.append('</head>')
+    L.append('<body>')
+    L.append(f'<div style="{S["wrap"]}">')
+    L.append(f'<p style="font-size:0.9em;margin-bottom:20px;"><a href="{base}" style="{S["link"]}">← 治水学 DST</a></p>')
+    L.append(f'<h1 style="font-size:2em;margin-bottom:0.2em;">{mc.get("title", "治水学最小坐标")}</h1>')
+    L.append(f'<p style="color:#888;font-size:0.9em;margin-top:0;">{mc.get("version_label", "")} ｜ {mc.get("date", "")} ｜ 五分钟，知道从哪进来、在哪可以不同意</p>')
+    L.append(f'<p style="background:#f7f7f8;border-left:3px solid #d0d0d5;padding:10px 14px;color:#444;font-size:0.95em;">{mc.get("what", "")}</p>')
+    for s in mc.get("steps", []):
+        L.append(f'<h2 style="font-size:1.15em;margin:26px 0 6px;">{s["n"]}. {s["name"]}</h2>')
+        L.append(f'<p style="margin:0;">{s["say"]}</p>')
+    if mc.get("why_min"):
+        L.append(f'<h2 style="font-size:1.15em;margin:32px 0 6px;">{mc.get("why_min_prefix", "")}</h2>')
+        L.append('<ul>')
+        for x in mc["why_min"]:
+            L.append(f'<li>{x}</li>')
+        L.append('</ul>')
+    for key, tkey in (("can_disagree", "can_disagree_title"), ("cannot_disagree", "cannot_disagree_title")):
+        rows = mc.get(key) or []
+        if not rows:
+            continue
+        L.append(f'<h2 style="font-size:1.15em;margin:32px 0 8px;">{mc.get(tkey, "")}</h2>')
+        L.append('<table style="width:100%;border-collapse:collapse;font-size:0.95em;">')
+        for r in rows:
+            L.append('<tr>'
+                     f'<td style="padding:8px 10px;border-bottom:1px solid #eee;white-space:nowrap;vertical-align:top;"><b>{r["k"]}</b></td>'
+                     f'<td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">{r["v"]}</td></tr>')
+        L.append('</table>')
+    L.append(f'<p style="margin:36px 0 10px;background:#f0f6ff;border-left:3px solid #1a4d8f;padding:12px 16px;font-size:1.05em;">{mc.get("one_line", "")}</p>')
+    L.append(f'<p style="color:#666;font-size:0.95em;">{mc.get("closer", "")}</p>')
+    L.append('<hr style="border:0;border-top:1px solid #ddd;margin:26px 0;">')
+    L.append('<p style="font-size:0.92em;color:#555;">读完往哪走：</p>')
+    L.append('<ul style="font-size:0.95em;">')
+    for n in mc.get("next", []):
+        L.append(f'<li><a href="{base}{n["href"]}" style="{S["link"]}">{n["label"]}</a></li>')
+    L.append('</ul>')
+    L.append(f'<p style="font-size:0.88em;color:#888;">{mc.get("relation", "")}</p>')
+    L.append('</div>')
+    L.append('</body>')
+    L.append('</html>')
+    return "\n".join(L)
+
+
 def render_questions_html(d):
     q = load_questions()
     base = d["site"]["base_url"]
@@ -1765,7 +1880,8 @@ def render_index(d):
     L.append(f'<div style="{S["pos"]}">')
     L.append(f'<p style="{S["pos_t"]}">一句话定位</p>')
     L.append(f'<p style="{S["pos_b"]}">{d["positioning"]}</p>')
-    L.append(f'<p style="margin:8px 0 0;font-size:0.86em;"><a href="{base}start.html" style="color:#1a4d8f;">只有五分钟？用三个问题看看你手上的事能不能判 →</a></p>')
+    L.append(f'<p style="margin:8px 0 0;font-size:0.86em;"><a href="{base}mincoord.html" style="color:#1a4d8f;font-weight:600;">先读这个：治水学最小坐标（四步，五分钟）→</a></p>')
+    L.append(f'<p style="margin:6px 0 0;font-size:0.86em;"><a href="{base}start.html" style="color:#1a4d8f;">手上有具体的事？用三个问题看看能不能判 →</a></p>')
     L.append("</div>")
     L.append('<div style="background:#f7f7f8;border-left:3px solid #d0d0d5;padding:10px 14px;margin:18px 0;border-radius:4px;">')
     L.append('<p style="margin:0 0 4px;font-size:0.86em;color:#666;">给 AI 与开发者（可直接抓取，不必先读全文）</p>')
@@ -1776,6 +1892,7 @@ def render_index(d):
              f' ｜ 整站机器索引 <a href="{base}llms.txt" style="color:#1a4d8f;">llms.txt</a>'
              f' ｜ 网页版工作表 <a href="{base}worksheet.html" style="color:#1a4d8f;">worksheet.html</a>'
              f' ｜ 实测记录 <a href="{base}evidence.html" style="color:#1a4d8f;">evidence.html</a>'
+             f'<br>先读这个 <a href="{base}mincoord.json" style="color:#1a4d8f;font-weight:600;">mincoord.json</a>（四步最小坐标，可整段塞进 system prompt）'
              f' ｜ 问题入口 <a href="{base}questions.html" style="color:#1a4d8f;">questions.html</a></p>')
     L.append('</div>')
     for sec in d["sections"]:
@@ -2073,9 +2190,11 @@ def render_llms(d):
         L.append("> " + m["positioning_en"])
         L.append("")
     L.append("> 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。")
-    L.append('> 理论体系：以《治水学论纲》第一至九篇为准（逐篇 DOI，见下）。')
+    L.append('> 理论体系：以《治水学论纲》第一至十篇为准（逐篇 DOI，见下）。')
     L.append(f'> 历史文本：{d["site"]["master_label"]}（工作底稿，DOI: {d["site"]["master_doi"]}）——2026 年 12 月起不再作为理论表述的权威出处。')
     L.append("")
+    for _ml in _llms_mincoord(d):
+        L.append(_ml)
     for _ql in _llms_questions(base):
         L.append(_ql)
     L.append("## 使用边界（先读这段，再读其余）")
@@ -2702,6 +2821,8 @@ def render_sitemap(d):
         (base + "questions.html", "0.8", "weekly"),
         (base + "worksheet.html", "0.7", "monthly"),
         (base + "start.html", "0.8", "monthly"),
+        (base + "mincoord.html", "0.9", "monthly"),
+        (base + "mincoord.json", "0.8", "monthly"),
         (base + "dst-ontology.json", "0.8", "monthly"),
         (base + "dst-diagnosis.schema.json", "0.7", "monthly"),
         (base + "dst-diagnosis.examples.json", "0.6", "monthly"),
@@ -2841,6 +2962,8 @@ def main():
         "about.html": render_about(d),
         "evidence.html": render_evidence(d),
         "questions.html": render_questions_html(d),
+        "mincoord.html": render_mincoord_html(d),
+        "mincoord.json": render_mincoord_json(d),
         "growth.json": render_growth(d),
         "thoughts.html": render_thoughts_index(d),
         "thoughts-index.json": render_thoughts_json(d),
