@@ -232,6 +232,7 @@ h1{font-size:1.5em;border-bottom:2px solid #1a4d8f;padding-bottom:8px;}
 <p class="top"><a href="/">← 治水学主页</a> ｜ <a href="/glossary.html">核心术语表</a> ｜ <a href="/graph.html">概念图谱</a> ｜ <a href="/about.html">关于</a></p>
 <h1>决策显影库（案例总览）</h1>
 <p class="intro">把治水学工具用于真实的历史、商业与治理决策，共 <b id="cnt">__TOTAL__</b> 篇判例；每篇标注所用「治水学接口」与「杠杆落点」。</p>
+<p style="margin:0 0 14px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;border-radius:3px;font-size:0.86em;color:#555;">这些判例是第③步「站位置」的填法示范——看每一篇怎么把六格落到具体承载物上 · <a href="mincoord.html">回最小坐标（四步）</a></p>
 <div class="ctl">
   <input id="q" type="search" placeholder="搜索：篇名 / 摘要 / 接口 / 杠杆 / 概念">
   <select id="fc"><option value="">全部归目</option></select>
@@ -1560,6 +1561,15 @@ def render_evidence(d):
         md = "# 诊断契约的多模型实测\n\n（源文件 evidence.md 缺失）"
     body = _md_to_html(md)
     base = d["site"]["base_url"]
+    _mcnote = ('<p style="margin:0 0 18px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;'
+               'border-radius:3px;font-size:0.86em;color:#555;">这是最小坐标四步跑在真实案例上的记录——②定边界、③站位置、④看变化，'
+               '以及它在哪里失效（F1 模式断裂／F2 功能损害累积／F3 语法失效）· '
+               f'<a href="{base}mincoord.html">回最小坐标（四步）</a></p>')
+    if "</h1>" in body:
+        _i = body.index("</h1>") + 5
+        body = body[:_i] + _mcnote + body[_i:]
+    else:
+        body = _mcnote + body
     p = d["person"]
     L = []
     L.append('<!DOCTYPE html>')
@@ -1757,6 +1767,7 @@ def render_questions_html(d):
     L.append(f'<div style="{S["wrap"]}">')
     L.append(f'<p style="font-size:0.9em;margin-bottom:20px;"><a href="{base}" style="{S["link"]}">← 治水学 DST</a></p>')
     L.append('<h1 style="font-size:2em;margin-bottom:0.2em;">常见问题与判断入口</h1>')
+    L.append(f'<p style="margin:0 0 14px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;border-radius:3px;font-size:0.86em;color:#555;">这八条是第②步「定边界」时最常卡住的地方——问的都不是「该不该」，而是「这是谁的系统、谁最怕它坏」· <a href="{base}mincoord.html">回最小坐标（四步）</a></p>')
     if q:
         L.append(f'<p style="color:#555;font-size:0.95em;">{q["meta"]["intro"]}</p>')
     L.append('<hr style="border:0;border-top:1px solid #ddd;margin:26px 0;">')
