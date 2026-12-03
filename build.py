@@ -1658,6 +1658,7 @@ def render_mincoord_json(d):
         "canDisagree": mc.get("can_disagree", []),
         "cannotDisagree": mc.get("cannot_disagree", []),
         "relation": mc.get("relation", ""),
+        "routes": mc.get("routes", []),
         "next": mc.get("next", []),
         "note": "这是最小可用单元，不是导论。四步跑完即可，其余都是展开。",
     }
