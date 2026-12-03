@@ -65,16 +65,24 @@
   "relation": "start.html 判断「够不够判」；llms.txt 是给 AI 的说明书；本件是给思想者的接入点。三者互补，不重复。",
   "next": [
     {
-      "label": "有具体局面：走三问，看看够不够判",
+      "label": "手上有具体的事：用三个问题看看够不够判",
       "href": "start.html"
     },
     {
-      "label": "要机器契约：判据与诊断 schema",
-      "href": "criteria.json"
+      "label": "想让 AI 直接用：把 mincoord.json 整段塞进提示词",
+      "href": "mincoord.json"
     },
     {
-      "label": "要完整工作表：八步导出",
+      "label": "要完整走一遍：八步工作表",
       "href": "worksheet.html"
+    },
+    {
+      "label": "查术语与边界对照",
+      "href": "glossary.html"
+    },
+    {
+      "label": "看我凭什么这么判、哪里会失效",
+      "href": "evidence.html"
     }
   ],
   "note": "这是最小可用单元，不是导论。四步跑完即可，其余都是展开。"

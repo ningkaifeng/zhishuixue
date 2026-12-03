@@ -45,12 +45,15 @@
 <p style="margin:36px 0 10px;background:#f0f6ff;border-left:3px solid #1a4d8f;padding:12px 16px;font-size:1.05em;">先问它还能不能维持，再问这是谁的系统、谁退不出；然后看谁站在哪一格，最后看它还调不调得动。</p>
 <p style="color:#666;font-size:0.95em;">其余的，都是展开；这四件不展开也能用。</p>
 <hr style="border:0;border-top:1px solid #ddd;margin:26px 0;">
-<p style="font-size:0.92em;color:#555;">读完往哪走：</p>
-<ul style="font-size:0.95em;">
-<li><a href="https://zhishuixue.com/start.html" style="color:#0066cc; text-decoration:none;">有具体局面：走三问，看看够不够判</a></li>
-<li><a href="https://zhishuixue.com/criteria.json" style="color:#0066cc; text-decoration:none;">要机器契约：判据与诊断 schema</a></li>
-<li><a href="https://zhishuixue.com/worksheet.html" style="color:#0066cc; text-decoration:none;">要完整工作表：八步导出</a></li>
-</ul>
+<h2 style="font-size:1.15em;margin:38px 0 8px;">入口分工（读完往哪走）</h2>
+<table style="width:100%;border-collapse:collapse;font-size:0.9em;">
+<tr><th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">你手上是</th><th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">去哪</th><th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">它给你什么</th></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">手上有件正在发生的事，不知道够不够判</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="https://zhishuixue.com/start.html" style="color:#0066cc; text-decoration:none;">三问最小版</a></td><td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">三个问题，判断边界与承压者是否交代清楚；交代不清就告诉你缺哪一条</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">确定能判，要完整走一遍</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="https://zhishuixue.com/worksheet.html" style="color:#0066cc; text-decoration:none;">八步工作表</a></td><td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">八步表单，导出符合 schema 的 JSON／Markdown／引用串</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">想让 AI 直接按这套说话</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="https://zhishuixue.com/mincoord.json" style="color:#0066cc; text-decoration:none;">mincoord.json＋dst-diagnosis.schema.json</a></td><td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">四步坐标可直接塞进 system prompt；诊断契约规定判不出就输出 judgeable:false，不许硬填</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">想查某个词到底是什么</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="https://zhishuixue.com/glossary.html" style="color:#0066cc; text-decoration:none;">术语母表</a></td><td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">101 条术语、层级、上位关系，以及与通行学术读法的边界对照</td></tr>
+<tr><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">想看我凭什么这么判、哪里会失效</td><td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="https://zhishuixue.com/evidence.html" style="color:#0066cc; text-decoration:none;">实测记录＋校准说明</a></td><td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">多模型实测、稳定性数据；三条失效边界（F1 模式断裂／F2 功能损害累积／F3 语法失效）</td></tr>
+</table>
 <p style="font-size:0.88em;color:#888;">start.html 判断「够不够判」；llms.txt 是给 AI 的说明书；本件是给思想者的接入点。三者互补，不重复。</p>
 </div>
 </body>
