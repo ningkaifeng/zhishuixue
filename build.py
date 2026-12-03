@@ -2115,6 +2115,7 @@ def render_glossary_html(d):
     L.append('<p style="font-size:0.9em;color:#555;"><a href="/">← 治水学主页</a> ｜ <a href="/cases.html">决策显影库</a> ｜ <a href="/graph.html">概念图谱</a> ｜ <a href="/about.html">关于</a></p>')
     L.append("<h1>治水学（DST）核心术语表</h1>")
     L.append(f'<p class="intro">《{_g_title}》{_g_ver} ｜ {_g_date} ｜ 按 A–L 层级组织；🔴核心 / 🟡支柱 / ⚪延伸。概念图谱见 <a href="{base}graph.html">graph.html</a>。</p>')
+    L.append(f'<p style="margin:0 0 16px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;border-radius:3px;font-size:0.86em;color:#555;">这一页服务于最小坐标 <b>第③步「站位置」</b>——六格是位置不是东西；这里的「三浪／三元／体／相」就是那些位置的名称与边界 · <a href="{base}mincoord.html">回最小坐标（四步）</a></p>')
     _byterm = cases_by_term(d)
     _seen = set()
     for t in terms:
