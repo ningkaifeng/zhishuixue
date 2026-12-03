@@ -1629,6 +1629,12 @@ def _llms_mincoord(d):
             continue
         L.append(f"**{mc.get(key + '_title') or dflt}**：" + "；".join(f"{r['k']}（{r['v']}）" for r in rows))
     L.append("")
+    routes = mc.get("routes") or []
+    if routes:
+        L.append(f"**{mc.get('routes_title', '入口分工')}**：")
+        for r in routes:
+            L.append(f"- {r['you']} → `{r['go']}`：{r['gives']}")
+        L.append("")
     L.append("机器可读版：`mincoord.json`；人读版：`mincoord.html`。")
     if mc.get("closer"):
         L.append(mc["closer"])
@@ -1702,11 +1708,28 @@ def render_mincoord_html(d):
     L.append(f'<p style="margin:36px 0 10px;background:#f0f6ff;border-left:3px solid #1a4d8f;padding:12px 16px;font-size:1.05em;">{mc.get("one_line", "")}</p>')
     L.append(f'<p style="color:#666;font-size:0.95em;">{mc.get("closer", "")}</p>')
     L.append('<hr style="border:0;border-top:1px solid #ddd;margin:26px 0;">')
-    L.append('<p style="font-size:0.92em;color:#555;">读完往哪走：</p>')
-    L.append('<ul style="font-size:0.95em;">')
-    for n in mc.get("next", []):
-        L.append(f'<li><a href="{base}{n["href"]}" style="{S["link"]}">{n["label"]}</a></li>')
-    L.append('</ul>')
+    routes = mc.get("routes") or []
+    if routes:
+        L.append(f'<h2 style="font-size:1.15em;margin:38px 0 8px;">{mc.get("routes_title", "入口分工")}</h2>')
+        L.append('<table style="width:100%;border-collapse:collapse;font-size:0.9em;">')
+        L.append('<tr>'
+                 '<th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">你手上是</th>'
+                 '<th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">去哪</th>'
+                 '<th style="text-align:left;padding:8px 10px;border-bottom:1px solid #ddd;color:#666;font-weight:600;">它给你什么</th>'
+                 '</tr>')
+        for r in routes:
+            L.append('<tr>'
+                     f'<td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;">{r["you"]}</td>'
+                     f'<td style="padding:8px 10px;border-bottom:1px solid #eee;vertical-align:top;"><a href="{base}{r["go"]}" style="{S["link"]}">{r.get("go_label", r["go"])}</a></td>'
+                     f'<td style="padding:8px 10px;border-bottom:1px solid #eee;color:#333;">{r["gives"]}</td>'
+                     '</tr>')
+        L.append('</table>')
+    else:
+        L.append('<p style="font-size:0.92em;color:#555;">读完往哪走：</p>')
+        L.append('<ul style="font-size:0.95em;">')
+        for n in mc.get("next", []):
+            L.append(f'<li><a href="{base}{n["href"]}" style="{S["link"]}">{n["label"]}</a></li>')
+        L.append('</ul>')
     L.append(f'<p style="font-size:0.88em;color:#888;">{mc.get("relation", "")}</p>')
     L.append('</div>')
     L.append('</body>')
