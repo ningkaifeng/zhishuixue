@@ -48,6 +48,17 @@ Every record ships with a flattened `text` field (ready to feed into embedding o
 
 **官方主页 / Official site：<https://zhishuixue.com/>** ｜ **GitHub：<https://github.com/ningkaifeng/zhishuixue>** ｜ **理论母本 DOI：<https://doi.org/10.5281/zenodo.20372186>**
 
+## 五分钟最小坐标（如果你只看一段，看这里）
+
+**换问法 → 定边界 → 站位置 → 看变化。** 不用读论纲，不用记术语。
+
+1. **换问法**：不问「它是什么」「该不该」，问「它还能不能维持」。
+2. **定边界**：这是谁的系统、边界划到哪、谁最怕它坏又退不出（承压者点名）。边界不写清，后面的格子就没有落点。
+3. **站位置**：动力三格（能改变／能持续／能定向）、规则三格（改压力源／守边界／凝共识）。这六格是**位置，不是东西**——技术、制度、思想、资本、习惯都可能站进任何一格，站哪个由边界决定。
+4. **看变化**：还调得动吗。动＝还能把力气从一件事挪到另一件事（强也是共生）；不动＝只能维持既定分法（均也是断裂）。
+
+机器可读版（可整段塞进 system prompt）：<https://zhishuixue.com/mincoord.json> ｜ 人读版：<https://zhishuixue.com/mincoord.html>
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23664767.svg)](https://doi.org/10.5281/zenodo.23664767)
 
 > **本库的 Zenodo 存档**（含 144 页判例合辑 PDF / DOCX / 结构化索引）：<https://doi.org/10.5281/zenodo.23664767>
