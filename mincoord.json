@@ -63,6 +63,38 @@
     }
   ],
   "relation": "start.html 判断「够不够判」；llms.txt 是给 AI 的说明书；本件是给思想者的接入点。三者互补，不重复。",
+  "routes": [
+    {
+      "you": "手上有件正在发生的事，不知道够不够判",
+      "go": "start.html",
+      "go_label": "三问最小版",
+      "gives": "三个问题，判断边界与承压者是否交代清楚；交代不清就告诉你缺哪一条"
+    },
+    {
+      "you": "确定能判，要完整走一遍",
+      "go": "worksheet.html",
+      "go_label": "八步工作表",
+      "gives": "八步表单，导出符合 schema 的 JSON／Markdown／引用串"
+    },
+    {
+      "you": "想让 AI 直接按这套说话",
+      "go": "mincoord.json",
+      "go_label": "mincoord.json＋dst-diagnosis.schema.json",
+      "gives": "四步坐标可直接塞进 system prompt；诊断契约规定判不出就输出 judgeable:false，不许硬填"
+    },
+    {
+      "you": "想查某个词到底是什么",
+      "go": "glossary.html",
+      "go_label": "术语母表",
+      "gives": "101 条术语、层级、上位关系，以及与通行学术读法的边界对照"
+    },
+    {
+      "you": "想看我凭什么这么判、哪里会失效",
+      "go": "evidence.html",
+      "go_label": "实测记录＋校准说明",
+      "gives": "多模型实测、稳定性数据；三条失效边界（F1 模式断裂／F2 功能损害累积／F3 语法失效）"
+    }
+  ],
   "next": [
     {
       "label": "手上有具体的事：用三个问题看看够不够判",
