@@ -45,7 +45,7 @@
 | 你不会这么搜 | 但你会问这个 | 站内判断（一句话） | 依据 |
 | --- | --- | --- | --- |
 | 治水学 / 复杂系统结构语法 | 为什么都知道该改，却没人先动？ | 不是懒，也不是不懂——是「形式可改，但一改就把损失摆到台面上」，于是无人先动。这有个专门的态叫讳锁（evasive-lock-in）。 | https://zhishuixue.com/dst-diagnosis.schema.json |
-| 治水学 / 复杂系统结构语法 | 改革为什么改不动？ | 先分两种，药方相反——固化（改不动，须外部介入 external-intervention）与讳锁（能改，但没人愿意先付代价，须先披露代价 disclosure-first）。 | https://zhishuixue.com/dst-diagnosis.schema.json |
+| 治水学 / 复杂系统结构语法 | 改革为什么改不动？ | 先分两种，药方相反——固化（改不动，须外部重构 external-reconstruction）与讳锁（能改，但没人愿意先付代价，须先披露代价 disclosure-first）。 | https://zhishuixue.com/dst-diagnosis.schema.json |
 | 治水学 / 复杂系统结构语法 | 制度为什么总追不上技术？ | 这不是「制度落后」，是两层的时钟不同——动力层与规则层的周期差（分层异步），是结构性时间差，不可消除，只能持续应对。 | https://zhishuixue.com/dst-diagnosis.schema.json |
 | 治水学 / 复杂系统结构语法 | 系统还在正常运转，为什么感觉在消耗未来？ | 压力差在扩大，代价被延后——用检修窗口、冗余、信用这些存量换当期产出。产出还在，但可撑的时间在缩短。 | https://zhishuixue.com/dst-diagnosis.schema.json |
 | 治水学 / 复杂系统结构语法 | 什么时候不该分析，该直接救？ | 核心存续底线已被击穿时。此时做常规诊断会被误读成「还能慢慢改」，挤掉救援时间。 | https://zhishuixue.com/dst-diagnosis.schema.json |
@@ -70,7 +70,7 @@
 
 | 用户给你什么 | 用哪一套 | 调用什么 | 输出 |
 |---|---|---|---|
-| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.3 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |
+| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.5 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 通道（pathway）/ 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |
 | 一段**已经发生的**决策，想复盘结构 | 决策显影（六要素） | 仅有判据与 50 篇判例，**无机器契约** | 按六要素（情境/信号/排除/行动/预期/修正）人工叙述式输出；不要声称这是 schema 校验过的结果 |
 | 一篇**理论、典籍或方案**，想提取结构 | 思想显影（五段） | 仅有判据与 21 篇显影，**无机器契约** | 按五段（边界/威胁/三种动能/三类规则操作/结构判断）人工叙述式输出；同上 |
 | 一段**别人写的分析**，要判断靠不靠得住 | **审校模式** | 下面的四项检查 | 四条 ✅/❌ + 一句总评 + 最先该改哪一条 |
@@ -139,7 +139,7 @@
   https://doi.org/10.5281/zenodo.22088570
   （引用一律用概念 DOI；v3.0 的版本记录：https://doi.org/10.5281/zenodo.24813055）
   ⚠ v2.2 补一处体相口径：三元处写明「三类操作在系统上留下的特征，即相；五态是其具体形态」，与第五~八篇 v2.0 对齐，论证未改。v2.1 补写「本篇的失效边界」，落在 F3 语法失效：拿一份具体材料分别用两种问法各判一次，若两次判断完全相同，本篇的入口即空转。v2.0 已把 §3 的层级校准写进正文（原标题「存在论问题域的扩展」改为「问题域的一次替换」）。 见 https://zhishuixue.com/calibration.md
-- 第二篇：存续优先——一个践言冲突论证
+- 第二篇：存续优先——一个践言冲突的代价论证
   https://doi.org/10.5281/zenodo.22783959
   （引用一律用概念 DOI；v3.0 的版本记录：https://doi.org/10.5281/zenodo.24813075）
   ⚠ v2.1 补写 6.7「本篇的失效边界」，落在 F3：若接受存续优先后推不出任何可检验的结构判断，它只是换了一个第一前提；并说明为何不是 F2（F2 属标本层，不在本篇射程）。v2.0 已把「确立存续优先为系统先在约束」改述为工作假设的选择理由。 见 https://zhishuixue.com/calibration.md
@@ -170,7 +170,7 @@
   https://doi.org/10.5281/zenodo.24735104
   （引用一律用概念 DOI；v3.0 的版本记录：https://doi.org/10.5281/zenodo.24813180）
 
-**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：
+**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（keyFacts / syntaxLockIn / placementDiscount 均为可选字段，未采集也可以导出并通过校验））：
   https://zhishuixue.com/worksheet.html
   https://zhishuixue.com/start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）
   含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。
@@ -253,7 +253,7 @@ A（治水学读法）：**治水学**（Dynamic Sustenance Theory (DST)，编�
 注：治水学提供的是结构视角，不排斥既有学科的解释力。
 
 ### Q：什么是「治水学论纲」？
-A：**治水学论纲**（The DST Outline (Essays I–X)，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的正式理论表述，共十篇：第一篇问题域替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。（出处：https://doi.org/10.5281/zenodo.22088570）
+A：**治水学论纲**（The DST Outline (Essays I–X)，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的正式理论表述，共十篇：第一篇问题域的一次替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。（出处：https://doi.org/10.5281/zenodo.22088570）
 
 ### Q：什么是「元问题」？
 A：**元问题**（the Meta-Question，编号 DST-A-03）［A · 理论总称｜支柱｜上位：治水学］：治水学的起点问题——系统如何在永恒流变中维持存续。（出处：https://doi.org/10.5281/zenodo.22088570）
@@ -814,7 +814,7 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 - 每个术语条目附「相关案例」链接：可沿术语表直达案例（概念↔案例双向）。
 - **术语本体（JSON，机器可直接取用/调用）**：https://zhishuixue.com/terms.json —— 含中英名、层级、级别、上位/下位、归属/成员、相关判例、可引用锚点与出处 DOI
 - **诊断本体（JSON）**：https://zhishuixue.com/dst-ontology.json —— 把诊断语法的核心概念、概念间关系（动能驱动状态、规则约束动能、杠杆点作用于规则等）、取值范围（五态／三档生成／四分类约束）与判定约束（防降格铁律／五项不提供／可检验性四问）显式化，每条标注出处（terms.json／判据 v1.1／对接口径 v1.2）。供大模型与 Agent 理解治水学的概念地图。
-- **诊断接口契约（JSON Schema）**：https://zhishuixue.com/dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ **输出前自检**：`x-selfCheck` 共 12 条（边界／承压者／五态单选／可调性与状态自洽／三动能齐／三操作齐／节奏依据／杠杆点可指认／验证可观测／双向证伪／信息诚实／不越界），每条带 question 与 fail_if——多数 agent 执行不了 JSON Schema 校验，但能执行这 12 个自问；另 `x-discriminations` 给两条最容易混的边界——**讳锁 vs 固化看「谁在挡」**（挡的是人＝讳锁，挡的是规则结构＝固化）、**judgeable:false 只有四种法定理由**（「不方便判」不是理由，照常判、只在 judgment 里声明判断权归属）；另 `stateDiagnosis.keyFacts` 要求列出本态判定依赖的关键事实并注明材料是否给出——若没给，仍要给一个态并在该条写明「若此事实相反，state 应改为 X」，不许在两个态之间摇摆；⑤ few-shot 示例：https://zhishuixue.com/dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。
+- **诊断接口契约（JSON Schema）**：https://zhishuixue.com/dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ **输出前自检**：`x-selfCheck` 共 14 条（边界／承压者／五态单选／可调性与状态自洽／三动能齐／三操作齐／节奏依据／杠杆点可指认／验证可观测／双向证伪／信息诚实／不越界），每条带 question 与 fail_if——多数 agent 执行不了 JSON Schema 校验，但能执行这 14 个自问；另 `x-discriminations` 给两条最容易混的边界——**讳锁 vs 固化看「谁在挡」**（挡的是人＝讳锁，挡的是规则结构＝固化）、**judgeable:false 只有四种法定理由**（「不方便判」不是理由，照常判、只在 judgment 里声明判断权归属）；另 `stateDiagnosis.syntaxLockIn` 记「沉淀位」——锁定态要分清只是调不动（pattern-lock）还是已写进语法（syntactic-lock-in）；`placementDiscount` 记「归位折扣」——凡靠归位而非排除吸收的候选须记账并打折扣，不把「能安放」当「必然穷尽」；`stateDiagnosis.keyFacts` 要求列出本态判定依赖的关键事实并注明材料是否给出——若没给，仍要给一个态并在该条写明「若此事实相反，state 应改为 X」，不许在两个态之间摇摆；⑤ few-shot 示例：https://zhishuixue.com/dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。
 - 术语定义 + 概念关系图（机器可读）：https://zhishuixue.com/glossary.html
 - 术语定义（人类可读）：https://zhishuixue.com/glossary.md
 

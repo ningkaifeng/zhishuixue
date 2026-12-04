@@ -25,7 +25,7 @@
 - **A General Structural Grammar for the Governance of Complex Systems: A Methodological Framework（复杂系统治理的通用结构语法：方法论框架）** ｜ 方法论论文 · 中英双版 · Zenodo, 2026 · 原治水学论纲·英文扩展篇 No. 4 ｜ https://doi.org/10.5281/zenodo.23328738
 - **Structural Grammar Toolkit v1.0: Diagnostic Worksheet, Prompt Card, and Worked Examples（通用结构语法·工具包 v1.0）** ｜ 配套工具包 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24327221
 - **治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22088570
-- **治水学论纲·第二篇：存续优先——一个践言冲突论证** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22783959
+- **治水学论纲·第二篇：存续优先——一个践言冲突的代价论证** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22783959
 - **治水学论纲·第三篇：模式连续性——流变中的同一性如何可能** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22785124
 - **治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22789922
 - **治水学论纲·第五篇：三浪不可还原——系统动力的三个维度** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22795173

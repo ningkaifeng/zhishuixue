@@ -30,19 +30,23 @@
       "output": {
         "judgeable": true,
         "boundary": "全球 AI 治理（2024–2026）；系统内＝主要辖区的模型发布监管，压力源＝模型能力跃迁。",
-        "judgment": "全球 AI 治理处于锁定态早期，规则持续追不上模型能力，可干预的杠杆点是模型发布节点——把约束从事后追责移到部署前条件，是目前唯一还能动的入口。",
+        "judgment": "全球 AI 治理处于锁定态早期，规则持续追不上模型能力，可动的杠杆点是模型发布节点——把约束从事后追责移到部署前条件，是目前唯一还能动的入口。",
         "stateDiagnosis": {
           "constraintMutability": "adjustable",
           "stateGeneration": "generating-strong",
           "state": "locked-in",
           "stage": "early",
+          "syntaxLockIn": {
+            "precipitated": "pattern-lock",
+            "evidence": "调整能力形式上还在（规则随时可改），实际被「立法周期长于模型迭代」这一结构性安排挡住；但尚未写入统一语法（各辖区各自为政、无共同的部署前条件），故判锁定模式而非语法锁定。"
+          },
           "keyFacts": [
             {
               "fact": "主要辖区均已建立模型发布前的评估或申报程序（欧盟 AI Act、美国行政令、中国备案制）",
               "inMaterial": true
             },
             {
-              "fact": "同一类干预（追加披露要求）的边际效应在递减",
+              "fact": "同一类动作（追加披露要求）的边际效应在递减",
               "inMaterial": true
             }
           ]
@@ -52,7 +56,7 @@
             "transmission-delay",
             "response-attenuation"
           ],
-          "note": "规则产出周期以年计、模型能力迭代以月计，差距在扩大而非收敛；同一类干预（追加披露要求）的边际效应在递减"
+          "note": "规则产出周期以年计、模型能力迭代以月计，差距在扩大而非收敛；同一类动作（追加披露要求）的边际效应在递减"
         },
         "stressGap": {
           "widening": true,
@@ -63,13 +67,23 @@
           "boundarySafeguarding": "底线守护（方舟）：部分存在——不可接受风险清单构成硬边界，但执行滞后",
           "consensusCohesion": "共识凝聚（祭祀）：弱——主要辖区之间无共同评估标准，方向无法收敛"
         },
+        "placementDiscount": {
+          "applies": true,
+          "items": [
+            {
+              "candidate": "国家间算力与模型竞赛（地缘政治竞争）",
+              "placedAs": "directional",
+              "why": "它起的是「往哪走」的定向作用，但不属三浪原生三成员——按主导意图归入方向性动能。差别在变化周期：它可被政策短期改变，原生方向性动能按代际更替，故此处是归位而非直接排除，穷尽性上记一笔折扣。"
+            }
+          ]
+        },
         "leveragePoint": {
           "location": "模型发布许可（部署前条件）",
           "rationale": "满足高流量（每次发布都是规则与能力的交汇点）与少数行动者单边可变（少数实验室可自行调整发布门槛）；不是最显眼处——最显眼的是立法，但立法周期长"
         },
         "constraintClassification": "adjustable",
-        "interventionChannel": "repair",
-        "interventionFourQuestions": {
+        "pathway": "repair",
+        "actionFourQuestions": {
           "whichConstraint": "模型发布的准入条件（从「发布后追责」改为「部署前证明」）",
           "direction": "把条件从结果端移到部署前，幅度限于可验证的能力评测项",
           "verification": "以「部署前条件成文并被至少一个主要辖区采纳」为验证标志",
@@ -169,6 +183,10 @@
           "stateGeneration": "generating-strong",
           "state": "evasive-lock-in",
           "stage": "early",
+          "syntaxLockIn": {
+            "precipitated": "none",
+            "evidence": "折旧假设仍由公司自定、审计师确认即可改——调整能力还在，只是没人先动；尚未写进会计准则或监管强制口径，故未沉淀。"
+          },
           "keyFacts": [
             {
               "fact": "GPU 折旧年限（5–6 年）显著长于其经济寿命（约 3 年），且折旧假设由公司自行确定、审计师确认即可改",
@@ -199,13 +217,16 @@
           "boundarySafeguarding": "底线守护（方舟）：名义存在（四条底线：折旧／杠杆率／评级门槛／监管资本），实际全部逼近触发线",
           "consensusCohesion": "共识凝聚（祭祀）：看似强、实则分裂——口头共识是「该改」，行为共识是「谁先改谁先暴露」"
         },
+        "placementDiscount": {
+          "applies": false
+        },
         "leveragePoint": {
           "location": "GPU 折旧年限（5–6 年 vs 独立估计经济寿命约 3 年）",
           "rationale": "四条底线里唯一三条同时成立的一条：①每季度都要用一次（高频经过）；②CFO 与审计师极少数人即可单边决定（不需要多方同意）；③是约束不是状态——利润与杠杆率是它的结果。不是最显眼处：最显眼的是算力与模型能力。"
         },
         "constraintClassification": "evasive",
-        "interventionChannel": "disclosure-first",
-        "interventionFourQuestions": {
+        "pathway": "disclosure-first",
+        "actionFourQuestions": {
           "whichConstraint": "GPU 折旧年限（从 5–6 年向约 3 年靠）",
           "direction": "不一次性改，先强制披露「若按 3 年折旧，利润与杠杆是多少」，调整幅度由披露结果决定",
           "verification": "披露后市场定价是否出现非线性跳变——跳变说明此前定价建立在错误假设上",
