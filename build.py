@@ -76,7 +76,7 @@ DETAILS_CSS = (
 
 # llms.txt 里的区块标题（与主页可见标题可不同）
 LLMS_HEADINGS = {
-    "theory": "理论体系（论纲第一至九篇 + 复杂系统治理语法）",
+    "theory": "理论体系（论纲 + 复杂系统治理语法）",
     "epistemology": "认识论（从哪来 / 到哪为止）",
     "aks": "自主知识体系",
     "ai-gov": "英文扩展篇（AI治理）",
@@ -442,7 +442,7 @@ def render_terms_json(d):
         "name": "治水学核心术语本体（DST Core Terminology Ontology）",
         "source": base + "glossary.html",
         "seriesDoi": "10.5281/zenodo.22088570",
-        "seriesNote": "术语定义以《治水学论纲》第一至十篇为准（此处列第一篇概念 DOI 作系列入口）；早期 v15.0 工作底稿仅作历史文本，不再作为理论表述的权威出处。",
+        "seriesNote": "术语定义以《治水学论纲》为准（此处列系列入口篇的概念 DOI）；早期 v15.0 工作底稿仅作历史文本，不再作为理论表述的权威出处。",
         "license": g.get("license", "CC BY 4.0"),
         "maintainer": {"name": d["person"]["name"],
                        "orcid": "https://orcid.org/" + d["person"]["orcid"]},
@@ -2227,7 +2227,7 @@ def render_llms(d):
         L.append("> " + m["positioning_en"])
         L.append("")
     L.append("> 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。")
-    L.append('> 理论体系：以《治水学论纲》第一至十篇为准（逐篇 DOI，见下）。')
+    L.append('> 理论体系：以《治水学论纲》为准（逐篇 DOI，见下）。')
     L.append(f'> 历史文本：{d["site"]["master_label"]}（工作底稿，DOI: {d["site"]["master_doi"]}）——2026 年 12 月起不再作为理论表述的权威出处。')
     L.append("")
     for _ml in _llms_mincoord(d):
