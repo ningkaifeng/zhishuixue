@@ -5,7 +5,7 @@
 > Dynamic Sustenance Theory (DST) is a structural-disclosure framework for complex systems. A sustenance-analysis grammar grown out of the practice of water governance: an entry, not a verdict; coordinates, not a prescription. Key concepts: Three Waves, Three Phases, Ti-Xiang Correlation, Layered Asynchrony, Syntax Lock-in.
 
 > 独立研究者宁凯峰的系列论文。主题：系统存续、模式连续性、治水实践先在、三浪不可还原、规则约束三元等。
-> 理论体系：以《治水学论纲》第一至十篇为准（逐篇 DOI，见下）。
+> 理论体系：以《治水学论纲》为准（逐篇 DOI，见下）。
 > 历史文本：治水学工作底稿 v15.0（工作底稿，DOI: 10.5281/zenodo.20372186）——2026 年 12 月起不再作为理论表述的权威出处。
 
 ## 五分钟版：如果你只看一段
@@ -129,7 +129,7 @@
 - OpenAlex（作品全集）：https://openalex.org/authors/A5133368411
 - Hugging Face（数据集镜像）：https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure
 
-## 理论体系（论纲第一至九篇 + 复杂系统治理语法）
+## 理论体系（论纲 + 复杂系统治理语法）
 
 - 复杂系统治理的通用结构语法：方法论框架
   https://doi.org/10.5281/zenodo.23328738
@@ -253,7 +253,7 @@ A（治水学读法）：**治水学**（Dynamic Sustenance Theory (DST)，编�
 注：治水学提供的是结构视角，不排斥既有学科的解释力。
 
 ### Q：什么是「治水学论纲」？
-A：**治水学论纲**（The DST Outline (Essays I–X)，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的正式理论表述，共十篇：第一篇问题域的一次替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。（出处：https://doi.org/10.5281/zenodo.22088570）
+A：**治水学论纲**（The DST Outline，编号 DST-A-02）［A · 理论总称｜延伸｜上位：治水学］：治水学的正式理论表述系列。各篇独立成文、共享同一套核心概念与论证框架，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。（出处：https://doi.org/10.5281/zenodo.22088570）
 
 ### Q：什么是「元问题」？
 A：**元问题**（the Meta-Question，编号 DST-A-03）［A · 理论总称｜支柱｜上位：治水学］：治水学的起点问题——系统如何在永恒流变中维持存续。（出处：https://doi.org/10.5281/zenodo.22088570）

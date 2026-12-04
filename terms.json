@@ -3,7 +3,7 @@
  "name": "治水学核心术语本体（DST Core Terminology Ontology）",
  "source": "https://zhishuixue.com/glossary.html",
  "seriesDoi": "10.5281/zenodo.22088570",
- "seriesNote": "术语定义以《治水学论纲》第一至十篇为准（此处列第一篇概念 DOI 作系列入口）；早期 v15.0 工作底稿仅作历史文本，不再作为理论表述的权威出处。",
+ "seriesNote": "术语定义以《治水学论纲》为准（此处列系列入口篇的概念 DOI）；早期 v15.0 工作底稿仅作历史文本，不再作为理论表述的权威出处。",
  "license": "CC BY 4.0",
  "maintainer": {
   "name": "宁凯峰",
@@ -118,10 +118,10 @@
   {
    "id": "DST-A-02",
    "name": "治水学论纲",
-   "en": "The DST Outline (Essays I–X)",
+   "en": "The DST Outline",
    "anchor": "master-text",
    "url": "https://zhishuixue.com/glossary.html#master-text",
-   "definition": "治水学的正式理论表述，共十篇：第一篇问题域的一次替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。",
+   "definition": "治水学的正式理论表述系列。各篇独立成文、共享同一套核心概念与论证框架，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。",
    "layer": "A",
    "layerName": "理论总称",
    "tier": "延伸",
