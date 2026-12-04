@@ -3711,9 +3711,13 @@
 - **层内时间差**（Intra-layer Time Lag）｜ DST-C-11 ｜ 支柱 ｜ 上位：三浪异步
   动力层内部三种动能之间变动速度的差——能改变、能持续、能定向各自按不同周期变化，彼此无法压缩到同一节奏。与分层异步（层间时间差）相对：一在动力层内部，一在动力层与规则层之间；层内时间差是层间异步的充分条件之一，但层间异步另有独立来源（传导时间差）。
   > https://zhishuixue.com/glossary.html#intra-layer-time-lag
+### E · 动力学病理
+
 - **三浪失配**（Three-Wave Mismatch）｜ DST-E-19 ｜ 支柱 ｜ 上位：分层异步
   分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。
   > https://zhishuixue.com/glossary.html#three-wave-mismatch
+### C · 动力层
+
 - **动力层**（Power Layer）｜ DST-C-10 ｜ 延伸 ｜ 上位：体
   系统改变自身状态以应对洪水的能力层——即三浪。
   > https://zhishuixue.com/glossary.html#power-layer
@@ -3807,6 +3811,8 @@
 - **破局**（Unlocking）｜ DST-F-01 ｜ 核心 ｜ 上位：语法锁定
   对语法锁定的结构层干预（母本 6.5／第十篇）。
   > https://zhishuixue.com/glossary.html#unlocking
+### J · 接口层
+
 - **四步破局法**（Four-Step Unlocking Procedure）｜ DST-J-04 ｜ 支柱 ｜ 上位：杠杆落点
   母本 6.5 的破局操作步骤。
   > https://zhishuixue.com/glossary.html#four-step-unlocking
