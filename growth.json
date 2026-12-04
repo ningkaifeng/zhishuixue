@@ -3,7 +3,7 @@
  "title": "治水学·生长记录",
  "titleEn": "DST Growth Log",
  "versionLabel": "v1.0",
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "license": "CC BY 4.0",
  "source": "https://zhishuixue.com/growth.json",
  "maintainer": {
@@ -11,7 +11,7 @@
   "orcid": "https://orcid.org/0009-0001-4414-6058"
  },
  "citeKey": "dst-growth-v1.0",
- "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-02．https://zhishuixue.com/growth.json",
+ "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-04．https://zhishuixue.com/growth.json",
  "totals": {
   "papers": 27,
   "terms": 101,
@@ -28,27 +28,9 @@
    "date": "2026-09-16",
    "papers": [
     {
-     "id": "article-5",
-     "title": "治水学论纲·第五篇：三浪不可还原——系统动力的三个维度",
-     "doi": "10.5281/zenodo.22795173"
-    },
-    {
      "id": "article-en-1",
      "title": "Why AI Governance Must Be Dynamic: Pattern Continuity as the Ontological Ground for Diagnostic Governance",
      "doi": "10.2139/ssrn.7453298"
-    }
-   ],
-   "cases": [],
-   "nPapers": 2,
-   "nCases": 0
-  },
-  {
-   "date": "2026-09-17",
-   "papers": [
-    {
-     "id": "article-6",
-     "title": "治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作",
-     "doi": "10.5281/zenodo.22805433"
     }
    ],
    "cases": [],
@@ -59,27 +41,9 @@
    "date": "2026-09-18",
    "papers": [
     {
-     "id": "article-7",
-     "title": "治水学论纲·第七篇：体相关系——动力层与特征层的生成耦合",
-     "doi": "10.5281/zenodo.22821895"
-    },
-    {
      "id": "article-en-2",
      "title": "Method, Not Stance: Structural Disclosure as an Operative Methodology for Human-AI Division of Labor",
      "doi": "10.5281/zenodo.22698810"
-    }
-   ],
-   "cases": [],
-   "nPapers": 2,
-   "nCases": 0
-  },
-  {
-   "date": "2026-09-19",
-   "papers": [
-    {
-     "id": "article-8",
-     "title": "治水学论纲·第八篇：分层异步——动力-规则共生的核心机制",
-     "doi": "10.5281/zenodo.22842960"
     }
    ],
    "cases": [],
@@ -220,13 +184,7 @@
   },
   {
    "date": "2026-10-03",
-   "papers": [
-    {
-     "id": "article-9",
-     "title": "治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀",
-     "doi": "10.5281/zenodo.23113641"
-    }
-   ],
+   "papers": [],
    "cases": [
     {
      "id": "B-0008",
@@ -234,7 +192,7 @@
      "url": "https://zhishuixue.com/cases/B-0008.html"
     }
    ],
-   "nPapers": 1,
+   "nPapers": 0,
    "nCases": 1
   },
   {
@@ -790,7 +748,15 @@
      "id": "no-ontology",
      "title": "不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）",
      "doi": "10.5281/zenodo.24436102"
-    },
+    }
+   ],
+   "cases": [],
+   "nPapers": 1,
+   "nCases": 0
+  },
+  {
+   "date": "2026-12-04",
+   "papers": [
     {
      "id": "article-1",
      "title": "治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换",
@@ -810,15 +776,32 @@
      "id": "article-4",
      "title": "治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持",
      "doi": "10.5281/zenodo.22789922"
-    }
-   ],
-   "cases": [],
-   "nPapers": 5,
-   "nCases": 0
-  },
-  {
-   "date": "2026-12-02",
-   "papers": [
+    },
+    {
+     "id": "article-5",
+     "title": "治水学论纲·第五篇：三浪不可还原——系统动力的三个维度",
+     "doi": "10.5281/zenodo.22795173"
+    },
+    {
+     "id": "article-6",
+     "title": "治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作",
+     "doi": "10.5281/zenodo.22805433"
+    },
+    {
+     "id": "article-7",
+     "title": "治水学论纲·第七篇：体相关系——体与相的生成耦合",
+     "doi": "10.5281/zenodo.22821895"
+    },
+    {
+     "id": "article-8",
+     "title": "治水学论纲·第八篇：分层异步——动力-规则共生的核心机制",
+     "doi": "10.5281/zenodo.22842960"
+    },
+    {
+     "id": "article-9",
+     "title": "治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀",
+     "doi": "10.5281/zenodo.23113641"
+    },
     {
      "id": "article-10",
      "title": "治水学论纲·第十篇：破局逻辑——锁定的结构条件",
@@ -826,7 +809,7 @@
     }
    ],
    "cases": [],
-   "nPapers": 1,
+   "nPapers": 10,
    "nCases": 0
   }
  ],

@@ -24,16 +24,16 @@
 
 - **A General Structural Grammar for the Governance of Complex Systems: A Methodological Framework（复杂系统治理的通用结构语法：方法论框架）** ｜ 方法论论文 · 中英双版 · Zenodo, 2026 · 原治水学论纲·英文扩展篇 No. 4 ｜ https://doi.org/10.5281/zenodo.23328738
 - **Structural Grammar Toolkit v1.0: Diagnostic Worksheet, Prompt Card, and Worked Examples（通用结构语法·工具包 v1.0）** ｜ 配套工具包 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24327221
-- **治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换** ｜ v2.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22088570
-- **治水学论纲·第二篇：存续优先——一个践言冲突论证** ｜ v2.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22783959
-- **治水学论纲·第三篇：模式连续性——流变中的同一性如何可能** ｜ v2.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22785124
-- **治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持** ｜ v2.2 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22789922
-- **治水学论纲·第五篇：三浪不可还原——系统动力的三个维度** ｜ DOI: 10.5281/zenodo.22795173 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22795173
-- **治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作** ｜ DOI: 10.5281/zenodo.22805433 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22805433
-- **治水学论纲·第七篇：体相关系——动力层与特征层的生成耦合** ｜ DOI: 10.5281/zenodo.22821895 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22821895
-- **治水学论纲·第八篇：分层异步——动力-规则共生的核心机制** ｜ DOI: 10.5281/zenodo.22842960 ｜ v2.0 ｜ https://doi.org/10.5281/zenodo.22842960
-- **治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀** ｜ DOI: 10.5281/zenodo.23113641 ｜ v2.1 ｜ https://doi.org/10.5281/zenodo.23113641
-- **治水学论纲·第十篇：破局逻辑——锁定的结构条件** ｜ DOI: 10.5281/zenodo.24735104 ｜ v1.1 ｜ https://doi.org/10.5281/zenodo.24735104
+- **治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22088570
+- **治水学论纲·第二篇：存续优先——一个践言冲突论证** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22783959
+- **治水学论纲·第三篇：模式连续性——流变中的同一性如何可能** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22785124
+- **治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22789922
+- **治水学论纲·第五篇：三浪不可还原——系统动力的三个维度** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22795173
+- **治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22805433
+- **治水学论纲·第七篇：体相关系——体与相的生成耦合** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22821895
+- **治水学论纲·第八篇：分层异步——动力-规则共生的核心机制** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.22842960
+- **治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23113641
+- **治水学论纲·第十篇：破局逻辑——锁定的结构条件** ｜ v3.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24735104
 
 ### 认识论
 

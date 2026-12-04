@@ -5,7 +5,7 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-04T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
@@ -13,11 +13,92 @@
   <rights>CC BY 4.0 — 署名「宁凯峰 / 治水学（DST）」即可自由使用</rights>
   <generator uri="https://zhishuixue.com/">build.py</generator>
   <entry>
+    <title>治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换</title>
+    <link href="https://doi.org/10.5281/zenodo.22088570"/>
+    <id>https://doi.org/10.5281/zenodo.22088570</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>哲学长期以“存在是什么”为唯一入口，另有一类追问被反复触及却未被主题化：“系统如何在流变中维持自身”。本文不主张这一追问比“存在是什么”更根本——两者在形式上对称，谁都可以说对方预设了自己。本文主张的是一件更小的事：问题域可以替换，替换之后，答案的形态也随之改变。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第二篇：存续优先——一个践言冲突论证</title>
+    <link href="https://doi.org/10.5281/zenodo.22783959"/>
+    <id>https://doi.org/10.5281/zenodo.22783959</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文以践言冲突论证作为选择“存续优先”这一工作假设的核心理由。本文不试图终结“存续与存在谁更底层”的哲学争论，只展示：一旦接受这个工作假设，能推出什么——任何断言行为本身都是时间性过程，否定存续的断言必须依赖自身的存续才能被说出。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第三篇：模式连续性——流变中的同一性如何可能</title>
+    <link href="https://doi.org/10.5281/zenodo.22785124"/>
+    <id>https://doi.org/10.5281/zenodo.22785124</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出一个存在论工作假设：同一性不是流变的对立面，而是流变的一种特定形态——动力-规则协同模式在时间中的连续性。判据为不变项—变化项分析（Identity–Variance Analysis）：看哪些项在多次显影中始终可被指认、哪些在变。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持</title>
+    <link href="https://doi.org/10.5281/zenodo.22789922"/>
+    <id>https://doi.org/10.5281/zenodo.22789922</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文论证系统的存续相关属性在治水实践中生成并维持。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第五篇：三浪不可还原——系统动力的三个维度</title>
+    <link href="https://doi.org/10.5281/zenodo.22795173"/>
+    <id>https://doi.org/10.5281/zenodo.22795173</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文论证系统动力包含三个不可还原的维度，三者相互独立又共同作用，构成系统存续与演化的底层动力结构。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第六篇：三元互斥穷尽——规则约束的三种元操作</title>
+    <link href="https://doi.org/10.5281/zenodo.22805433"/>
+    <id>https://doi.org/10.5281/zenodo.22805433</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出规则约束的三种元操作——源头改造（疏浚）、底线守护（方舟）、共识凝聚（祭祀）——并证明三者互斥且穷尽。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第七篇：体相关系——体与相的生成耦合</title>
+    <link href="https://doi.org/10.5281/zenodo.22821895"/>
+    <id>https://doi.org/10.5281/zenodo.22821895</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出并论证体相关系——三浪（动力层）与三元特征（特征层）之间的生成耦合关系，并论证体相耦合的匹配、失配、锁定三种模式。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第八篇：分层异步——动力-规则共生的核心机制</title>
+    <link href="https://doi.org/10.5281/zenodo.22842960"/>
+    <id>https://doi.org/10.5281/zenodo.22842960</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出“分层异步”作为动力-规则共生的核心机制，论证三浪异步与分层异步使动态适配无法完全闭合，失配是常态，匹配是响应缺口未导致功能损害持续累积的状态。</summary>
+  </entry>
+  <entry>
+    <title>治水学论纲·第九篇：语法锁定——失配在结构层的制度化沉淀</title>
+    <link href="https://doi.org/10.5281/zenodo.23113641"/>
+    <id>https://doi.org/10.5281/zenodo.23113641</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>本文提出并论证语法锁定——失配在结构层的制度化沉淀。失配到锁定之间不是时间量的延长，而是两次质性跃迁：第一次是系统丧失动态调整能力（失配沉淀为锁定模式），第二次是该状态在语法结构中制度化（锁定模式沉淀为语法锁定）。语法锁定的本质是动力-规则共生关系的断裂，其三种类型（疏浚锁定、方舟锁定、祭祀锁定）各断裂一条核心命题。本文为体系的语法锁定判定规则提供理论根据，并给出可证伪条件与诊断边界。</summary>
+  </entry>
+  <entry>
     <title>治水学论纲·第十篇：破局逻辑——锁定的结构条件</title>
     <link href="https://doi.org/10.5281/zenodo.24735104"/>
     <id>https://doi.org/10.5281/zenodo.24735104</id>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <published>2026-12-04T00:00:00Z</published>
     <category term="论文"/>
     <summary>本文承接第九篇留下的问题：语法锁定的系统里，调整尝试被系统性抵消——抵消的机制是什么，它有没有可能被打断。全文六部分：封闭循环（把第九篇只画一半的循环补全，指出「环内没有解」）、断点（破局前提不是意志或资源，而是「解释不了的剩余」，环有四个断点）、三种难度（剩余出现的难易决定破局难度，祭祀锁最难但破了最深）、底线（底线是试错空间的边界，只能由承压者定义）、可证伪条件、边界与定位。本文给结构判断不给行动方案：不判断该不该破，不承诺破了能成，不替承压者定底线。</summary>
   </entry>
@@ -29,42 +110,6 @@
     <published>2026-11-29T00:00:00Z</published>
     <category term="论文"/>
     <summary>本文论证治水学为何不进入本体论这一层（v1.1 表述：用「不占／不进入」而非「没有」——前者是动作层描述，后者是对象层断言、自败），并说明这一「不做」不是理论空缺，而是由原问题派生出的结构必然。通常所谓「本体论—认识论—方法论」三段式实为四格：第一格是隐藏的原问题「世界是什么」。治水学的原问题是「系统如何在流变中存续」；原问题一变，第一格随之更换——被「划边界」这个动作占据，而不是被「边界」这个对象占据。这一区分是关键：对象需要本体论（它是什么、是否真的存在），动作不需要（有人划、划得成就成立）。而「划边界」由承压者确认，是程序而非实体，因而堵住了「那么边界是什么」的反噬。文中进一步区分治水学与过程哲学、关系本体论（后者仍在问本质，只是把答案从实体换成关系或过程），并说明其与 Luhmann 的系统／环境区分共享装置、差别在边界确认权归属。结论：治水学不生产本体论主张，它以边界为切口；这是</summary>
-  </entry>
-  <entry>
-    <title>治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换</title>
-    <link href="https://doi.org/10.5281/zenodo.22088570"/>
-    <id>https://doi.org/10.5281/zenodo.22088570</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-29T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>哲学长期以“存在是什么”为唯一入口，另有一类追问被反复触及却未被主题化：“系统如何在流变中维持自身”。本文不主张这一追问比“存在是什么”更根本——两者在形式上对称，谁都可以说对方预设了自己。本文主张的是一件更小的事：问题域可以替换，替换之后，答案的形态也随之改变。</summary>
-  </entry>
-  <entry>
-    <title>治水学论纲·第二篇：存续优先——一个践言冲突论证</title>
-    <link href="https://doi.org/10.5281/zenodo.22783959"/>
-    <id>https://doi.org/10.5281/zenodo.22783959</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-29T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>本文以践言冲突论证作为选择“存续优先”这一工作假设的核心理由。本文不试图终结“存续与存在谁更底层”的哲学争论，只展示：一旦接受这个工作假设，能推出什么——任何断言行为本身都是时间性过程，否定存续的断言必须依赖自身的存续才能被说出。</summary>
-  </entry>
-  <entry>
-    <title>治水学论纲·第三篇：模式连续性——流变中的同一性如何可能</title>
-    <link href="https://doi.org/10.5281/zenodo.22785124"/>
-    <id>https://doi.org/10.5281/zenodo.22785124</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-29T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>本文提出一个存在论工作假设：同一性不是流变的对立面，而是流变的一种特定形态——动力-规则协同模式在时间中的连续性。判据为不变项—变化项分析（Identity–Variance Analysis）：看哪些项在多次显影中始终可被指认、哪些在变。</summary>
-  </entry>
-  <entry>
-    <title>治水学论纲·第四篇：治水实践先在——系统的存续相关属性如何在治水实践中生成并维持</title>
-    <link href="https://doi.org/10.5281/zenodo.22789922"/>
-    <id>https://doi.org/10.5281/zenodo.22789922</id>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <published>2026-11-29T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>本文论证系统的存续相关属性在治水实践中生成并维持。</summary>
   </entry>
   <entry>
     <title>N-0021｜薄伽梵歌——实践学显影</title>
@@ -326,50 +371,5 @@
     <published>2026-11-04T00:00:00Z</published>
     <category term="判例"/>
     <summary>战国长平之战，赵王中秦反间计，凭赵括"名将之子、言兵事天下莫能当"的名声，用他替换坚守不出的老将廉颇。赵奢早已断言"兵，死地也，而括易言之"，蔺相如谏"王以名使括，若胶柱而鼓瑟"，赵母上书"父子异心"，赵王皆不听。赵括代廉颇后悉更约束、改守为攻，被白起断粮围困四十六日，突围被射杀，数十万赵军降后被尽数坑杀。核心是：选将时把"能谈兵"当"能带兵"，用错了尺子。</summary>
-  </entry>
-  <entry>
-    <title>From the Existence Domain to the Sustenance Domain: An Alternative View</title>
-    <link href="https://doi.org/10.5281/zenodo.23911373"/>
-    <id>https://doi.org/10.5281/zenodo.23911373</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <published>2026-11-03T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>The rise of artificial intelligence has brought a wave of epistemological discussion, yet one still-solid mainstream current remains within the "existence domain," asking what knowledge is, how it is constructed, and how it is cognized. Taking three representative works as examples, this paper argues that this mainstream shares a common blind spot: they ask "how knowledge is constructed," but no o</summary>
-  </entry>
-  <entry>
-    <title>B-0039｜指鹿为马</title>
-    <link href="https://zhishuixue.com/cases/B-0039.html"/>
-    <id>https://zhishuixue.com/cases/B-0039.html</id>
-    <updated>2026-11-03T00:00:00Z</updated>
-    <published>2026-11-03T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>秦二世时，丞相赵高图谋作乱、恐群臣不听，乃设验：牵鹿献于二世，当众说"这是马"。二世说"丞相误邪？谓鹿为马"，问左右，群臣或默、或言马以阿顺赵高、或言鹿。赵高暗中以法陷害那些说鹿的人，此后群臣皆畏高。核心是：用荒谬命题逼出附与抗，一次清点出"谁可用、谁要除"。</summary>
-  </entry>
-  <entry>
-    <title>B-0038｜约法三章</title>
-    <link href="https://zhishuixue.com/cases/B-0038.html"/>
-    <id>https://zhishuixue.com/cases/B-0038.html</id>
-    <updated>2026-11-02T00:00:00Z</updated>
-    <published>2026-11-02T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>秦末刘邦先入关中，面对"父老苦秦苛法久矣"的旧秩序，没有沿用秦法、杀降立威或据宫享乐，而是约法三章：废秦苛法、只留"杀人者死、伤人及盗抵罪"三条底线，还军霸上、封存府库、推辞犒劳以证诚意。秦人大喜，争献牛酒，"唯恐沛公不为秦王"。核心是：旧法已失人心时，用"做减法"删到恰到好处，最能换回民心。</summary>
-  </entry>
-  <entry>
-    <title>决策显影库 · 结构判例集</title>
-    <link href="https://doi.org/10.5281/zenodo.23664767"/>
-    <id>https://doi.org/10.5281/zenodo.23664767</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <category term="论文"/>
-    <summary>把治水学的显影方法用于真实历史、商业与治理决策，把每个决策还原成一套可检验的六要素结构（情境／信号／排除／行动／预期／修正）。Zenodo v1.1 合辑定本收录 43 篇：A 基层治理 4 篇、B 历史判例（三十六计系列，全 36 篇已完结）36 篇、C 企业管理 2 篇、E 宏观案例 1 篇。v1.1 相对 v1.0 新增 B-0032 空城计至 B-0036 走为上 5 篇；判例接口统一为「族·细分（通俗解释）」格式，并同步登记 41 条全词到治水历刻度的映射，案例挂载精度不变。每篇含六要素全文、接口与杠杆落点、信源备注与记录人备注。附 216 页合辑 PDF、可编辑 DOCX 与结构化索引 cases-index.json。只显影结构，不判对错。</summary>
-  </entry>
-  <entry>
-    <title>B-0037｜萧规曹随</title>
-    <link href="https://zhishuixue.com/cases/B-0037.html"/>
-    <id>https://zhishuixue.com/cases/B-0037.html</id>
-    <updated>2026-11-01T00:00:00Z</updated>
-    <published>2026-11-01T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>西汉初年，萧何任相国定下一整套制度后去世，曹参继任，面对「新官上任要不要改旧制」的节点，选择「举事无所变更，一遵萧何约束」：日夜饮酒挡下提意见的人，用「高帝与萧何定天下、法令既明」回应惠帝质疑，并选厚重长者、斥务名之吏。守旧制三年，「载其清净，民以宁一」，为文景之治铺路。核心是：系统刚稳定、还在恢复期时，「不改」就是最有效的作为。</summary>
   </entry>
 </feed>
