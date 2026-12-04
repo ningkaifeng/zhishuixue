@@ -561,8 +561,8 @@ works:
   - id: article-2
     section: theory
     type: ScholarlyArticle
-    title: "治水学论纲·第二篇：存续优先——一个践言冲突论证"
-    card_title: "第二篇：存续优先——一个践言冲突论证"
+    title: "治水学论纲·第二篇：存续优先——一个践言冲突的代价论证"
+    card_title: "第二篇：存续优先——一个践言冲突的代价论证"
     doi: "10.5281/zenodo.22783959"
     doi_version: "10.5281/zenodo.24813075"
     version_label: "v3.0"
@@ -891,7 +891,7 @@ works:
 # ============================================================
 terms:
   - {anchor: dst, cat: "A · 理论总称", code: "DST-A-01", name: "治水学", en: "Dynamic Sustenance Theory (DST)", desc: "一套面向复杂适应系统的存续分析元理论，回答系统如何在永恒流变中通过动力与规则协同实现自身存续。", level: "A", tier: "顶层", broader: "", part_of: "", doi: "10.5281/zenodo.22088570", traditional: "（此为治水学专名，无通行学术对应词；最近的理论邻居是复杂适应系统理论 CAS）", traditional_en: "(A proper name coined by DST itself; no conventional academic equivalent. Closest neighbour: Complex Adaptive Systems theory)", dst_full: "任何以存续为目标的系统——个人、组织、国家、文明——其存在的本质都是应对永恒失序压力的动态实践；核心机制是动力系统（三浪：技术／制度／思想）与规则系统（三元：疏浚／方舟／祭祀）的协同适配。", dst_full_en: "For any system aiming at sustenance — individual, organization, state or civilization — existence is the dynamic practice of responding to perpetual disorder; the core mechanism is co-adaptation between a dynamic system (three waves: technological / institutional / ideational) and a rule system (three meta-operations: dredging / arking / sacrificing).", boundary: "治水学提供的是结构视角，不排斥既有学科的解释力。", boundary_en: "DST offers a structural perspective without displacing existing disciplinary explanations."}
-  - {anchor: master-text, cat: "A · 理论总称", code: "DST-A-02", name: "治水学论纲", en: "The DST Outline (Essays I–X)", desc: "治水学的正式理论表述，共十篇：第一篇问题域替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。", level: "A", tier: "延伸", broader: "治水学", part_of: "理论体系", doi: "10.5281/zenodo.22088570"}
+  - {anchor: master-text, cat: "A · 理论总称", code: "DST-A-02", name: "治水学论纲", en: "The DST Outline (Essays I–X)", desc: "治水学的正式理论表述，共十篇：第一篇问题域的一次替换、第二篇存续优先、第三篇模式连续性、第四篇治水实践先在、第五篇三浪不可还原、第六篇三元互斥穷尽、第七篇体相关系、第八篇分层异步、第九篇语法锁定、第十篇破局逻辑。各篇独立成文、共享同一套核心概念，逐篇 DOI 见各篇条目；早期 v15.0 工作底稿不再作为理论表述的权威出处。", level: "A", tier: "延伸", broader: "治水学", part_of: "理论体系", doi: "10.5281/zenodo.22088570"}
   - {anchor: meta-question, cat: "A · 理论总称", code: "DST-A-03", name: "元问题", en: "the Meta-Question", desc: "治水学的起点问题——系统如何在永恒流变中维持存续。", level: "A", tier: "支柱", broader: "治水学", part_of: "", doi: "10.5281/zenodo.22088570"}
   - {anchor: sustenance, cat: "B · 本体论", code: "DST-B-01", name: "存续", en: "Sustenance", desc: "存在在可观测层面的唯一形式：系统通过持续对抗失序压力以维持自身运作完整性。", level: "B", tier: "核心", broader: "治水学", part_of: "", doi: "10.5281/zenodo.22088570"}
   - {anchor: flood, cat: "B · 本体论", code: "DST-B-02", name: "洪水", en: "Flood (Disruption Pressure)", desc: "系统面对的持续失序压力——永远存在、不可根除的扰动来源。", level: "B", tier: "核心", broader: "存续", part_of: "", doi: "10.5281/zenodo.22783959"}

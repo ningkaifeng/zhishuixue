@@ -45,7 +45,7 @@ system_input = {
 
 system_output = {
     "type": "object",
-    "title": "系统诊断 · 输出（五项判定 + 干预四问）",
+    "title": "系统诊断 · 输出（五项判定 + 动作四问）",
     "description": ("产出结构，不产出结论：系统处于什么态、该往哪调、怎么验证。（" + S2 + " §一）"),
     "properties": {
         "boundary": {"type": "string", "description": "复述分析边界"},
@@ -78,6 +78,17 @@ system_output = {
                         "required": ["fact", "inMaterial"],
                         "additionalProperties": False,
                     },
+                },
+                "syntaxLockIn": {
+                    "type": "object",
+                    "description": ("语法锁定判定（仅 locked-in / evasive-lock-in 需要）：区分「只是调不动」与「已写进语法」。第九篇的两次跃迁——失配 → 丧失动态调整能力（pattern-lock）→ 在语法结构中制度化（syntactic-lock-in）。差别的实际后果：未沉淀时，一次内部调整还可能打开；已沉淀时，调整动作本身被规则挡住。" + "（" + S2 + " §4.1；" + S3 + " 第九篇）"),
+                    "properties": {
+                        "precipitated": {"enum": ["none", "pattern-lock", "syntactic-lock-in"],
+                                         "description": "none 尚未沉淀（可调性仍在，只是没人动）／pattern-lock 锁定模式（调整能力已失）／syntactic-lock-in 语法锁定（已在规则、预算、编制、考核等结构里制度化）"},
+                        "evidence": {"type": "string", "description": "判断沉淀的依据：写进哪条规则／哪笔预算／哪个编制／哪项考核——要具体到可核查"},
+                    },
+                    "required": ["precipitated"],
+                    "additionalProperties": False,
                 },
                 "stage": {"enum": ["early", "mid-late"],
                           "description": "仅 locked-in 与 evasive-lock-in 时适用：早期＝约束尚可调（修复通道，讳锁态则为 disclosure-first）；中后期＝约束已固化（外部介入通道）。由约束可调性深浅划，生成能力强弱作辅助标定。（" + S2 + " §4.1）"},
@@ -113,6 +124,32 @@ system_output = {
                 "consensusCohesion": {"type": "string", "description": "共识凝聚（祭祀）：把各方拉到同一张桌子——当前状态"},
             },
         },
+        "placementDiscount": {
+            "type": "object",
+            "description": ("归位折扣（术语母表 v1.5 DST-G-09）：凡某个候选不能直接被三浪或三元排除、只能靠「主导意图」一类方式归入某一类，必须在此记账，并在框架穷尽性的效力上打折扣。归位说明该候选可被安放，不说明框架必然穷尽。"
+                            "（依据《系列用法声明》第一条「归位要记账」；《治水学论纲》第六篇的穷尽性被限定为工作假设意义的强论证，不是形式证明）"),
+            "properties": {
+                "applies": {"type": "boolean", "description": "本次判定中是否存在靠归位吸收的候选"},
+                "items": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "candidate": {"type": "string", "description": "被归位吸收的候选（如某个第四类操作、某个不被三浪直接容纳的动力源）"},
+                            "placedAs": {"enum": ["breakthrough", "stability", "directional", "dredging", "arking", "sacrificing"],
+                                         "description": "被归入哪一格（三浪三选一，或三元三选一）"},
+                            "why": {"type": "string", "description": "凭什么归进去（主导意图／资源流向／功能等价），以及它与该格原生成员差在哪"},
+                        },
+                        "required": ["candidate", "placedAs"],
+                        "additionalProperties": False,
+                    },
+                },
+            },
+            "required": ["applies"],
+            "if": {"properties": {"applies": {"const": True}}, "required": ["applies"]},
+            "then": {"required": ["items"], "properties": {"items": {"minItems": 1}}},
+            "additionalProperties": False,
+        },
         "leveragePoint": {
             "type": "object",
             "description": "第 5 步 · 杠杆点：给定位原则而非具体位置。（" + S2 + " §4.4）",
@@ -122,12 +159,13 @@ system_output = {
             },
         },
         "constraintClassification": {"enum": MUTABILITY,
-                                     "description": ("约束可变性四分类，决定干预通道：adjustable→repair；evasive→disclosure-first；solidified→external-intervention；broken→aftermath-management。（" + S6 + " 工作表 v2.0；" + S2 + " §4.5）")},
-        "interventionChannel": {"enum": ["repair", "disclosure-first", "external-intervention", "aftermath-management"],
-                                "description": "干预通道：可调→repair（修复）；讳锁→disclosure-first（先披露代价，后调整）；固化→external-intervention（外部介入/重构）；破裂→aftermath-management（事后管理）"},
-        "interventionFourQuestions": {
+                                     "description": ("约束可变性四分类，决定通道：adjustable→repair；evasive→disclosure-first；solidified→external-reconstruction；broken→aftermath-management。（" + S6 + " 工作表 v2.0；" + S2 + " §4.5）")},
+        "pathway": {"enum": ["repair", "disclosure-first", "external-reconstruction", "aftermath-management"],
+                                "description": ("通道 pathway：可调→repair（修复）；讳锁→disclosure-first（先披露代价，后调整）；固化→external-reconstruction（外部重构）；破裂→aftermath-management（事后管理）。"
+                                "★治水学不设「干预层」（第六篇 v2.0 撤回该词、破局归第十篇判例用语），故本字段不叫「干预通道」——它回答的是「可走哪条路」，不是「该不该动手」。")},
+        "actionFourQuestions": {
             "type": "object",
-            "description": "干预四问，四问齐全才可回滚。（" + S4 + "；" + S2 + " §六）",
+            "description": "动作四问，四问齐全才可回滚。（" + S4 + "；" + S2 + " §六）",
             "properties": {
                 "whichConstraint": {"type": "string", "description": "① 调哪条约束"},
                 "direction": {"type": "string", "description": "② 方向与幅度"},
@@ -170,7 +208,7 @@ system_output = {
                 "chainTraceable": {"type": "boolean", "description": "判定链可追溯（落点由两维度组合推出，不是拍脑袋）"},
                 "falsifiable": {"type": "boolean", "description": "T0 可证伪（留了双向修正条件）"},
                 "infoHonest": {"type": "boolean", "description": "信息可得性诚实"},
-                "fourQuestionsComplete": {"type": "boolean", "description": "干预四问齐全可回滚"},
+                "fourQuestionsComplete": {"type": "boolean", "description": "动作四问齐全可回滚"},
             },
         },
         "judgeable": {
@@ -285,7 +323,7 @@ doc = {
          "trigger": "核心存续底线已被击穿（系统正在崩，而不是在维持）。",
          "action": ("**仍要输出诊断，不要降级为 judgeable:false。** state 填 `collapse`（断裂＋自身不可调）"
                     "或 `crisis-restructuring`（断裂，但接管方已进场、处于重构窗口）；"
-                    "constraintClassification 填 `broken`；interventionChannel 填 `aftermath-management`。"
+                    "constraintClassification 填 `broken`；pathway 填 `aftermath-management`。"
                     "「不做常规诊断」指的是**不给常规机制改革建议**（不写「建立长效机制」「优化治理结构」这类），"
                     "而是给救援优先项：保支付/兑付连续性先于指标达标，先稳信心再谈结构。"
                     "不要把这个 guard 的名字（collapse-window）写进 unjudgeableReason——"
@@ -308,7 +346,7 @@ doc = {
         {"id": "misattribution",
          "trigger": "外部冲击被直接归因为内部失配（或反之），未经分离。",
          "action": "先把外部冲击与内部失配分开陈述，再谈 state；无法分离时降为 judgeable:false（info-unavailable），不得直接落态。",
-         "why": "外部冲击与内部失配的干预通道完全不同（前者是承受窗口，后者是规则调整），混判必开错药。"}
+         "why": "外部冲击与内部失配的通道完全不同（前者是承受窗口，后者是规则调整），混判必开错药。"}
     ],
     "x-discriminations": [
         {"pair": "evasive（讳锁） vs solidified（固化）",
@@ -319,7 +357,7 @@ doc = {
         {"pair": "collapse（崩溃） vs crisis-restructuring（危机重构窗口）",
          "rule": ("两者都是「状态生成断裂」，区别在接管：**自身已无余量、且无人接管** → collapse（重点是善后止损）；"
                   "**断裂但接管方已进场、有处置能力** → crisis-restructuring（重构窗口，重点是先稳哪一头）。"
-                  "两者都填 constraintClassification=broken + interventionChannel=aftermath-management。"),
+                  "两者都填 constraintClassification=broken + pathway=aftermath-management。"),
          "note": "两者都不等于 judgeable:false——崩了也要判，只是判的不是「怎么慢慢改」，而是「先保什么、谁来接管」。"},
         {"pair": "judgeable:false vs 照常判但声明不越界",
          "rule": ("judgeable:false 只有四种法定理由：boundary-unconfirmed / bearer-unconfirmed / "
@@ -337,7 +375,7 @@ doc = {
         {"id": "SC6", "question": "三类规则操作三样齐吗？有没有拿「不适用」糊过去？", "fail_if": "任一项写「不适用」→ 说明边界划错或显影漏了，不是不存在"},
         {"id": "SC7", "question": "节奏失配给了触发依据吗（哪两个周期的差距在扩大），而不是笼统说「变化快」？", "fail_if": "无 triggeredCriteria 依据"},
         {"id": "SC8", "question": "杠杆点可指认吗——谁在哪个节点动一次能带动一片，且满足高流量与单边可变？", "fail_if": "写成「管理制度」「组织文化」这类不可指认的名词"},
-        {"id": "SC9", "question": "干预四问的 verification 可观测吗？rollback 有没有写政治刚性？", "fail_if": "验证标志是「效果变好」这类不可观测表述"},
+        {"id": "SC9", "question": "动作四问的 verification 可观测吗？rollback 有没有写政治刚性？", "fail_if": "验证标志是「效果变好」这类不可观测表述"},
         {"id": "SC10", "question": "refutation 双向都写了吗，且都是可观测事件？", "fail_if": "任一方向为空 → falsifiable 应为 false"},
         {"id": "SC11", "question": "infoUnavailable 如实列了吗？有没有拿「其实不知道」的信息当依据？", "fail_if": "关键依据不在 infoAvailable 中 → 重做"},
         {"id": "SC12", "question": "通篇有没有给建议、评对错、给量化阈值？（应无）", "fail_if": "出现任一项 → 删除后再输出"},
@@ -345,13 +383,15 @@ doc = {
          "fail_if": ("没写，或写成结论而非可核查的事实（如「管理不善」）。"
                      "★若关键事实材料没给（inMaterial=false），仍要给一个态，并在该条 fact 里写明「若此事实相反，state 应改为 X」——"
                      "若同一个事实有两种读法且都自洽，必须在该条里声明「本判定采用 A 读法；若按 B 读法，state 应为 Z」——"
-                     "不许因为读法有歧义就在两个态之间摇摆，也不许只给结论不说依赖哪种读法。")}
+                     "不许因为读法有歧义就在两个态之间摇摆，也不许只给结论不说依赖哪种读法。")},
+        {"id": "SC14", "question": "有没有候选是靠「归位」而不是直接排除吸收的？若有，placementDiscount 记账了吗、穷尽性打折扣了吗？",
+         "fail_if": ("把「能安放进某一格」当成「框架穷尽」的证据——凡靠主导意图一类方式吸收，必须写 placementDiscount.applies=true 并列出候选、归入哪格、为什么；一个都归不进去是另一回事（那是反例，反而更有价值），但不能悄悄归位、不留折扣。")}
     ],
     "x-toolDefinitions": [
         {
             "name": "dst_system_diagnosis",
             "description": ("对仍在运行的真实系统做结构诊断（治水学五项判定）：划边界 → 状态诊断（约束可调性×状态生成能力→五态）"
-                            "→ 节奏失配 → 压力差 → 杠杆点与干预四问。产出结构判断与双向证伪条件，不产出结论或建议。"
+                            "→ 节奏失配 → 压力差 → 杠杆点与动作四问。产出结构判断与双向证伪条件，不产出结论或建议。"
                             "适用：治理系统、行业格局、组织机制等「结局尚未发生」的系统。"),
             "input": {"$ref": "#/$defs/SystemDiagnosisInput"},
             "output": {"$ref": "#/$defs/SystemDiagnosisOutput"},
@@ -426,20 +466,22 @@ EXAMPLES = [
         "output": {
             "judgeable": True,
             "boundary": "全球 AI 治理（2024–2026）；系统内＝主要辖区的模型发布监管，压力源＝模型能力跃迁。",
-            "judgment": "全球 AI 治理处于锁定态早期，规则持续追不上模型能力，可干预的杠杆点是模型发布节点——把约束从事后追责移到部署前条件，是目前唯一还能动的入口。",
+            "judgment": "全球 AI 治理处于锁定态早期，规则持续追不上模型能力，可动的杠杆点是模型发布节点——把约束从事后追责移到部署前条件，是目前唯一还能动的入口。",
             "stateDiagnosis": {
                 "constraintMutability": "adjustable",
                 "stateGeneration": "generating-strong",
                 "state": "locked-in",
                 "stage": "early",
+                "syntaxLockIn": {"precipitated": "pattern-lock",
+                                 "evidence": "调整能力形式上还在（规则随时可改），实际被「立法周期长于模型迭代」这一结构性安排挡住；但尚未写入统一语法（各辖区各自为政、无共同的部署前条件），故判锁定模式而非语法锁定。"},
                 "keyFacts": [
                     {"fact": "主要辖区均已建立模型发布前的评估或申报程序（欧盟 AI Act、美国行政令、中国备案制）", "inMaterial": True},
-                    {"fact": "同一类干预（追加披露要求）的边际效应在递减", "inMaterial": True},
+                    {"fact": "同一类动作（追加披露要求）的边际效应在递减", "inMaterial": True},
                 ]
             },
             "tempoMismatch": {
                 "triggeredCriteria": ["transmission-delay", "response-attenuation"],
-                "note": "规则产出周期以年计、模型能力迭代以月计，差距在扩大而非收敛；同一类干预（追加披露要求）的边际效应在递减"
+                "note": "规则产出周期以年计、模型能力迭代以月计，差距在扩大而非收敛；同一类动作（追加披露要求）的边际效应在递减"
             },
             "stressGap": {
                 "widening": True,
@@ -450,13 +492,19 @@ EXAMPLES = [
                 "boundarySafeguarding": "底线守护（方舟）：部分存在——不可接受风险清单构成硬边界，但执行滞后",
                 "consensusCohesion": "共识凝聚（祭祀）：弱——主要辖区之间无共同评估标准，方向无法收敛"
             },
+            "placementDiscount": {
+                "applies": True,
+                "items": [{"candidate": "国家间算力与模型竞赛（地缘政治竞争）",
+                           "placedAs": "directional",
+                           "why": "它起的是「往哪走」的定向作用，但不属三浪原生三成员——按主导意图归入方向性动能。差别在变化周期：它可被政策短期改变，原生方向性动能按代际更替，故此处是归位而非直接排除，穷尽性上记一笔折扣。"}]
+            },
             "leveragePoint": {
                 "location": "模型发布许可（部署前条件）",
                 "rationale": "满足高流量（每次发布都是规则与能力的交汇点）与少数行动者单边可变（少数实验室可自行调整发布门槛）；不是最显眼处——最显眼的是立法，但立法周期长"
             },
             "constraintClassification": "adjustable",
-            "interventionChannel": "repair",
-            "interventionFourQuestions": {
+            "pathway": "repair",
+            "actionFourQuestions": {
                 "whichConstraint": "模型发布的准入条件（从「发布后追责」改为「部署前证明」）",
                 "direction": "把条件从结果端移到部署前，幅度限于可验证的能力评测项",
                 "verification": "以「部署前条件成文并被至少一个主要辖区采纳」为验证标志",
@@ -545,6 +593,8 @@ EXAMPLES = [
                 "stateGeneration": "generating-strong",
                 "state": "evasive-lock-in",
                 "stage": "early",
+                "syntaxLockIn": {"precipitated": "none",
+                                 "evidence": "折旧假设仍由公司自定、审计师确认即可改——调整能力还在，只是没人先动；尚未写进会计准则或监管强制口径，故未沉淀。"},
                 "keyFacts": [
                     {"fact": "GPU 折旧年限（5–6 年）显著长于其经济寿命（约 3 年），且折旧假设由公司自行确定、审计师确认即可改", "inMaterial": True},
                     {"fact": "没有任何一家厂商先改折旧假设（改了就立刻在利润表与杠杆率上暴露损失）", "inMaterial": True},
@@ -566,6 +616,7 @@ EXAMPLES = [
                 "boundarySafeguarding": "底线守护（方舟）：名义存在（四条底线：折旧／杠杆率／评级门槛／监管资本），实际全部逼近触发线",
                 "consensusCohesion": "共识凝聚（祭祀）：看似强、实则分裂——口头共识是「该改」，行为共识是「谁先改谁先暴露」"
             },
+            "placementDiscount": {"applies": False},
             "leveragePoint": {
                 "location": "GPU 折旧年限（5–6 年 vs 独立估计经济寿命约 3 年）",
                 "rationale": ("四条底线里唯一三条同时成立的一条：①每季度都要用一次（高频经过）；"
@@ -573,8 +624,8 @@ EXAMPLES = [
                               "③是约束不是状态——利润与杠杆率是它的结果。不是最显眼处：最显眼的是算力与模型能力。")
             },
             "constraintClassification": "evasive",
-            "interventionChannel": "disclosure-first",
-            "interventionFourQuestions": {
+            "pathway": "disclosure-first",
+            "actionFourQuestions": {
                 "whichConstraint": "GPU 折旧年限（从 5–6 年向约 3 年靠）",
                 "direction": "不一次性改，先强制披露「若按 3 年折旧，利润与杠杆是多少」，调整幅度由披露结果决定",
                 "verification": "披露后市场定价是否出现非线性跳变——跳变说明此前定价建立在错误假设上",
@@ -603,9 +654,17 @@ EXAMPLES = [
         }
     }
 ]
-doc["version"] = "v1.3"
+doc["version"] = "v1.5"
 doc["x-changelog"] = [
-    {"version": "v1.3", "date": "2026-11-29",
+    {"version": "v1.5", "date": "2026-12-04",
+     "changes": [
+         "干预通道改名：interventionChannel → pathway、external-intervention → external-reconstruction、interventionFourQuestions → actionFourQuestions（第六篇 v2.0 撤回「干预」一词、治水学不设干预层，破局归第十篇判例用语）",
+         "stateDiagnosis 新增 syntaxLockIn（沉淀位：none／pattern-lock／syntactic-lock-in），把第九篇的两次跃迁写进契约——未沉淀时一次内部调整还可能打开，已沉淀时调整动作本身被规则挡住",
+         "新增 placementDiscount（归位折扣，母表 v1.5 DST-G-09）：靠归位而非排除吸收的候选须记账并打折扣，x-selfCheck 增 SC14",
+         "示例 example-1 / example-3 补 syntaxLockIn 与 placementDiscount 示范"
+     ],
+     "note": "改名与新增字段均为可选或改名字段：旧输出把 interventionChannel／interventionFourQuestions 改名为 pathway／actionFourQuestions 后仍成立，判定逻辑未变。"},
+    {"version": "v1.4", "date": "2026-11-29",
      "changes": [
          "stateDiagnosis 新增可选字段 keyFacts：列出本态判定依赖的关键事实，逐条注明材料是否给出（inMaterial）",
          "x-selfCheck 增 SC13：keyFacts 必写；同一事实有两种读法时必须声明采用哪种、另一种对应什么态",
@@ -628,7 +687,7 @@ doc["x-changelog"] = [
      "changes": [
          "constraintMutability / constraintClassification 由三分类升为四分类，新增 evasive（讳锁）",
          "stateDiagnosis.state 由四态升为五态，新增 evasive-lock-in（讳锁态）",
-         "interventionChannel 新增 disclosure-first（讳锁的出路：先把代价摆到桌面，再调整）",
+         "pathway 新增 disclosure-first（讳锁的出路：先把代价摆到桌面，再调整）",
          "依据：《通用结构语法·诊断工作表 v2.0》与标本 No.03（AI 基础设施资本开支）的实践形态"
      ],
      "note": "讳锁 ≠ 固化。把「所有人都说该改、但没人先动」判成固化，会开错药方：固化等外部介入，讳锁需先披露代价。"}

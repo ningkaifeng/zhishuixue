@@ -1342,7 +1342,7 @@ def render_specimen_page(s, d, all_items):
     L.append("<h2>结构档案</h2>")
     rows = [("编号", s["num"]), ("领域", s.get("domain", "")), ("分析边界", s.get("border", "")),
             ("约束可调性", s.get("dim_constraint", "")), ("状态生成能力", s.get("dim_generation", "")),
-            ("T0 落点", s.get("state", "")), ("干预通道", s.get("channel", "")),
+            ("T0 落点", s.get("state", "")), ("通道", s.get("channel", "")),
             ("杠杆点", s.get("leverage", "")), ("干预方向", s.get("direction", "")),
             ("T0 记录日", s.get("t0_date", ""))]
     L.append('<table class="sp-fields"><tbody>')
@@ -2249,7 +2249,7 @@ def render_llms(d):
     L.append("")
     L.append("| 用户给你什么 | 用哪一套 | 调用什么 | 输出 |")
     L.append("|---|---|---|---|")
-    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.3 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 干预通道 / 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
+    L.append("| 一段**正在发生的**系统状况（治理、行业、组织、技术系统） | 复杂治理诊断 | `dst-diagnosis.schema.json` v1.5 + `dst-diagnosis.examples.json` + `worksheet.html`（完整版）／`start.html`（五分钟版） | 按 schema 输出：边界 / 五态之一 / 四分类 / 通道（pathway）/ 杠杆点 / 证伪条件；判不出就填 `judgeable:false` 并说明原因 |")
     L.append("| 一段**已经发生的**决策，想复盘结构 | 决策显影（六要素） | 仅有判据与 50 篇判例，**无机器契约** | 按六要素（情境/信号/排除/行动/预期/修正）人工叙述式输出；不要声称这是 schema 校验过的结果 |")
     L.append("| 一篇**理论、典籍或方案**，想提取结构 | 思想显影（五段） | 仅有判据与 21 篇显影，**无机器契约** | 按五段（边界/威胁/三种动能/三类规则操作/结构判断）人工叙述式输出；同上 |")
     L.append("| 一段**别人写的分析**，要判断靠不靠得住 | **审校模式** | 下面的四项检查 | 四条 ✅/❌ + 一句总评 + 最先该改哪一条 |")
@@ -2327,7 +2327,7 @@ def render_llms(d):
                 L.append(f'  ⚠ {w["calibration_note"]} 见 {base}calibration.md')
         if sec["id"] == "theory":
             L.append("")
-            L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（v1.3 起新增 keyFacts 尚未采集，导出结果仍可通过校验——该字段可选））：")
+            L.append("**零安装网页版诊断工作表**（点开即填，八步走完，导出符合 dst-diagnosis.schema.json 的 JSON（keyFacts / syntaxLockIn / placementDiscount 均为可选字段，未采集也可以导出并通过校验））：")
             L.append(f"  {base}worksheet.html")
             L.append(f"  {base}start.html（只有五分钟？先判「这件事现在能不能判」——三个问题，不产生判定，只告诉你能不能判）")
             L.append("  含「把这段粘给任何 AI」的 prompt、每格三句判定问法与最常见错误、两份填好的示例可载入。")
@@ -2539,7 +2539,7 @@ def render_llms(d):
     L.append("- 每个术语条目附「相关案例」链接：可沿术语表直达案例（概念↔案例双向）。")
     L.append(f"- **术语本体（JSON，机器可直接取用/调用）**：{base}terms.json —— 含中英名、层级、级别、上位/下位、归属/成员、相关判例、可引用锚点与出处 DOI")
     L.append(f"- **诊断本体（JSON）**：{base}dst-ontology.json —— 把诊断语法的核心概念、概念间关系（动能驱动状态、规则约束动能、杠杆点作用于规则等）、取值范围（五态／三档生成／四分类约束）与判定约束（防降格铁律／五项不提供／可检验性四问）显式化，每条标注出处（terms.json／判据 v1.1／对接口径 v1.2）。供大模型与 Agent 理解治水学的概念地图。")
-    L.append(f"- **诊断接口契约（JSON Schema）**：{base}dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ **输出前自检**：`x-selfCheck` 共 12 条（边界／承压者／五态单选／可调性与状态自洽／三动能齐／三操作齐／节奏依据／杠杆点可指认／验证可观测／双向证伪／信息诚实／不越界），每条带 question 与 fail_if——多数 agent 执行不了 JSON Schema 校验，但能执行这 12 个自问；另 `x-discriminations` 给两条最容易混的边界——**讳锁 vs 固化看「谁在挡」**（挡的是人＝讳锁，挡的是规则结构＝固化）、**judgeable:false 只有四种法定理由**（「不方便判」不是理由，照常判、只在 judgment 里声明判断权归属）；另 `stateDiagnosis.keyFacts` 要求列出本态判定依赖的关键事实并注明材料是否给出——若没给，仍要给一个态并在该条写明「若此事实相反，state 应改为 X」，不许在两个态之间摇摆；⑤ few-shot 示例：{base}dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。")
+    L.append(f"- **诊断接口契约（JSON Schema）**：{base}dst-diagnosis.schema.json —— 把两把尺定义成可被 Agent 调用的输入/输出契约：①`dst_system_diagnosis` 系统诊断（五项判定，面向仍在运行的系统）；②`dst_event_shadowing` 事件显影（六要素，面向已发生的事件）。两把尺不可混用（判据 v1.1 §七）；所有 object 封死 additionalProperties，混入另一把尺的字段会被拒绝。每字段标注出处。③ 退出通道：`judgeable` + `unjudgeableReason`——信息不足、边界未由承压者确认、承压者未点名、超出尺度时，应输出「判不出」而不是硬编一份看似完整的诊断；④ **输出前自检**：`x-selfCheck` 共 14 条（边界／承压者／五态单选／可调性与状态自洽／三动能齐／三操作齐／节奏依据／杠杆点可指认／验证可观测／双向证伪／信息诚实／不越界），每条带 question 与 fail_if——多数 agent 执行不了 JSON Schema 校验，但能执行这 14 个自问；另 `x-discriminations` 给两条最容易混的边界——**讳锁 vs 固化看「谁在挡」**（挡的是人＝讳锁，挡的是规则结构＝固化）、**judgeable:false 只有四种法定理由**（「不方便判」不是理由，照常判、只在 judgment 里声明判断权归属）；另 `stateDiagnosis.syntaxLockIn` 记「沉淀位」——锁定态要分清只是调不动（pattern-lock）还是已写进语法（syntactic-lock-in）；`placementDiscount` 记「归位折扣」——凡靠归位而非排除吸收的候选须记账并打折扣，不把「能安放」当「必然穷尽」；`stateDiagnosis.keyFacts` 要求列出本态判定依赖的关键事实并注明材料是否给出——若没给，仍要给一个态并在该条写明「若此事实相反，state 应改为 X」，不许在两个态之间摇摆；⑤ few-shot 示例：{base}dst-diagnosis.examples.json —— 3 个正例（常态诊断／判不出／讳锁态）＋ 3 个负例 antiExamples（边界与承压者缺失却硬判／三类操作只填一项且把技术制度等同于动力规则／状态混用且缺证伪条件）。正例教「长什么样」，负例教「边界在哪」；模型最常见的失败不是不会填，而是该判不出时硬填。")
     L.append(f"- 术语定义 + 概念关系图（机器可读）：{base}glossary.html")
     L.append(f"- 术语定义（人类可读）：{base}glossary.md")
     L.append("")
