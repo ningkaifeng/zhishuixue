@@ -1,0 +1,24 @@
+name: Publish DST Outline v3.0 (all ten)
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/lun30/**"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publish ten chapters v3.0
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/lun30/publish.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/lun30/result.json || true
