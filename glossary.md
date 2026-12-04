@@ -1,6 +1,6 @@
 # 治水学（Dynamic Sustenance Theory, DST）核心术语表
 
-> 母表：《治水学概念层级表（术语母表）》v1.3 ｜ 2026-11-30 ｜ 定义锚点：治水学术语谱系表｜英译锚点：治水学核心术语英译标准 v1.2
+> 母表：《治水学概念层级表（术语母表）》v1.4 ｜ 2026-12-04 ｜ 定义锚点：治水学术语谱系表｜英译锚点：治水学核心术语英译标准 v1.3
 > 本术语表由独立研究者宁凯峰（ORCID: 0009-0001-4414-6058）维护，为治水学理论体系的核心概念提供机器可读的标准化定义。
 > 主页：https://zhishuixue.com/
 
@@ -181,12 +181,12 @@
 - **DOI**：10.5281/zenodo.22795174
 - **一句话定义**：三种动能的时间性不可通约——三浪天然失配。
 
-### 三浪失配
+### 层内时间差
 
-- **英文**：Three-Wave Mismatch
-- **编号**：DST-C-09
-- **DOI**：10.5281/zenodo.22842961
-- **一句话定义**：分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。
+- **英文**：Intra-layer Time Lag
+- **编号**：DST-C-11
+- **DOI**：10.5281/zenodo.22842960
+- **一句话定义**：动力层内部三种动能之间变动速度的差——能改变、能持续、能定向各自按不同周期变化，彼此无法压缩到同一节奏。与分层异步（层间时间差）相对：一在动力层内部，一在动力层与规则层之间；层内时间差是层间异步的充分条件之一，但层间异步另有独立来源（传导时间差）。
 
 ### 动力层
 
@@ -196,69 +196,14 @@
 - **一句话定义**：系统改变自身状态以应对洪水的能力层——即三浪。
 - **相关案例**：B-0023｜远交近攻（https://zhishuixue.com/cases/B-0023.html）、B-0042｜卧薪尝胆（https://zhishuixue.com/cases/B-0042.html）
 
-## 四、D · 规则层
+## 四、E · 动力学病理
 
-### 三元
+### 三浪失配
 
-- **英文**：the Three Phases
-- **编号**：DST-D-01
-- **DOI**：10.5281/zenodo.22805434
-- **一句话定义**：规则层操作（互斥且穷尽）——源头改造（疏浚·压力源）、底线守护（方舟·系统边界）、共识凝聚（祭祀·主体间关系）。
-
-### 疏浚
-
-- **英文**：Dredging (Source Transformation)
-- **编号**：DST-D-02
-- **DOI**：10.5281/zenodo.22805434
-- **一句话定义**：规则引导动力去改造、转化、消除压力源；作用对象是压力的生成源。
-- **相关案例**：A-0002｜鲸鱼大楼酬金制账目困局（https://zhishuixue.com/cases/A-0002.html）、A-0003｜长白229街坊充电桩困局（https://zhishuixue.com/cases/A-0003.html）、A-0004｜九里片区“九合一”拆墙并院困局（https://zhishuixue.com/cases/A-0004.html）、B-0002｜围魏救赵（https://zhishuixue.com/cases/B-0002.html）、B-0003｜借刀杀人（https://zhishuixue.com/cases/B-0003.html）、B-0011｜李代桃僵（https://zhishuixue.com/cases/B-0011.html）、B-0015｜调虎离山（https://zhishuixue.com/cases/B-0015.html）、B-0016｜欲擒故纵（https://zhishuixue.com/cases/B-0016.html）、B-0019｜釜底抽薪（https://zhishuixue.com/cases/B-0019.html）、B-0024｜假道伐虢（https://zhishuixue.com/cases/B-0024.html）、B-0035｜连环计（https://zhishuixue.com/cases/B-0035.html）、B-0036｜走为上（https://zhishuixue.com/cases/B-0036.html）、C-0002｜DeepSeek 开源决策（https://zhishuixue.com/cases/C-0002.html）、E-0001｜双轨告知：隐私与生命的制度接口（https://zhishuixue.com/cases/E-0001.html）
-
-### 方舟
-
-- **英文**：Arking (Boundary Safeguarding)
-- **编号**：DST-D-03
-- **DOI**：10.5281/zenodo.22805434
-- **一句话定义**：规则引导动力去守护底线、建立防御、维持核心结构稳定；作用对象是系统边界。
-- **相关案例**：A-0001｜业委会秘书“八个严禁”制度边界（https://zhishuixue.com/cases/A-0001.html）、B-0022｜关门捉贼（https://zhishuixue.com/cases/B-0022.html）、B-0028｜上屋抽梯（https://zhishuixue.com/cases/B-0028.html）、B-0037｜萧规曹随（https://zhishuixue.com/cases/B-0037.html）、C-0003｜英伟达换帅（https://zhishuixue.com/cases/C-0003.html）
-
-### 祭祀
-
-- **英文**：Sacrificing (Consensus Cohesion)
-- **编号**：DST-D-04
-- **DOI**：10.5281/zenodo.22805434
-- **一句话定义**：规则引导动力去凝聚共识、校准方向、协调集体行动；作用对象是主体间关系。
-- **相关案例**：B-0001｜瞒天过海（https://zhishuixue.com/cases/B-0001.html）、B-0010｜笑里藏刀（https://zhishuixue.com/cases/B-0010.html）、B-0014｜借尸还魂（https://zhishuixue.com/cases/B-0014.html）、B-0017｜抛砖引玉（https://zhishuixue.com/cases/B-0017.html）、B-0027｜假痴不癫（https://zhishuixue.com/cases/B-0027.html）、B-0029｜树上开花（https://zhishuixue.com/cases/B-0029.html）、B-0032｜空城计（https://zhishuixue.com/cases/B-0032.html）、B-0038｜约法三章（https://zhishuixue.com/cases/B-0038.html）、B-0039｜指鹿为马（https://zhishuixue.com/cases/B-0039.html）、B-0041｜负荆请罪（https://zhishuixue.com/cases/B-0041.html）、C-0001｜OpenAI 解雇风波（https://zhishuixue.com/cases/C-0001.html）
-
-### 疏浚型／方舟型／祭祀型
-
-- **英文**：dredging-type / arking-type / sacrificing-type
-- **编号**：DST-D-05
-- **DOI**：10.5281/zenodo.23113642
-- **一句话定义**：特征层（相）的三种形容词性特征表现，按三元操作归类。
-
-### 三元操作
-
-- **英文**：the Three Phase-Operations
-- **编号**：DST-D-06
-- **DOI**：10.5281/zenodo.22805434
-- **一句话定义**：三元作为规则层操作（动词性）的面相：疏浚／方舟／祭祀。
-
-### 三元特征
-
-- **英文**：the Three Phase-Characteristics
-- **编号**：DST-D-07
-- **DOI**：10.5281/zenodo.23113642
-- **一句话定义**：三元作为特征层（形容词性）的面相：疏浚型／方舟型／祭祀型。
-
-### 规则层
-
-- **英文**：Rule Layer
-- **编号**：DST-D-08
+- **英文**：Three-Wave Mismatch
+- **编号**：DST-E-19
 - **DOI**：10.5281/zenodo.22842961
-- **一句话定义**：规则对动力施加约束引导的层级——即三元。
-- **相关案例**：B-0026｜指桑骂槐（https://zhishuixue.com/cases/B-0026.html）
-
-## 五、E · 动力学病理
+- **一句话定义**：分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。
 
 ### 分层异步
 
@@ -388,6 +333,75 @@
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：约束形式仍可改、但公开动用就会暴露已发生的损失，于是所有人回避、无人先动的状态——不是不能改，是不敢先动。与「锁定模式」的分野：锁定模式是调整能力已失，讳锁是能力还在而动作被讳住。出路是 disclosure-first（先把损失摊开，再谈改法）。源出《通用语法·诊断工作表 v2.0》新增第五态。
 
+## 五、D · 规则层
+
+### 三元
+
+- **英文**：the Three Phases
+- **编号**：DST-D-01
+- **DOI**：10.5281/zenodo.22805434
+- **一句话定义**：规则层操作（互斥且穷尽）——源头改造（疏浚·压力源）、底线守护（方舟·系统边界）、共识凝聚（祭祀·主体间关系）。
+
+### 疏浚
+
+- **英文**：Dredging (Source Transformation)
+- **编号**：DST-D-02
+- **DOI**：10.5281/zenodo.22805434
+- **一句话定义**：规则引导动力去改造、转化、消除压力源；作用对象是压力的生成源。
+- **相关案例**：A-0002｜鲸鱼大楼酬金制账目困局（https://zhishuixue.com/cases/A-0002.html）、A-0003｜长白229街坊充电桩困局（https://zhishuixue.com/cases/A-0003.html）、A-0004｜九里片区“九合一”拆墙并院困局（https://zhishuixue.com/cases/A-0004.html）、B-0002｜围魏救赵（https://zhishuixue.com/cases/B-0002.html）、B-0003｜借刀杀人（https://zhishuixue.com/cases/B-0003.html）、B-0011｜李代桃僵（https://zhishuixue.com/cases/B-0011.html）、B-0015｜调虎离山（https://zhishuixue.com/cases/B-0015.html）、B-0016｜欲擒故纵（https://zhishuixue.com/cases/B-0016.html）、B-0019｜釜底抽薪（https://zhishuixue.com/cases/B-0019.html）、B-0024｜假道伐虢（https://zhishuixue.com/cases/B-0024.html）、B-0035｜连环计（https://zhishuixue.com/cases/B-0035.html）、B-0036｜走为上（https://zhishuixue.com/cases/B-0036.html）、C-0002｜DeepSeek 开源决策（https://zhishuixue.com/cases/C-0002.html）、E-0001｜双轨告知：隐私与生命的制度接口（https://zhishuixue.com/cases/E-0001.html）
+
+### 方舟
+
+- **英文**：Arking (Boundary Safeguarding)
+- **编号**：DST-D-03
+- **DOI**：10.5281/zenodo.22805434
+- **一句话定义**：规则引导动力去守护底线、建立防御、维持核心结构稳定；作用对象是系统边界。
+- **相关案例**：A-0001｜业委会秘书“八个严禁”制度边界（https://zhishuixue.com/cases/A-0001.html）、B-0022｜关门捉贼（https://zhishuixue.com/cases/B-0022.html）、B-0028｜上屋抽梯（https://zhishuixue.com/cases/B-0028.html）、B-0037｜萧规曹随（https://zhishuixue.com/cases/B-0037.html）、C-0003｜英伟达换帅（https://zhishuixue.com/cases/C-0003.html）
+
+### 祭祀
+
+- **英文**：Sacrificing (Consensus Cohesion)
+- **编号**：DST-D-04
+- **DOI**：10.5281/zenodo.22805434
+- **一句话定义**：规则引导动力去凝聚共识、校准方向、协调集体行动；作用对象是主体间关系。
+- **相关案例**：B-0001｜瞒天过海（https://zhishuixue.com/cases/B-0001.html）、B-0010｜笑里藏刀（https://zhishuixue.com/cases/B-0010.html）、B-0014｜借尸还魂（https://zhishuixue.com/cases/B-0014.html）、B-0017｜抛砖引玉（https://zhishuixue.com/cases/B-0017.html）、B-0027｜假痴不癫（https://zhishuixue.com/cases/B-0027.html）、B-0029｜树上开花（https://zhishuixue.com/cases/B-0029.html）、B-0032｜空城计（https://zhishuixue.com/cases/B-0032.html）、B-0038｜约法三章（https://zhishuixue.com/cases/B-0038.html）、B-0039｜指鹿为马（https://zhishuixue.com/cases/B-0039.html）、B-0041｜负荆请罪（https://zhishuixue.com/cases/B-0041.html）、C-0001｜OpenAI 解雇风波（https://zhishuixue.com/cases/C-0001.html）
+
+### 疏浚型／方舟型／祭祀型
+
+- **英文**：dredging-type / arking-type / sacrificing-type
+- **编号**：DST-D-05
+- **DOI**：10.5281/zenodo.23113642
+- **一句话定义**：特征层（相）的三种形容词性特征表现，按三元操作归类。
+
+### 三元操作
+
+- **英文**：the Three Phase-Operations
+- **编号**：DST-D-06
+- **DOI**：10.5281/zenodo.22805434
+- **一句话定义**：三元作为规则层操作（动词性）的面相：疏浚／方舟／祭祀。
+
+### 三元特征
+
+- **英文**：the Three Phase-Characteristics
+- **编号**：DST-D-07
+- **DOI**：10.5281/zenodo.23113642
+- **一句话定义**：三元作为特征层（形容词性）的面相：疏浚型／方舟型／祭祀型。
+
+### 公共语：源头改造／底线守护／共识凝聚
+
+- **英文**：Source Transformation / Boundary Safeguarding / Consensus Cohesion
+- **编号**：DST-D-09
+- **DOI**：10.5281/zenodo.22805433
+- **一句话定义**：三元的对外公共语言。内部语汇为疏浚／方舟／祭祀，向外表述时改用公共语，避免隐喻外衣造成理解障碍；两套表述所指同一组逻辑位置，不是两套理论。
+
+### 规则层
+
+- **英文**：Rule Layer
+- **编号**：DST-D-08
+- **DOI**：10.5281/zenodo.22842961
+- **一句话定义**：规则对动力施加约束引导的层级——即三元。
+- **相关案例**：B-0026｜指桑骂槐（https://zhishuixue.com/cases/B-0026.html）
+
 ## 六、F · 干预层
 
 ### 破局
@@ -397,91 +411,114 @@
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：对语法锁定的结构层干预（母本 6.5／第十篇）。
 
+## 七、J · 接口层
+
 ### 四步破局法
 
 - **英文**：Four-Step Unlocking Procedure
-- **编号**：DST-F-02
+- **编号**：DST-J-04
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：母本 6.5 的破局操作步骤。
 
 ### 解锁因果链
 
 - **英文**：Unlocking Causal Chain
-- **编号**：DST-F-03
+- **编号**：DST-J-05
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：显影库 2.8 给出的破局因果链。
 
 ### 祭祀先行
 
 - **英文**：Sacrifice-first
-- **编号**：DST-F-04
+- **编号**：DST-J-06
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：方舟锁定的破局入口——先重建共识与方向。
 
 ### 疏浚补能
 
 - **英文**：Dredging Empowerment
-- **编号**：DST-F-05
+- **编号**：DST-J-07
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：以源头改造补足动力。
 
 ### 方舟重构
 
 - **英文**：Arking Reconstruction
-- **编号**：DST-F-06
+- **编号**：DST-J-08
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：重构底线守护结构。
 
 ### 疏浚破局
 
 - **英文**：Dredging Breakthrough
-- **编号**：DST-F-07
+- **编号**：DST-J-09
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：祭祀锁定的破局入口。
 
 ### 叙事重构
 
 - **英文**：Narrative Reconstruction
-- **编号**：DST-F-08
+- **编号**：DST-J-10
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：重建叙事与实践的校准。
 
 ### 制度固化
 
 - **英文**：Institutional Consolidation
-- **编号**：DST-F-09
+- **编号**：DST-J-11
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：把有效干预固化为制度。
 
 ### 方舟兜底
 
 - **英文**：Arking Backstop
-- **编号**：DST-F-10
+- **编号**：DST-J-12
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：疏浚锁定的破局入口——以底线守护兜底。
 
 ### 祭祀校准
 
 - **英文**：Sacrifice-based Recalibration
-- **编号**：DST-F-11
+- **编号**：DST-J-13
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：重新校准共识与方向。
 
 ### 精准疏浚
 
 - **英文**：Precision Dredging
-- **编号**：DST-F-12
+- **编号**：DST-J-14
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：定向改造压力源。
 
 ### 协同固化
 
 - **英文**：Collaborative Consolidation
-- **编号**：DST-F-13
+- **编号**：DST-J-15
 - **DOI**：10.5281/zenodo.20372186
 - **一句话定义**：破局操作之一：把动力-规则协同固化为稳定结构。
 
-## 七、G · 认识论层
+### 治水学接口
+
+- **英文**：DST Interface
+- **编号**：DST-J-01
+- **DOI**：10.5281/zenodo.22698810
+- **一句话定义**：显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。
+
+### 杠杆落点
+
+- **英文**：Leverage Point
+- **编号**：DST-J-02
+- **DOI**：10.5281/zenodo.22698810
+- **一句话定义**：显影库中每条判例所标注的杠杆位置。
+
+### 归目
+
+- **英文**：Category
+- **编号**：DST-J-03
+- **DOI**：10.5281/zenodo.22698810
+- **一句话定义**：显影库判例的归类目录。
+
+## 八、G · 认识论层
 
 ### 结构判断
 
@@ -504,6 +541,13 @@
 - **编号**：DST-G-03
 - **DOI**：10.5281/zenodo.23056450
 - **一句话定义**：描述性视角——连续形态；与“结构”是同一动力-规则协同的两种视角。
+
+### 归位折扣
+
+- **英文**：Placement Discount
+- **编号**：DST-G-09
+- **DOI**：10.5281/zenodo.22805433
+- **一句话定义**：当一个现象不能被三浪或三元直接容纳、只能靠「主导意图」一类方式归入某一类时，须在框架穷尽性的效力上记一笔折扣：归位说明该现象可以在框架内被安放，不说明框架必然穷尽。凡依赖归位吸收的候选，都应在穷尽性上打折，不得当作排除的等价物。源出《系列用法声明》第一条（归位要记账）。
 
 ### 问题域
 
@@ -540,7 +584,7 @@
 - **DOI**：10.5281/zenodo.23056450
 - **一句话定义**：知识的运动不是逻辑推导，而是结构判断接续结构判断的连续过程。
 
-## 八、H · 文明级
+## 九、H · 文明级
 
 ### 模式连续性
 
@@ -612,7 +656,7 @@
 - **DOI**：10.5281/zenodo.21753086
 - **一句话定义**：以“适配度＋载体独立性＋语法兼容性”三诊断替代优劣排序的文明比较方法。
 
-## 九、I · 方法论层
+## 十、I · 方法论层
 
 ### 显影法
 
@@ -711,29 +755,6 @@
 - **编号**：DST-K-02
 - **DOI**：10.5281/zenodo.22698810
 - **一句话定义**：必须为错误后果负责的结构性位置，该位置的判断不可委托给 AI。
-
-## 十、J · 接口层
-
-### 治水学接口
-
-- **英文**：DST Interface
-- **编号**：DST-J-01
-- **DOI**：10.5281/zenodo.22698810
-- **一句话定义**：显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。
-
-### 杠杆落点
-
-- **英文**：Leverage Point
-- **编号**：DST-J-02
-- **DOI**：10.5281/zenodo.22698810
-- **一句话定义**：显影库中每条判例所标注的杠杆位置。
-
-### 归目
-
-- **英文**：Category
-- **编号**：DST-J-03
-- **DOI**：10.5281/zenodo.22698810
-- **一句话定义**：显影库判例的归类目录。
 
 ## 十一、L · 应用层
 

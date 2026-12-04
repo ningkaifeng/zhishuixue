@@ -36,7 +36,7 @@ pretty_name: 治水学 · 决策显影库（DST Structural Disclosure Dataset）
 
 ## Executive Summary
 
-**DST Structural Disclosure Dataset** is a structured corpus of **Dynamic Sustenance Theory (DST)** — a meta-theory for analyzing how complex adaptive systems maintain themselves under continuous change. It packages three machine-readable components: `dst-terms.jsonl` (a bilingual ontology of 101 core concepts), `dst-cases.jsonl` (50 real decision cases annotated with a six-element structural framework — situation, signal, exclusion, action, expectation, revision), and `dst-thoughts.jsonl` (21 structural readings of major theoretical systems).
+**DST Structural Disclosure Dataset** is a structured corpus of **Dynamic Sustenance Theory (DST)** — a meta-theory for analyzing how complex adaptive systems maintain themselves under continuous change. It packages three machine-readable components: `dst-terms.jsonl` (a bilingual ontology of 104 core concepts), `dst-cases.jsonl` (50 real decision cases annotated with a six-element structural framework — situation, signal, exclusion, action, expectation, revision), and `dst-thoughts.jsonl` (21 structural readings of major theoretical systems).
 
 **What it is for**: retrieval-augmented generation (RAG), domain-specific fine-tuning, and ontology / knowledge-graph research on AI governance and decision theory.
 
@@ -97,11 +97,11 @@ Every record ships with a flattened `text` field (ready to feed into embedding o
 
 | 文件 | 内容 | 条数 |
 | --- | --- | --- |
-| `dst-terms.jsonl` | 核心术语本体：中英名 / 层级 / 级别 / 上位 / 归属 / 定义 / DOI | 101 |
+| `dst-terms.jsonl` | 核心术语本体：中英名 / 层级 / 级别 / 上位 / 归属 / 定义 / DOI | 104 |
 | `dst-cases.jsonl` | 决策判例：接口 / 杠杆 / 六要素全文 / 效果 / 适用条件 / 不适用条件 | 50 |
 | `dst-thoughts.jsonl` | 思想显影：五段框架（边界 / 威胁 / 三种动能 / 三类规则操作 / 关键判断）+ 命名 + 剩余物 + 厚度锚点 | 21 |
 | `dst-specimens.jsonl` | 复杂治理标本：T0 事前判断 / 四态落点 / 杠杆点 / 双向证伪条件 / T1 观测节点 | 2 |
-| `dst-concepts.jsonl` | 概念卡：定义 + 层级位置 + 真实判例实例 + 适用／不适用条件 + DOI | 101 |
+| `dst-concepts.jsonl` | 概念卡：定义 + 层级位置 + 真实判例实例 + 适用／不适用条件 + DOI | 104 |
 | `dst-criteria.md` | 结构显影判据：第零步承压检验 / 六要素逐项判据 / 换承载物测试 / 可传承四问 / 质检清单 / **失效边界三判据 / 校准说明** | 1 份 |
 | `dst-diagnosis.schema.json` | **诊断契约（机器可读）**：系统诊断 / 事件显影的输入输出 JSON Schema，含六条命中即停的守卫、13 条输出前自检、三条边界区分 | 1 份 |
 | `dst-diagnosis.examples.json` | **契约的完整示例**：3 个正例（可判 / 判不了 / 讳锁）+ 3 个负例（含逐条错因）——多数 agent 照抄示例甚于执行 schema | 1 份 |
@@ -226,7 +226,7 @@ for c in hits:
 
 ### 4. 直接读完整知识包
 
-单文件全量版（判据 + 50 篇判例 + 101 术语 + 治水历）：<https://zhishuixue.com/knowledge-pack.json>
+单文件全量版（判据 + 50 篇判例 + 104 术语 + 治水历）：<https://zhishuixue.com/knowledge-pack.json>
 
 ## 三层不可约的约束
 
@@ -269,7 +269,7 @@ https://doi.org/10.5281/zenodo.23664767
 
 分项引用：
 
-- 术语母表：宁凯峰．治水学概念层级表（术语母表）v1.3．2026-11-30．<https://zhishuixue.com/terms.json>
+- 术语母表：宁凯峰．治水学概念层级表（术语母表）v1.4．2026-12-04．<https://zhishuixue.com/terms.json>
 - 判据：宁凯峰．治水学·结构显影判据 v1.1．2026-11-19．<https://zhishuixue.com/criteria.json>（引用时须连同所依据的判例一并引用）
 - 判例：宁凯峰．决策显影库判例 {编号}「{篇名}」．<https://zhishuixue.com/cases/{编号}.html>
 - 理论母本 DOI：<https://doi.org/10.5281/zenodo.20372186>
@@ -295,7 +295,7 @@ https://doi.org/10.5281/zenodo.23664767
 | --- | --- |
 | 数据集版本 | v1.2 |
 | 发布日期 | 2026-12-01 |
-| 术语母表 | v1.3（2026-11-30，101 条）|
+| 术语母表 | v1.4（2026-12-04，104 条）|
 | 判据 | v1.1（2026-11-19）|
 | 判例库 | v1.1（2026-11-01，Zenodo 23664767）|
 | 判例 | 50 篇（截至 2026-11-13）|

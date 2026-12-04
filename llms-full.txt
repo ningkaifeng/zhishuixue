@@ -7,7 +7,7 @@
 **版本**：v1.0 ｜ **生成日期**：2026-11-21 ｜ **许可**：CC BY 4.0 ｜ **官网**：https://zhishuixue.com/
 **引用**：宁凯峰．治水学·单文件知识包 v1.0．2026-11-21．https://zhishuixue.com/knowledge-pack.json
 
-**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 101 条 + 治水历 18 格
+**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 104 条 + 治水历 18 格
 
 ---
 
@@ -3619,11 +3619,11 @@
 
 - 官网：https://zhishuixue.com/thoughts/N-0021.html
 
-## 六、术语本体（101 条）
+## 六、术语本体（104 条）
 
-治水学核心术语本体。定义以术语母表 v1.0 为准，英译以《治水学核心术语英译标准 v1.2》为准。
+治水学核心术语本体。定义以《治水学术语谱系表》为准（结构母表 v1.4），英译以《治水学核心术语英译标准 v1.3》为准。
 
-> 本包 101 条；术语母表 v1.2（2026-11-19）亦为 101 条，总条数已对齐。结构差异两处，故逐条比对时条数相等属巧合、以术语含义为准：①「体」与「动力-规则协同」在网站术语层为两条、母表合为一条「体（动力-规则协同）」，二者已互相 see_also；②母表的「公共语（源头改造／底线守护／共识凝聚）」为别名集合，本包不单列。
+> 本包 104 条；术语母表 v1.4（2026-12-04）为 103 条，差 1 条的唯一来源是结构写法：「体」与「动力-规则协同」在网站机器层拆为两条、母表合为一条「体（动力-规则协同）」，二者已互相 see_also。（v1.4 起母表已单列「公共语」，此前那条差异不再存在。）
 
 ### A · 理论总称
 
@@ -3708,7 +3708,10 @@
 - **三浪异步**（Three-Wave Asynchrony）｜ DST-C-08 ｜ 支柱 ｜ 上位：三浪
   三种动能的时间性不可通约——三浪天然失配。
   > https://zhishuixue.com/glossary.html#three-wave-asynchrony
-- **三浪失配**（Three-Wave Mismatch）｜ DST-C-09 ｜ 支柱 ｜ 上位：三浪异步
+- **层内时间差**（Intra-layer Time Lag）｜ DST-C-11 ｜ 支柱 ｜ 上位：三浪异步
+  动力层内部三种动能之间变动速度的差——能改变、能持续、能定向各自按不同周期变化，彼此无法压缩到同一节奏。与分层异步（层间时间差）相对：一在动力层内部，一在动力层与规则层之间；层内时间差是层间异步的充分条件之一，但层间异步另有独立来源（传导时间差）。
+  > https://zhishuixue.com/glossary.html#intra-layer-time-lag
+- **三浪失配**（Three-Wave Mismatch）｜ DST-E-19 ｜ 支柱 ｜ 上位：分层异步
   分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。
   > https://zhishuixue.com/glossary.html#three-wave-mismatch
 - **动力层**（Power Layer）｜ DST-C-10 ｜ 延伸 ｜ 上位：体
@@ -3737,6 +3740,9 @@
 - **三元特征**（the Three Phase-Characteristics）｜ DST-D-07 ｜ 延伸 ｜ 上位：相
   三元作为特征层（形容词性）的面相：疏浚型／方舟型／祭祀型。
   > https://zhishuixue.com/glossary.html#three-phase-characteristics
+- **公共语：源头改造／底线守护／共识凝聚**（Source Transformation / Boundary Safeguarding / Consensus Cohesion）｜ DST-D-09 ｜ 延伸 ｜ 上位：三元
+  三元的对外公共语言。内部语汇为疏浚／方舟／祭祀，向外表述时改用公共语，避免隐喻外衣造成理解障碍；两套表述所指同一组逻辑位置，不是两套理论。
+  > https://zhishuixue.com/glossary.html#public-terms
 - **规则层**（Rule Layer）｜ DST-D-08 ｜ 延伸 ｜ 上位：体
   规则对动力施加约束引导的层级——即三元。
   > https://zhishuixue.com/glossary.html#rule-layer
@@ -3793,7 +3799,7 @@
 - **混合型锁定**（Mixed-type Lock-in）｜ DST-E-17 ｜ 延伸 ｜ 上位：语法锁定
   两种或以上特征同时固化的叠加病理形态。
   > https://zhishuixue.com/glossary.html#mixed-lock-in
-- **讳锁**（Evasive Lock-in）｜ DST-E-18 ｜ 支柱 ｜ 上位：锁定模式
+- **讳锁**（Evasive Lock-in）｜ DST-E-18 ｜ 支柱 ｜ 上位：失配
   约束形式仍可改、但公开动用就会暴露已发生的损失，于是所有人回避、无人先动的状态——不是不能改，是不敢先动。与「锁定模式」的分野：锁定模式是调整能力已失，讳锁是能力还在而动作被讳住。出路是 disclosure-first（先把损失摊开，再谈改法）。源出《通用语法·诊断工作表 v2.0》新增第五态。
   > https://zhishuixue.com/glossary.html#evasive-lock
 ### F · 干预层
@@ -3801,40 +3807,40 @@
 - **破局**（Unlocking）｜ DST-F-01 ｜ 核心 ｜ 上位：语法锁定
   对语法锁定的结构层干预（母本 6.5／第十篇）。
   > https://zhishuixue.com/glossary.html#unlocking
-- **四步破局法**（Four-Step Unlocking Procedure）｜ DST-F-02 ｜ 支柱 ｜ 上位：破局
+- **四步破局法**（Four-Step Unlocking Procedure）｜ DST-J-04 ｜ 支柱 ｜ 上位：杠杆落点
   母本 6.5 的破局操作步骤。
   > https://zhishuixue.com/glossary.html#four-step-unlocking
-- **解锁因果链**（Unlocking Causal Chain）｜ DST-F-03 ｜ 支柱 ｜ 上位：四步破局法
+- **解锁因果链**（Unlocking Causal Chain）｜ DST-J-05 ｜ 支柱 ｜ 上位：杠杆落点
   显影库 2.8 给出的破局因果链。
   > https://zhishuixue.com/glossary.html#unlocking-causal-chain
-- **祭祀先行**（Sacrifice-first）｜ DST-F-04 ｜ 延伸 ｜ 上位：四步破局法
+- **祭祀先行**（Sacrifice-first）｜ DST-J-06 ｜ 延伸 ｜ 上位：杠杆落点
   方舟锁定的破局入口——先重建共识与方向。
   > https://zhishuixue.com/glossary.html#sacrifice-first
-- **疏浚补能**（Dredging Empowerment）｜ DST-F-05 ｜ 延伸 ｜ 上位：四步破局法
+- **疏浚补能**（Dredging Empowerment）｜ DST-J-07 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：以源头改造补足动力。
   > https://zhishuixue.com/glossary.html#dredging-empowerment
-- **方舟重构**（Arking Reconstruction）｜ DST-F-06 ｜ 延伸 ｜ 上位：四步破局法
+- **方舟重构**（Arking Reconstruction）｜ DST-J-08 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：重构底线守护结构。
   > https://zhishuixue.com/glossary.html#arking-reconstruction
-- **疏浚破局**（Dredging Breakthrough）｜ DST-F-07 ｜ 延伸 ｜ 上位：四步破局法
+- **疏浚破局**（Dredging Breakthrough）｜ DST-J-09 ｜ 延伸 ｜ 上位：杠杆落点
   祭祀锁定的破局入口。
   > https://zhishuixue.com/glossary.html#dredging-breakthrough
-- **叙事重构**（Narrative Reconstruction）｜ DST-F-08 ｜ 延伸 ｜ 上位：四步破局法
+- **叙事重构**（Narrative Reconstruction）｜ DST-J-10 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：重建叙事与实践的校准。
   > https://zhishuixue.com/glossary.html#narrative-reconstruction
-- **制度固化**（Institutional Consolidation）｜ DST-F-09 ｜ 延伸 ｜ 上位：四步破局法
+- **制度固化**（Institutional Consolidation）｜ DST-J-11 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：把有效干预固化为制度。
   > https://zhishuixue.com/glossary.html#institutional-consolidation
-- **方舟兜底**（Arking Backstop）｜ DST-F-10 ｜ 延伸 ｜ 上位：四步破局法
+- **方舟兜底**（Arking Backstop）｜ DST-J-12 ｜ 延伸 ｜ 上位：杠杆落点
   疏浚锁定的破局入口——以底线守护兜底。
   > https://zhishuixue.com/glossary.html#arking-backstop
-- **祭祀校准**（Sacrifice-based Recalibration）｜ DST-F-11 ｜ 延伸 ｜ 上位：四步破局法
+- **祭祀校准**（Sacrifice-based Recalibration）｜ DST-J-13 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：重新校准共识与方向。
   > https://zhishuixue.com/glossary.html#sacrifice-recalibration
-- **精准疏浚**（Precision Dredging）｜ DST-F-12 ｜ 延伸 ｜ 上位：四步破局法
+- **精准疏浚**（Precision Dredging）｜ DST-J-14 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：定向改造压力源。
   > https://zhishuixue.com/glossary.html#precision-dredging
-- **协同固化**（Collaborative Consolidation）｜ DST-F-13 ｜ 延伸 ｜ 上位：四步破局法
+- **协同固化**（Collaborative Consolidation）｜ DST-J-15 ｜ 延伸 ｜ 上位：杠杆落点
   破局操作之一：把动力-规则协同固化为稳定结构。
   > https://zhishuixue.com/glossary.html#collaborative-consolidation
 ### G · 认识论层
@@ -3848,6 +3854,9 @@
 - **模式**（Pattern）｜ DST-G-03 ｜ 延伸 ｜ 上位：结构
   描述性视角——连续形态；与“结构”是同一动力-规则协同的两种视角。
   > https://zhishuixue.com/glossary.html#pattern
+- **归位折扣**（Placement Discount）｜ DST-G-09 ｜ 支柱 ｜ 上位：诊断
+  当一个现象不能被三浪或三元直接容纳、只能靠「主导意图」一类方式归入某一类时，须在框架穷尽性的效力上记一笔折扣：归位说明该现象可以在框架内被安放，不说明框架必然穷尽。凡依赖归位吸收的候选，都应在穷尽性上打折，不得当作排除的等价物。源出《系列用法声明》第一条（归位要记账）。
+  > https://zhishuixue.com/glossary.html#placement-discount
 - **问题域**（Problem Domain）｜ DST-G-04 ｜ 支柱 ｜ 上位：存续域认识论
   一组底层预设；“是什么”问题域 ↔ “如何存续”问题域。
   > https://zhishuixue.com/glossary.html#problem-domain
@@ -3944,7 +3953,7 @@
 - **杠杆落点**（Leverage Point）｜ DST-J-02 ｜ 延伸 ｜ 上位：破局
   显影库中每条判例所标注的杠杆位置。
   > https://zhishuixue.com/glossary.html#leverage-point
-- **归目**（Category）｜ DST-J-03 ｜ 延伸
+- **归目**（Category）｜ DST-J-03 ｜ 延伸 ｜ 上位：显影法
   显影库判例的归类目录。
   > https://zhishuixue.com/glossary.html#category
 ### L · 应用层

@@ -32,7 +32,7 @@
 - 手上有件正在发生的事，不知道够不够判 → `start.html`：三个问题，判断边界与承压者是否交代清楚；交代不清就告诉你缺哪一条
 - 确定能判，要完整走一遍 → `worksheet.html`：八步表单，导出符合 schema 的 JSON／Markdown／引用串
 - 想让 AI 直接按这套说话 → `mincoord.json`：四步坐标可直接塞进 system prompt；诊断契约规定判不出就输出 judgeable:false，不许硬填
-- 想查某个词到底是什么 → `glossary.html`：101 条术语、层级、上位关系，以及与通行学术读法的边界对照
+- 想查某个词到底是什么 → `glossary.html`：104 条术语、层级、上位关系，以及与通行学术读法的边界对照
 - 想看我凭什么这么判、哪里会失效 → `evidence.html`：多模型实测、稳定性数据；三条失效边界（F1 模式断裂／F2 功能损害累积／F3 语法失效）
 
 机器可读版：`mincoord.json`；人读版：`mincoord.html`。
@@ -323,8 +323,11 @@ A：**思想浪**（Idea-Wave (metaphor of Directional Force)，编号 DST-C-07�
 ### Q：什么是「三浪异步」？
 A：**三浪异步**（Three-Wave Asynchrony，编号 DST-C-08）［C · 动力层｜支柱｜上位：三浪］：三种动能的时间性不可通约——三浪天然失配。（出处：https://doi.org/10.5281/zenodo.22795174）
 
+### Q：什么是「层内时间差」？
+A：**层内时间差**（Intra-layer Time Lag，编号 DST-C-11）［C · 动力层｜支柱｜上位：三浪异步］：动力层内部三种动能之间变动速度的差——能改变、能持续、能定向各自按不同周期变化，彼此无法压缩到同一节奏。与分层异步（层间时间差）相对：一在动力层内部，一在动力层与规则层之间；层内时间差是层间异步的充分条件之一，但层间异步另有独立来源（传导时间差）。（出处：https://doi.org/10.5281/zenodo.22842960）
+
 ### Q：什么是「三浪失配」？
-A：**三浪失配**（Three-Wave Mismatch，编号 DST-C-09）［C · 动力层｜支柱｜上位：三浪异步］：分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。（出处：https://doi.org/10.5281/zenodo.22842961）
+A：**三浪失配**（Three-Wave Mismatch，编号 DST-E-19）［E · 动力学病理｜支柱｜上位：分层异步］：分层异步条件下动力层与规则层之间永远无法完全闭合的动态适配过程。（出处：https://doi.org/10.5281/zenodo.22842961）
 
 ### Q：什么是「动力层」？
 A：**动力层**（Power Layer，编号 DST-C-10）［C · 动力层｜延伸｜上位：体］：系统改变自身状态以应对洪水的能力层——即三浪。（出处：https://doi.org/10.5281/zenodo.22842961）
@@ -349,6 +352,9 @@ A：**三元操作**（the Three Phase-Operations，编号 DST-D-06）［D · �
 
 ### Q：什么是「三元特征」？
 A：**三元特征**（the Three Phase-Characteristics，编号 DST-D-07）［D · 规则层｜延伸｜上位：相］：三元作为特征层（形容词性）的面相：疏浚型／方舟型／祭祀型。（出处：https://doi.org/10.5281/zenodo.23113642）
+
+### Q：什么是「公共语：源头改造／底线守护／共识凝聚」？
+A：**公共语：源头改造／底线守护／共识凝聚**（Source Transformation / Boundary Safeguarding / Consensus Cohesion，编号 DST-D-09）［D · 规则层｜延伸｜上位：三元］：三元的对外公共语言。内部语汇为疏浚／方舟／祭祀，向外表述时改用公共语，避免隐喻外衣造成理解障碍；两套表述所指同一组逻辑位置，不是两套理论。（出处：https://doi.org/10.5281/zenodo.22805433）
 
 ### Q：什么是「规则层」？
 A：**规则层**（Rule Layer，编号 DST-D-08）［D · 规则层｜延伸｜上位：体］：规则对动力施加约束引导的层级——即三元。（出处：https://doi.org/10.5281/zenodo.22842961）
@@ -405,46 +411,46 @@ A：**制度化沉淀**（Institutional Sedimentation，编号 DST-E-16）［E �
 A：**混合型锁定**（Mixed-type Lock-in，编号 DST-E-17）［E · 动力学病理｜延伸｜上位：语法锁定］：两种或以上特征同时固化的叠加病理形态。（出处：https://doi.org/10.5281/zenodo.23113642）
 
 ### Q：什么是「讳锁」？
-A：**讳锁**（Evasive Lock-in，编号 DST-E-18）［E · 动力学病理｜支柱｜上位：锁定模式］：约束形式仍可改、但公开动用就会暴露已发生的损失，于是所有人回避、无人先动的状态——不是不能改，是不敢先动。与「锁定模式」的分野：锁定模式是调整能力已失，讳锁是能力还在而动作被讳住。出路是 disclosure-first（先把损失摊开，再谈改法）。源出《通用语法·诊断工作表 v2.0》新增第五态。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**讳锁**（Evasive Lock-in，编号 DST-E-18）［E · 动力学病理｜支柱｜上位：失配］：约束形式仍可改、但公开动用就会暴露已发生的损失，于是所有人回避、无人先动的状态——不是不能改，是不敢先动。与「锁定模式」的分野：锁定模式是调整能力已失，讳锁是能力还在而动作被讳住。出路是 disclosure-first（先把损失摊开，再谈改法）。源出《通用语法·诊断工作表 v2.0》新增第五态。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「破局」？
 A：**破局**（Unlocking，编号 DST-F-01）［F · 干预层｜核心｜上位：语法锁定］：对语法锁定的结构层干预（母本 6.5／第十篇）。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「四步破局法」？
-A：**四步破局法**（Four-Step Unlocking Procedure，编号 DST-F-02）［F · 干预层｜支柱｜上位：破局］：母本 6.5 的破局操作步骤。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**四步破局法**（Four-Step Unlocking Procedure，编号 DST-J-04）［J · 接口层｜支柱｜上位：杠杆落点］：母本 6.5 的破局操作步骤。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「解锁因果链」？
-A：**解锁因果链**（Unlocking Causal Chain，编号 DST-F-03）［F · 干预层｜支柱｜上位：四步破局法］：显影库 2.8 给出的破局因果链。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**解锁因果链**（Unlocking Causal Chain，编号 DST-J-05）［J · 接口层｜支柱｜上位：杠杆落点］：显影库 2.8 给出的破局因果链。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「祭祀先行」？
-A：**祭祀先行**（Sacrifice-first，编号 DST-F-04）［F · 干预层｜延伸｜上位：四步破局法］：方舟锁定的破局入口——先重建共识与方向。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**祭祀先行**（Sacrifice-first，编号 DST-J-06）［J · 接口层｜延伸｜上位：杠杆落点］：方舟锁定的破局入口——先重建共识与方向。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「疏浚补能」？
-A：**疏浚补能**（Dredging Empowerment，编号 DST-F-05）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：以源头改造补足动力。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**疏浚补能**（Dredging Empowerment，编号 DST-J-07）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：以源头改造补足动力。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「方舟重构」？
-A：**方舟重构**（Arking Reconstruction，编号 DST-F-06）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：重构底线守护结构。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**方舟重构**（Arking Reconstruction，编号 DST-J-08）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：重构底线守护结构。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「疏浚破局」？
-A：**疏浚破局**（Dredging Breakthrough，编号 DST-F-07）［F · 干预层｜延伸｜上位：四步破局法］：祭祀锁定的破局入口。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**疏浚破局**（Dredging Breakthrough，编号 DST-J-09）［J · 接口层｜延伸｜上位：杠杆落点］：祭祀锁定的破局入口。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「叙事重构」？
-A：**叙事重构**（Narrative Reconstruction，编号 DST-F-08）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：重建叙事与实践的校准。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**叙事重构**（Narrative Reconstruction，编号 DST-J-10）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：重建叙事与实践的校准。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「制度固化」？
-A：**制度固化**（Institutional Consolidation，编号 DST-F-09）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：把有效干预固化为制度。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**制度固化**（Institutional Consolidation，编号 DST-J-11）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：把有效干预固化为制度。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「方舟兜底」？
-A：**方舟兜底**（Arking Backstop，编号 DST-F-10）［F · 干预层｜延伸｜上位：四步破局法］：疏浚锁定的破局入口——以底线守护兜底。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**方舟兜底**（Arking Backstop，编号 DST-J-12）［J · 接口层｜延伸｜上位：杠杆落点］：疏浚锁定的破局入口——以底线守护兜底。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「祭祀校准」？
-A：**祭祀校准**（Sacrifice-based Recalibration，编号 DST-F-11）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：重新校准共识与方向。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**祭祀校准**（Sacrifice-based Recalibration，编号 DST-J-13）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：重新校准共识与方向。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「精准疏浚」？
-A：**精准疏浚**（Precision Dredging，编号 DST-F-12）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：定向改造压力源。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**精准疏浚**（Precision Dredging，编号 DST-J-14）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：定向改造压力源。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「协同固化」？
-A：**协同固化**（Collaborative Consolidation，编号 DST-F-13）［F · 干预层｜延伸｜上位：四步破局法］：破局操作之一：把动力-规则协同固化为稳定结构。（出处：https://doi.org/10.5281/zenodo.20372186）
+A：**协同固化**（Collaborative Consolidation，编号 DST-J-15）［J · 接口层｜延伸｜上位：杠杆落点］：破局操作之一：把动力-规则协同固化为稳定结构。（出处：https://doi.org/10.5281/zenodo.20372186）
 
 ### Q：什么是「结构判断」？
 A：**结构判断**（Structural Judgment，编号 DST-G-01）［G · 认识论层｜核心｜上位：结构］：诊断在认识论层面的视角，是存续域知识的最小单位，是结构维持自身连续性的一个动作。（出处：https://doi.org/10.5281/zenodo.23056450）
@@ -454,6 +460,9 @@ A：**诊断**（Diagnosis，编号 DST-G-02）［G · 认识论层｜支柱｜�
 
 ### Q：什么是「模式」？
 A：**模式**（Pattern，编号 DST-G-03）［G · 认识论层｜延伸｜上位：结构］：描述性视角——连续形态；与“结构”是同一动力-规则协同的两种视角。（出处：https://doi.org/10.5281/zenodo.23056450）
+
+### Q：什么是「归位折扣」？
+A：**归位折扣**（Placement Discount，编号 DST-G-09）［G · 认识论层｜支柱｜上位：诊断］：当一个现象不能被三浪或三元直接容纳、只能靠「主导意图」一类方式归入某一类时，须在框架穷尽性的效力上记一笔折扣：归位说明该现象可以在框架内被安放，不说明框架必然穷尽。凡依赖归位吸收的候选，都应在穷尽性上打折，不得当作排除的等价物。源出《系列用法声明》第一条（归位要记账）。（出处：https://doi.org/10.5281/zenodo.22805433）
 
 ### Q：什么是「问题域」？
 A：**问题域**（Problem Domain，编号 DST-G-04）［G · 认识论层｜支柱｜上位：存续域认识论］：一组底层预设；“是什么”问题域 ↔ “如何存续”问题域。（出处：https://doi.org/10.5281/zenodo.22088570）
@@ -556,7 +565,7 @@ A：**治水学接口**（DST Interface，编号 DST-J-01）［J · 接口层｜
 A：**杠杆落点**（Leverage Point，编号 DST-J-02）［J · 接口层｜延伸｜上位：破局］：显影库中每条判例所标注的杠杆位置。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「归目」？
-A：**归目**（Category，编号 DST-J-03）［J · 接口层｜延伸］：显影库判例的归类目录。（出处：https://doi.org/10.5281/zenodo.22698810）
+A：**归目**（Category，编号 DST-J-03）［J · 接口层｜延伸｜上位：显影法］：显影库判例的归类目录。（出处：https://doi.org/10.5281/zenodo.22698810）
 
 ### Q：什么是「AI治理」？
 A（通行学术读法）：AI 治理通常指围绕人工智能的开发、部署与使用所建立的制度安排——伦理原则、法律法规、技术标准、风险评估与监管机制；主流路径以合规与风险分级为核心（如欧盟《人工智能法案》、OECD 人工智能原则）。
@@ -723,7 +732,7 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 
 - 全量纯文本（llms-full.txt，约 330 KB）：https://zhishuixue.com/llms-full.txt —— 判据 + 判例 + 术语 + 治水历，最省事的「一次读完」入口。
 - 知识包（JSON，约 380 KB）：https://zhishuixue.com/knowledge-pack.json
-- **含**：判据全文 + 全部判例的结构摘要（接口 / 杠杆 / 效果 / 适用条件 / 不适用条件）+ 10 篇判例的六要素全文（覆盖各接口族）+ 101 条术语 + 治水历 18 格 + 诊断书输出格式 + 引用规范。
+- **含**：判据全文 + 全部判例的结构摘要（接口 / 杠杆 / 效果 / 适用条件 / 不适用条件）+ 10 篇判例的六要素全文（覆盖各接口族）+ 104 条术语 + 治水历 18 格 + 诊断书输出格式 + 引用规范。
 - **为什么打包**：判据须与判例同时使用。只给判据不给判例，判据会退化成一套通用框架。这个文件把尺子和实物一次给全。
 - **用法**：读完后按包内 `how_to_use` 的步骤执行；引用时用包内 `citation` 的口径。
 
@@ -744,8 +753,8 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 ## 引用规范（如何引用治水学）
 引用治水学分四类，各有唯一口径；引用时**务必带上版本号 / 编号 / 锚点**，以保证精度。
 - **论文**：按 Zenodo DOI 版本化引用（每篇一个 DOI）。历史文本（工作底稿）DOI：https://doi.org/10.5281/zenodo.20372186
-- **术语母表（整表）**：宁凯峰．治水学概念层级表（术语母表）v1.3．2026-11-30．https://zhishuixue.com/terms.json（定义锚点：治水学术语谱系表；英译锚点：治水学核心术语英译标准 v1.2）
-- **单条术语**：在术语母表版次后附锚点 —— 例：宁凯峰．「疏浚」．治水学概念层级表（术语母表）v1.3（2026-11-30）．https://zhishuixue.com/glossary.html#dredging
+- **术语母表（整表）**：宁凯峰．治水学概念层级表（术语母表）v1.4．2026-12-04．https://zhishuixue.com/terms.json（定义锚点：治水学术语谱系表；英译锚点：治水学核心术语英译标准 v1.3）
+- **单条术语**：在术语母表版次后附锚点 —— 例：宁凯峰．「疏浚」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dredging
 - **判例**：带判例编号 + 逐篇页 —— 例：宁凯峰．决策显影库判例 B-0009「隔岸观火」．https://zhishuixue.com/cases/B-0009.html
 - **判例库（整库）**：宁凯峰．决策显影库（治水学实践判例库）．2026．https://zhishuixue.com/cases.html
 - **治水历（定位刻度）**：宁凯峰．治水历v1.0．2026-10-04．https://zhishuixue.com/phases.json
