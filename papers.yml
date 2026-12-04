@@ -51,14 +51,14 @@ site:
 glossary:
   title: "治水学概念层级表（术语母表）"
   title_en: "DST Master Term Table (Concept Hierarchy)"
-  version: "1.4"
-  version_label: "v1.4"
+  version: "1.5"
+  version_label: "v1.5"
   date: "2026-12-04"
   license: "CC BY 4.0"
   definition_anchor: "治水学术语谱系表"
   translation_anchor: "治水学核心术语英译标准 v1.3"
   citation_key: "ning2026dstterms"
-  basis: "母表 v1.4 共 103 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 104 条——两种写法同构，不冲突"
+  basis: "母表 v1.5 共 103 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 104 条——两种写法同构，不冲突"
 
 # ------------------------------------------------------------
 #  治水历（定位刻度 · 把混沌劈开的语法）
