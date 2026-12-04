@@ -12,14 +12,14 @@
  "glossary": {
   "title": "治水学概念层级表（术语母表）",
   "titleEn": "DST Master Term Table (Concept Hierarchy)",
-  "version": "1.4",
-  "versionLabel": "v1.4",
+  "version": "1.5",
+  "versionLabel": "v1.5",
   "date": "2026-12-04",
   "license": "CC BY 4.0",
   "definitionAnchor": "治水学术语谱系表",
   "translationAnchor": "治水学核心术语英译标准 v1.3",
-  "basis": "母表 v1.4 共 103 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 104 条——两种写法同构，不冲突",
-  "citedAs": "宁凯峰．治水学概念层级表（术语母表）v1.4．2026-12-04．https://zhishuixue.com/terms.json",
+  "basis": "母表 v1.5 共 103 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 104 条——两种写法同构，不冲突",
+  "citedAs": "宁凯峰．治水学概念层级表（术语母表）v1.5．2026-12-04．https://zhishuixue.com/terms.json",
   "bibtexKey": "ning2026dstterms"
  },
  "count": 104,
@@ -104,7 +104,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-dst",
-   "citedAs": "宁凯峰．「治水学」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dst",
+   "citedAs": "宁凯峰．「治水学」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dst",
    "doi": "https://doi.org/10.5281/zenodo.22088570",
    "conceptContrast": {
     "traditional": "（此为治水学专名，无通行学术对应词；最近的理论邻居是复杂适应系统理论 CAS）",
@@ -131,7 +131,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-master-text",
-   "citedAs": "宁凯峰．「治水学论纲」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#master-text",
+   "citedAs": "宁凯峰．「治水学论纲」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#master-text",
    "doi": "https://doi.org/10.5281/zenodo.22088570"
   },
   {
@@ -150,7 +150,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-meta-question",
-   "citedAs": "宁凯峰．「元问题」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#meta-question",
+   "citedAs": "宁凯峰．「元问题」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#meta-question",
    "doi": "https://doi.org/10.5281/zenodo.22088570"
   },
   {
@@ -175,7 +175,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sustenance",
-   "citedAs": "宁凯峰．「存续」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance",
+   "citedAs": "宁凯峰．「存续」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance",
    "doi": "https://doi.org/10.5281/zenodo.22088570"
   },
   {
@@ -196,7 +196,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-flood",
-   "citedAs": "宁凯峰．「洪水」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#flood",
+   "citedAs": "宁凯峰．「洪水」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#flood",
    "doi": "https://doi.org/10.5281/zenodo.22783959"
   },
   {
@@ -217,7 +217,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sustenance-practice",
-   "citedAs": "宁凯峰．「治水实践」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-practice",
+   "citedAs": "宁凯峰．「治水实践」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-practice",
    "doi": "https://doi.org/10.5281/zenodo.22789922"
   },
   {
@@ -236,7 +236,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-force-rule-coordination",
-   "citedAs": "宁凯峰．「动力-规则协同」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-coordination",
+   "citedAs": "宁凯峰．「动力-规则协同」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-coordination",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -257,7 +257,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-force-rule-symbiosis",
-   "citedAs": "宁凯峰．「动力-规则共生」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-symbiosis",
+   "citedAs": "宁凯峰．「动力-规则共生」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-symbiosis",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -276,7 +276,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-force-rule-adaptability",
-   "citedAs": "宁凯峰．「动力-规则适配度」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-adaptability",
+   "citedAs": "宁凯峰．「动力-规则适配度」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#force-rule-adaptability",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -305,7 +305,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-ti",
-   "citedAs": "宁凯峰．「体」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#ti",
+   "citedAs": "宁凯峰．「体」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#ti",
    "doi": "https://doi.org/10.5281/zenodo.22821896"
   },
   {
@@ -327,7 +327,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-xiang",
-   "citedAs": "宁凯峰．「相」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#xiang",
+   "citedAs": "宁凯峰．「相」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#xiang",
    "doi": "https://doi.org/10.5281/zenodo.22821896"
   },
   {
@@ -346,7 +346,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-body-phase-correlation",
-   "citedAs": "宁凯峰．「体相关系」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#body-phase-correlation",
+   "citedAs": "宁凯峰．「体相关系」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#body-phase-correlation",
    "doi": "https://doi.org/10.5281/zenodo.22821896"
   },
   {
@@ -369,7 +369,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-structure",
-   "citedAs": "宁凯峰．「结构」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#structure",
+   "citedAs": "宁凯峰．「结构」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#structure",
    "doi": "https://doi.org/10.5281/zenodo.23056450",
    "conceptContrast": {
     "traditional": "结构通常指系统各组成部分之间相对稳定的关系与组织方式；结构主义强调关系先于要素（索绪尔、列维-斯特劳斯），系统论则把结构与功能并置。",
@@ -396,7 +396,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sustenance-priority",
-   "citedAs": "宁凯峰．「存续优先」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-priority",
+   "citedAs": "宁凯峰．「存续优先」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-priority",
    "doi": "https://doi.org/10.5281/zenodo.22783959"
   },
   {
@@ -415,7 +415,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-perpetuity-of-flood",
-   "citedAs": "宁凯峰．「洪水永恒」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#perpetuity-of-flood",
+   "citedAs": "宁凯峰．「洪水永恒」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#perpetuity-of-flood",
    "doi": "https://doi.org/10.5281/zenodo.22783959"
   },
   {
@@ -434,7 +434,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-practice-precedence",
-   "citedAs": "宁凯峰．「治水实践先在」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#practice-precedence",
+   "citedAs": "宁凯峰．「治水实践先在」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#practice-precedence",
    "doi": "https://doi.org/10.5281/zenodo.22789922"
   },
   {
@@ -462,7 +462,7 @@
    ],
    "cases": [],
    "citeKey": "dst-term-three-waves",
-   "citedAs": "宁凯峰．「三浪」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-waves",
+   "citedAs": "宁凯峰．「三浪」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-waves",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -489,7 +489,7 @@
     }
    ],
    "citeKey": "dst-term-breakthrough-force",
-   "citedAs": "宁凯峰．「突破性动能」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#breakthrough-force",
+   "citedAs": "宁凯峰．「突破性动能」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#breakthrough-force",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -510,7 +510,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-stability-force",
-   "citedAs": "宁凯峰．「稳定性动能」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#stability-force",
+   "citedAs": "宁凯峰．「稳定性动能」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#stability-force",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -531,7 +531,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-directional-force",
-   "citedAs": "宁凯峰．「方向性动能」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#directional-force",
+   "citedAs": "宁凯峰．「方向性动能」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#directional-force",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -550,7 +550,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-tech-wave",
-   "citedAs": "宁凯峰．「技术浪」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#tech-wave",
+   "citedAs": "宁凯峰．「技术浪」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#tech-wave",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -569,7 +569,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-inst-wave",
-   "citedAs": "宁凯峰．「制度浪」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#inst-wave",
+   "citedAs": "宁凯峰．「制度浪」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#inst-wave",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -588,7 +588,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-idea-wave",
-   "citedAs": "宁凯峰．「思想浪」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#idea-wave",
+   "citedAs": "宁凯峰．「思想浪」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#idea-wave",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -609,7 +609,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-wave-asynchrony",
-   "citedAs": "宁凯峰．「三浪异步」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-wave-asynchrony",
+   "citedAs": "宁凯峰．「三浪异步」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-wave-asynchrony",
    "doi": "https://doi.org/10.5281/zenodo.22795174"
   },
   {
@@ -628,7 +628,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-intra-layer-time-lag",
-   "citedAs": "宁凯峰．「层内时间差」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#intra-layer-time-lag",
+   "citedAs": "宁凯峰．「层内时间差」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#intra-layer-time-lag",
    "doi": "https://doi.org/10.5281/zenodo.22842960"
   },
   {
@@ -647,7 +647,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-wave-mismatch",
-   "citedAs": "宁凯峰．「三浪失配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-wave-mismatch",
+   "citedAs": "宁凯峰．「三浪失配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-wave-mismatch",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -677,7 +677,7 @@
     }
    ],
    "citeKey": "dst-term-power-layer",
-   "citedAs": "宁凯峰．「动力层」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#power-layer",
+   "citedAs": "宁凯峰．「动力层」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#power-layer",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -709,7 +709,7 @@
    ],
    "cases": [],
    "citeKey": "dst-term-three-phases",
-   "citedAs": "宁凯峰．「三元」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-phases",
+   "citedAs": "宁凯峰．「三元」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-phases",
    "doi": "https://doi.org/10.5281/zenodo.22805434"
   },
   {
@@ -799,7 +799,7 @@
     }
    ],
    "citeKey": "dst-term-dredging",
-   "citedAs": "宁凯峰．「疏浚」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dredging",
+   "citedAs": "宁凯峰．「疏浚」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dredging",
    "doi": "https://doi.org/10.5281/zenodo.22805434"
   },
   {
@@ -844,7 +844,7 @@
     }
    ],
    "citeKey": "dst-term-arking",
-   "citedAs": "宁凯峰．「方舟」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#arking",
+   "citedAs": "宁凯峰．「方舟」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#arking",
    "doi": "https://doi.org/10.5281/zenodo.22805434"
   },
   {
@@ -919,7 +919,7 @@
     }
    ],
    "citeKey": "dst-term-sacrificing",
-   "citedAs": "宁凯峰．「祭祀」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sacrificing",
+   "citedAs": "宁凯峰．「祭祀」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sacrificing",
    "doi": "https://doi.org/10.5281/zenodo.22805434"
   },
   {
@@ -938,7 +938,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-typenames",
-   "citedAs": "宁凯峰．「疏浚型／方舟型／祭祀型」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-typenames",
+   "citedAs": "宁凯峰．「疏浚型／方舟型／祭祀型」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-typenames",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -957,7 +957,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-phase-operations",
-   "citedAs": "宁凯峰．「三元操作」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-phase-operations",
+   "citedAs": "宁凯峰．「三元操作」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-phase-operations",
    "doi": "https://doi.org/10.5281/zenodo.22805434"
   },
   {
@@ -976,7 +976,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-phase-characteristics",
-   "citedAs": "宁凯峰．「三元特征」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-phase-characteristics",
+   "citedAs": "宁凯峰．「三元特征」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-phase-characteristics",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -995,7 +995,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-public-terms",
-   "citedAs": "宁凯峰．「公共语：源头改造／底线守护／共识凝聚」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#public-terms",
+   "citedAs": "宁凯峰．「公共语：源头改造／底线守护／共识凝聚」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#public-terms",
    "doi": "https://doi.org/10.5281/zenodo.22805433"
   },
   {
@@ -1020,7 +1020,7 @@
     }
    ],
    "citeKey": "dst-term-rule-layer",
-   "citedAs": "宁凯峰．「规则层」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#rule-layer",
+   "citedAs": "宁凯峰．「规则层」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#rule-layer",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1051,7 +1051,7 @@
     }
    ],
    "citeKey": "dst-term-layered-asynchrony",
-   "citedAs": "宁凯峰．「分层异步」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#layered-asynchrony",
+   "citedAs": "宁凯峰．「分层异步」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#layered-asynchrony",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1108,7 +1108,7 @@
     }
    ],
    "citeKey": "dst-term-response-gap",
-   "citedAs": "宁凯峰．「响应缺口」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#response-gap",
+   "citedAs": "宁凯峰．「响应缺口」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#response-gap",
    "doi": "https://doi.org/10.5281/zenodo.22884352"
   },
   {
@@ -1127,7 +1127,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-endurance-window",
-   "citedAs": "宁凯峰．「承受窗口」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#endurance-window",
+   "citedAs": "宁凯峰．「承受窗口」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#endurance-window",
    "doi": "https://doi.org/10.5281/zenodo.22884352"
   },
   {
@@ -1146,7 +1146,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-functional-impairment",
-   "citedAs": "宁凯峰．「功能损害」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#functional-impairment",
+   "citedAs": "宁凯峰．「功能损害」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#functional-impairment",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1165,7 +1165,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-match",
-   "citedAs": "宁凯峰．「匹配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#match",
+   "citedAs": "宁凯峰．「匹配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#match",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1188,7 +1188,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-mismatch",
-   "citedAs": "宁凯峰．「失配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#mismatch",
+   "citedAs": "宁凯峰．「失配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#mismatch",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1207,7 +1207,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-three-mismatch-types",
-   "citedAs": "宁凯峰．「失配三类型（2+1 结构）」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#three-mismatch-types",
+   "citedAs": "宁凯峰．「失配三类型（2+1 结构）」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#three-mismatch-types",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1226,7 +1226,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-expansion-mismatch",
-   "citedAs": "宁凯峰．「扩张型失配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#expansion-mismatch",
+   "citedAs": "宁凯峰．「扩张型失配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#expansion-mismatch",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1245,7 +1245,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-conservation-mismatch",
-   "citedAs": "宁凯峰．「保守型失配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#conservation-mismatch",
+   "citedAs": "宁凯峰．「保守型失配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#conservation-mismatch",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1264,7 +1264,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-idling-mismatch",
-   "citedAs": "宁凯峰．「空转型失配」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#idling-mismatch",
+   "citedAs": "宁凯峰．「空转型失配」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#idling-mismatch",
    "doi": "https://doi.org/10.5281/zenodo.22842961"
   },
   {
@@ -1290,7 +1290,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-syntax-lock-in",
-   "citedAs": "宁凯峰．「语法锁定」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#syntax-lock-in",
+   "citedAs": "宁凯峰．「语法锁定」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#syntax-lock-in",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1311,7 +1311,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-lock-in",
-   "citedAs": "宁凯峰．「锁定模式」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#lock-in",
+   "citedAs": "宁凯峰．「锁定模式」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#lock-in",
    "doi": "https://doi.org/10.5281/zenodo.22821896"
   },
   {
@@ -1330,7 +1330,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-dredging-lock-in",
-   "citedAs": "宁凯峰．「疏浚锁定」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-lock-in",
+   "citedAs": "宁凯峰．「疏浚锁定」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-lock-in",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1349,7 +1349,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-arking-lock-in",
-   "citedAs": "宁凯峰．「方舟锁定」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#arking-lock-in",
+   "citedAs": "宁凯峰．「方舟锁定」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#arking-lock-in",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1368,7 +1368,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sacrificing-lock-in",
-   "citedAs": "宁凯峰．「祭祀锁定」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sacrificing-lock-in",
+   "citedAs": "宁凯峰．「祭祀锁定」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sacrificing-lock-in",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1387,7 +1387,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-institutional-sedimentation",
-   "citedAs": "宁凯峰．「制度化沉淀」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#institutional-sedimentation",
+   "citedAs": "宁凯峰．「制度化沉淀」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#institutional-sedimentation",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1406,7 +1406,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-mixed-lock-in",
-   "citedAs": "宁凯峰．「混合型锁定」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#mixed-lock-in",
+   "citedAs": "宁凯峰．「混合型锁定」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#mixed-lock-in",
    "doi": "https://doi.org/10.5281/zenodo.23113642"
   },
   {
@@ -1425,7 +1425,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-evasive-lock",
-   "citedAs": "宁凯峰．「讳锁」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#evasive-lock",
+   "citedAs": "宁凯峰．「讳锁」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#evasive-lock",
    "doi": "https://doi.org/10.5281/zenodo.23113641"
   },
   {
@@ -1447,7 +1447,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-unlocking",
-   "citedAs": "宁凯峰．「破局」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#unlocking",
+   "citedAs": "宁凯峰．「破局」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#unlocking",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1466,7 +1466,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-four-step-unlocking",
-   "citedAs": "宁凯峰．「四步破局法」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#four-step-unlocking",
+   "citedAs": "宁凯峰．「四步破局法」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#four-step-unlocking",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1485,7 +1485,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-unlocking-causal-chain",
-   "citedAs": "宁凯峰．「解锁因果链」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#unlocking-causal-chain",
+   "citedAs": "宁凯峰．「解锁因果链」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#unlocking-causal-chain",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1504,7 +1504,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sacrifice-first",
-   "citedAs": "宁凯峰．「祭祀先行」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sacrifice-first",
+   "citedAs": "宁凯峰．「祭祀先行」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sacrifice-first",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1523,7 +1523,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-dredging-empowerment",
-   "citedAs": "宁凯峰．「疏浚补能」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-empowerment",
+   "citedAs": "宁凯峰．「疏浚补能」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-empowerment",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1542,7 +1542,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-arking-reconstruction",
-   "citedAs": "宁凯峰．「方舟重构」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#arking-reconstruction",
+   "citedAs": "宁凯峰．「方舟重构」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#arking-reconstruction",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1561,7 +1561,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-dredging-breakthrough",
-   "citedAs": "宁凯峰．「疏浚破局」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-breakthrough",
+   "citedAs": "宁凯峰．「疏浚破局」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dredging-breakthrough",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1580,7 +1580,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-narrative-reconstruction",
-   "citedAs": "宁凯峰．「叙事重构」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#narrative-reconstruction",
+   "citedAs": "宁凯峰．「叙事重构」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#narrative-reconstruction",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1599,7 +1599,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-institutional-consolidation",
-   "citedAs": "宁凯峰．「制度固化」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#institutional-consolidation",
+   "citedAs": "宁凯峰．「制度固化」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#institutional-consolidation",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1618,7 +1618,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-arking-backstop",
-   "citedAs": "宁凯峰．「方舟兜底」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#arking-backstop",
+   "citedAs": "宁凯峰．「方舟兜底」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#arking-backstop",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1637,7 +1637,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sacrifice-recalibration",
-   "citedAs": "宁凯峰．「祭祀校准」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sacrifice-recalibration",
+   "citedAs": "宁凯峰．「祭祀校准」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sacrifice-recalibration",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1656,7 +1656,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-precision-dredging",
-   "citedAs": "宁凯峰．「精准疏浚」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#precision-dredging",
+   "citedAs": "宁凯峰．「精准疏浚」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#precision-dredging",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1675,7 +1675,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-collaborative-consolidation",
-   "citedAs": "宁凯峰．「协同固化」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#collaborative-consolidation",
+   "citedAs": "宁凯峰．「协同固化」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#collaborative-consolidation",
    "doi": "https://doi.org/10.5281/zenodo.24735104"
   },
   {
@@ -1738,7 +1738,7 @@
     }
    ],
    "citeKey": "dst-term-structural-judgment",
-   "citedAs": "宁凯峰．「结构判断」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#structural-judgment",
+   "citedAs": "宁凯峰．「结构判断」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#structural-judgment",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1763,7 +1763,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-diagnosis",
-   "citedAs": "宁凯峰．「诊断」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#diagnosis",
+   "citedAs": "宁凯峰．「诊断」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#diagnosis",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1782,7 +1782,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-pattern",
-   "citedAs": "宁凯峰．「模式」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#pattern",
+   "citedAs": "宁凯峰．「模式」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#pattern",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1801,7 +1801,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-placement-discount",
-   "citedAs": "宁凯峰．「归位折扣」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#placement-discount",
+   "citedAs": "宁凯峰．「归位折扣」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#placement-discount",
    "doi": "https://doi.org/10.5281/zenodo.22805433"
   },
   {
@@ -1822,7 +1822,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-problem-domain",
-   "citedAs": "宁凯峰．「问题域」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#problem-domain",
+   "citedAs": "宁凯峰．「问题域」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#problem-domain",
    "doi": "https://doi.org/10.5281/zenodo.22088570"
   },
   {
@@ -1841,7 +1841,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-cognitive-redundancy",
-   "citedAs": "宁凯峰．「认知冗余」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#cognitive-redundancy",
+   "citedAs": "宁凯峰．「认知冗余」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#cognitive-redundancy",
    "doi": "https://doi.org/10.5281/zenodo.22088570"
   },
   {
@@ -1863,7 +1863,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-sustenance-domain-epistemology",
-   "citedAs": "宁凯峰．「存续域认识论」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-domain-epistemology",
+   "citedAs": "宁凯峰．「存续域认识论」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#sustenance-domain-epistemology",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1884,7 +1884,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-epistemology-methodology-unity",
-   "citedAs": "宁凯峰．「认识论与方法论合一」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#epistemology-methodology-unity",
+   "citedAs": "宁凯峰．「认识论与方法论合一」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#epistemology-methodology-unity",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1905,7 +1905,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-structure-to-structure",
-   "citedAs": "宁凯峰．「结构到结构」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#structure-to-structure",
+   "citedAs": "宁凯峰．「结构到结构」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#structure-to-structure",
    "doi": "https://doi.org/10.5281/zenodo.23056450"
   },
   {
@@ -1931,7 +1931,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-pattern-continuity",
-   "citedAs": "宁凯峰．「模式连续性」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#pattern-continuity",
+   "citedAs": "宁凯峰．「模式连续性」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#pattern-continuity",
    "doi": "https://doi.org/10.5281/zenodo.22785124"
   },
   {
@@ -1950,7 +1950,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-carrier-independence",
-   "citedAs": "宁凯峰．「载体独立性」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#carrier-independence",
+   "citedAs": "宁凯峰．「载体独立性」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#carrier-independence",
    "doi": "https://doi.org/10.5281/zenodo.23613864"
   },
   {
@@ -1969,7 +1969,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-normative-sustenance",
-   "citedAs": "宁凯峰．「规范持存」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#normative-sustenance",
+   "citedAs": "宁凯峰．「规范持存」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#normative-sustenance",
    "doi": "https://doi.org/10.5281/zenodo.21753085"
   },
   {
@@ -1988,7 +1988,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-symbiotic-extension",
-   "citedAs": "宁凯峰．「共生扩展」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#symbiotic-extension",
+   "citedAs": "宁凯峰．「共生扩展」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#symbiotic-extension",
    "doi": "https://doi.org/10.5281/zenodo.21753085"
   },
   {
@@ -2012,7 +2012,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-civilization",
-   "citedAs": "宁凯峰．「文明」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#civilization",
+   "citedAs": "宁凯峰．「文明」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#civilization",
    "doi": "https://doi.org/10.5281/zenodo.22301915",
    "conceptContrast": {
     "traditional": "三大范式并存——考古学（柴尔德“城市革命”：文字、青铜器、城市）、社会学（汤因比“挑战-应战”的文化共同体、亨廷顿的身份认同共同体）、政治学（福山：垄断暴力的国家组织所承载的政治社会形态）；共享“静态特征主义”预设：擅长说明文明“有什么”，难以解释文明“为什么能延续”。",
@@ -2039,7 +2039,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-state",
-   "citedAs": "宁凯峰．「国家」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#state",
+   "citedAs": "宁凯峰．「国家」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#state",
    "doi": "https://doi.org/10.5281/zenodo.22301915",
    "conceptContrast": {
     "traditional": "契约论（霍布斯／洛克／卢梭：让渡权利以脱离自然状态）、征服论（韦伯：垄断合法暴力）、水利论（魏特夫：大规模灌溉需要集中化权力）；三家各捕捉一个侧面，共同局限是未从“文明存续”原点出发。",
@@ -2068,7 +2068,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-autonomous-knowledge-system",
-   "citedAs": "宁凯峰．「自主知识体系」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#autonomous-knowledge-system",
+   "citedAs": "宁凯峰．「自主知识体系」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#autonomous-knowledge-system",
    "doi": "https://doi.org/10.5281/zenodo.21897465",
    "conceptContrast": {
     "traditional": "一个国家或文明在知识生产上不依附外部范式，能够自主提出概念、设定议题、评价成果；多见于政策与学科建设话语，长期停留在“呼吁”层面，缺乏可操作定义。",
@@ -2095,7 +2095,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-six-dimensional-framework",
-   "citedAs": "宁凯峰．「六维能力框架」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#six-dimensional-framework",
+   "citedAs": "宁凯峰．「六维能力框架」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#six-dimensional-framework",
    "doi": "https://doi.org/10.5281/zenodo.21897465"
   },
   {
@@ -2114,7 +2114,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-nation",
-   "citedAs": "宁凯峰．「民族」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#nation",
+   "citedAs": "宁凯峰．「民族」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#nation",
    "doi": "https://doi.org/10.5281/zenodo.23613865",
    "conceptContrast": {
     "traditional": "历史地形成的、具有共同语言、地域、经济生活与文化认同的稳定人群共同体；现代研究亦强调其“被建构”的一面（安德森“想象的共同体”）。",
@@ -2141,7 +2141,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-comparing-civilizations",
-   "citedAs": "宁凯峰．「文明比较」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#comparing-civilizations",
+   "citedAs": "宁凯峰．「文明比较」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#comparing-civilizations",
    "doi": "https://doi.org/10.5281/zenodo.21753086",
    "conceptContrast": {
     "traditional": "按物质遗存、制度复杂度、技术水平、文字系统横向对比（考古学谱系）；或按“挑战-应战”强度（汤因比）、制度类型与现代化程度（福山）、文明身份对立（亨廷顿）解释差异；共同问题是常隐含“先进／落后”的标尺。",
@@ -2174,7 +2174,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-structural-disclosure",
-   "citedAs": "宁凯峰．「显影法」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#structural-disclosure",
+   "citedAs": "宁凯峰．「显影法」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#structural-disclosure",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2193,7 +2193,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-structural-disclosure-method",
-   "citedAs": "宁凯峰．「结构显影」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#structural-disclosure-method",
+   "citedAs": "宁凯峰．「结构显影」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#structural-disclosure-method",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2212,7 +2212,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-case",
-   "citedAs": "宁凯峰．「判例」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#case",
+   "citedAs": "宁凯峰．「判例」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#case",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2231,7 +2231,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-case-library",
-   "citedAs": "宁凯峰．「实践智慧案例库」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#case-library",
+   "citedAs": "宁凯峰．「实践智慧案例库」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#case-library",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2250,7 +2250,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-seven-question",
-   "citedAs": "宁凯峰．「七问自诊法」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#seven-question",
+   "citedAs": "宁凯峰．「七问自诊法」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#seven-question",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2269,7 +2269,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-element-distillation",
-   "citedAs": "宁凯峰．「要素归纳法」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#element-distillation",
+   "citedAs": "宁凯峰．「要素归纳法」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#element-distillation",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2288,7 +2288,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-seven-step-loop",
-   "citedAs": "宁凯峰．「七步闭环」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#seven-step-loop",
+   "citedAs": "宁凯峰．「七步闭环」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#seven-step-loop",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2307,7 +2307,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-steady-state-sustenance",
-   "citedAs": "宁凯峰．「稳态运维」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#steady-state-sustenance",
+   "citedAs": "宁凯峰．「稳态运维」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#steady-state-sustenance",
    "doi": "https://doi.org/10.5281/zenodo.22842960"
   },
   {
@@ -2326,7 +2326,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-scale-mapping",
-   "citedAs": "宁凯峰．「尺度映射」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#scale-mapping",
+   "citedAs": "宁凯峰．「尺度映射」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#scale-mapping",
    "doi": "https://doi.org/10.5281/zenodo.22821827"
   },
   {
@@ -2345,7 +2345,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-carrier-substitution-test",
-   "citedAs": "宁凯峰．「换承载物测试」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#carrier-substitution-test",
+   "citedAs": "宁凯峰．「换承载物测试」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#carrier-substitution-test",
    "doi": "https://doi.org/10.5281/zenodo.23056449"
   },
   {
@@ -2364,7 +2364,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-anchor",
-   "citedAs": "宁凯峰．「锚点」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#anchor",
+   "citedAs": "宁凯峰．「锚点」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#anchor",
    "doi": "https://doi.org/10.5281/zenodo.22821827"
   },
   {
@@ -2386,7 +2386,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-addition-subtraction",
-   "citedAs": "宁凯峰．「加减法」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#addition-subtraction",
+   "citedAs": "宁凯峰．「加减法」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#addition-subtraction",
    "doi": "https://doi.org/10.5281/zenodo.22821827"
   },
   {
@@ -2405,7 +2405,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-snowball-effect",
-   "citedAs": "宁凯峰．「滚雪球」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#snowball-effect",
+   "citedAs": "宁凯峰．「滚雪球」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#snowball-effect",
    "doi": "https://doi.org/10.5281/zenodo.22821827"
   },
   {
@@ -2424,7 +2424,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-dst-interface",
-   "citedAs": "宁凯峰．「治水学接口」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#dst-interface",
+   "citedAs": "宁凯峰．「治水学接口」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#dst-interface",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2456,7 +2456,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-leverage-point",
-   "citedAs": "宁凯峰．「杠杆落点」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#leverage-point",
+   "citedAs": "宁凯峰．「杠杆落点」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#leverage-point",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2475,7 +2475,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-category",
-   "citedAs": "宁凯峰．「归目」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#category",
+   "citedAs": "宁凯峰．「归目」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#category",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   },
   {
@@ -2494,7 +2494,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-ai-governance",
-   "citedAs": "宁凯峰．「AI治理」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#ai-governance",
+   "citedAs": "宁凯峰．「AI治理」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#ai-governance",
    "doi": "https://doi.org/10.2139/ssrn.7453298",
    "conceptContrast": {
     "traditional": "AI 治理通常指围绕人工智能的开发、部署与使用所建立的制度安排——伦理原则、法律法规、技术标准、风险评估与监管机制；主流路径以合规与风险分级为核心（如欧盟《人工智能法案》、OECD 人工智能原则）。",
@@ -2521,7 +2521,7 @@
    "members": [],
    "cases": [],
    "citeKey": "dst-term-burden-bearing-position",
-   "citedAs": "宁凯峰．「承压位置」．治水学概念层级表（术语母表）v1.4（2026-12-04）．https://zhishuixue.com/glossary.html#burden-bearing-position",
+   "citedAs": "宁凯峰．「承压位置」．治水学概念层级表（术语母表）v1.5（2026-12-04）．https://zhishuixue.com/glossary.html#burden-bearing-position",
    "doi": "https://doi.org/10.5281/zenodo.22698810"
   }
  ]
