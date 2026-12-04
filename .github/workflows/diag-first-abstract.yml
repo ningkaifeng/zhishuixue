@@ -1,4 +1,4 @@
-name: Diag first-paper abstract
+name: Diag outline descs
 on:
   push:
     paths:
@@ -18,38 +18,18 @@ jobs:
           T = os.environ["ZENODO_TOKEN"]
           H = {"Authorization": "Bearer " + T}
           API = "https://zenodo.org/api/deposit/depositions"
-          print("=" * 70)
-          print("■ 第一篇 全部版本（conceptrecid 22088570）")
-          r = requests.get(API, headers=H,
-                           params={"q": "conceptrecid:22088570", "size": 50,
-                                   "sort": "mostrecent", "all_versions": "true"}, timeout=90)
-          print("HTTP", r.status_code)
-          d = r.json()
-          hits = d.get("hits", {}).get("hits") if isinstance(d, dict) else d
-          for x in (hits or []):
+          for cid, name in [("22088570","一"),("22783959","二"),("22785124","三"),("22789922","四"),("22795173","五"),
+                            ("22805433","六"),("22821895","七"),("22842960","八"),("23113641","九"),("24735104","十")]:
+              r = requests.get(API, headers=H, params={"q": f"conceptrecid:{cid}", "size": 30,
+                                                       "sort": "mostrecent", "all_versions": "true"}, timeout=90)
+              if r.status_code != 200:
+                  print(name, "HTTP", r.status_code); continue
+              hits = (r.json().get("hits") or {}).get("hits") or []
+              x = hits[0] if hits else {}
               m = x.get("metadata") or {}
-              print("-" * 60)
-              print(f"id={x.get('id')} state={x.get('state')} ver={m.get('version')} doi={x.get('doi')}")
-              print("  title:", (m.get("title") or "")[:90])
-              desc = (m.get("description") or "").replace("\n", " ")
-              print("  desc[:420]:", desc[:420])
-          print("=" * 70)
-          print("■ 母本 20372186")
-          r = requests.get(f"{API}/20372186", headers=H, timeout=60)
-          if r.status_code == 200:
-              d = r.json(); m = d["metadata"]
-              print(" version:", m.get("version"), "| conceptrecid:", d.get("conceptrecid"), "| state:", d.get("state"))
-              print(" title:", (m.get("title") or "")[:100])
-          else:
-              print(" HTTP", r.status_code, r.text[:150])
-          print("=" * 70)
-          print("■ 母本 20278692")
-          r = requests.get(f"{API}/20278692", headers=H, timeout=60)
-          if r.status_code == 200:
-              d = r.json(); m = d["metadata"]
-              print(" version:", m.get("version"), "| conceptrecid:", d.get("conceptrecid"), "| state:", d.get("state"))
-              print(" title:", (m.get("title") or "")[:100])
-              print(" desc[:200]:", (m.get("description") or "")[:200].replace("\n", " "))
-          else:
-              print(" HTTP", r.status_code, r.text[:150])
+              d = (m.get("description") or "").replace("\n"," ")
+              print("■第"+name+"篇 | id",x.get("id"),"| ver",m.get("version"),"| 含38篇:", "38篇" in d or "38 篇" in d,
+                    "| 含39篇:", "39篇" in d or "39 篇" in d,
+                    "| 含'证明':", "证明" in d[:600], "| 含'没有将存续':", "没有将存续" in d)
+              print("   head:", d[:150])
           PY
