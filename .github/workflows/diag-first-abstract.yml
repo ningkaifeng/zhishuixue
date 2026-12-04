@@ -33,7 +33,8 @@ jobs:
               d = get(cid)
               if not d:
                   print(name, "FAILED"); continue
-              hits = (d.get("hits") or {}).get("hits") or []
+              hits = (d.get("hits") or {}).get("hits") if isinstance(d, dict) else d
+              hits = hits or []
               x = hits[0] if hits else {}
               m = x.get("metadata") or {}
               s = (m.get("description") or "").replace("\n", " ")
