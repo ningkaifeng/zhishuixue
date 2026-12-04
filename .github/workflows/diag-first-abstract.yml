@@ -14,22 +14,31 @@ jobs:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
         run: |
           python3 - <<'PY'
-          import os, requests
+          import os, time, requests
           T = os.environ["ZENODO_TOKEN"]
           H = {"Authorization": "Bearer " + T}
           API = "https://zenodo.org/api/deposit/depositions"
-          for cid, name in [("22088570","一"),("22783959","二"),("22785124","三"),("22789922","四"),("22795173","五"),
-                            ("22805433","六"),("22821895","七"),("22842960","八"),("23113641","九"),("24735104","十")]:
-              r = requests.get(API, headers=H, params={"q": f"conceptrecid:{cid}", "size": 30,
-                                                       "sort": "mostrecent", "all_versions": "true"}, timeout=90)
-              if r.status_code != 200:
-                  print(name, "HTTP", r.status_code); continue
-              hits = (r.json().get("hits") or {}).get("hits") or []
+          def get(cid):
+              for i in range(5):
+                  try:
+                      r = requests.get(API, headers=H, params={"q": "conceptrecid:"+cid, "size": 30,
+                                                               "sort": "mostrecent", "all_versions": "true"}, timeout=90)
+                      if r.status_code == 200:
+                          return r.json()
+                  except Exception as e:
+                      print("  retry", str(e)[:60])
+                  time.sleep(5)
+              return None
+          for cid, name in [("22785124","三"),("22088570","一"),("23113641","九")]:
+              d = get(cid)
+              if not d:
+                  print(name, "FAILED"); continue
+              hits = (d.get("hits") or {}).get("hits") or []
               x = hits[0] if hits else {}
               m = x.get("metadata") or {}
-              d = (m.get("description") or "").replace("\n"," ")
-              print("■第"+name+"篇 | id",x.get("id"),"| ver",m.get("version"),"| 含38篇:", "38篇" in d or "38 篇" in d,
-                    "| 含39篇:", "39篇" in d or "39 篇" in d,
-                    "| 含'证明':", "证明" in d[:600], "| 含'没有将存续':", "没有将存续" in d)
-              print("   head:", d[:150])
+              s = (m.get("description") or "").replace("\n", " ")
+              print("RESULT|第"+name+"篇|id="+str(x.get("id"))+"|ver="+str(m.get("version"))+
+                    "|38篇="+str("38" in s)+"|39篇="+str("39" in s)+"|证明="+str("证明" in s[:800])+
+                    "|没有将存续="+str("没有将存续" in s))
+              print("   head:", s[:160])
           PY
