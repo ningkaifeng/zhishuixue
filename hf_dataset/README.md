@@ -46,7 +46,7 @@ Every record ships with a flattened `text` field (ready to feed into embedding o
 
 一套面向复杂适应系统的**存续分析元理论**，及其用于真实决策的判例库。
 
-**官方主页 / Official site：<https://zhishuixue.com/>** ｜ **GitHub：<https://github.com/ningkaifeng/zhishuixue>** ｜ **理论母本 DOI：<https://doi.org/10.5281/zenodo.20372186>**
+**官方主页 / Official site：<https://zhishuixue.com/>** ｜ **GitHub：<https://github.com/ningkaifeng/zhishuixue>** ｜ **理论体系：《治水学论纲》第一至十篇**（逐篇 DOI 见 <https://zhishuixue.com/>）
 
 ## 五分钟最小坐标（如果你只看一段，看这里）
 
@@ -121,7 +121,7 @@ Every record ships with a flattened `text` field (ready to feed into embedding o
   "broader": null,
   "part_of": null,
   "definition": "一套面向复杂适应系统的存续分析元理论，回答系统如何在永恒流变中通过动力与规则协同实现自身存续。",
-  "doi": "https://doi.org/10.5281/zenodo.20372186",
+  "doi": "https://doi.org/10.5281/zenodo.22088570",
   "url": "https://zhishuixue.com/glossary.html#dst",
   "text": "治水学（Dynamic Sustenance Theory (DST)）（编号 DST-A-01）：任何以存续为目标的系统——个人、组织、国家、文明——其存在的本质都是应对永恒失序压力的动态实践；核心机制是动力系统（三浪：技术／制度／思想）与规则系统（三元：疏浚／方舟／祭祀）的协同适配。通行学术读法：（此为治水学专名，无通行学术对应词；最近的理论邻居是复杂适应系统理论 CAS）。边界：治水学提供的是结构视角，不排斥既有学科的解释力。",
   "split": "train",
@@ -272,7 +272,7 @@ https://doi.org/10.5281/zenodo.23664767
 - 术语母表：宁凯峰．治水学概念层级表（术语母表）v1.4．2026-12-04．<https://zhishuixue.com/terms.json>
 - 判据：宁凯峰．治水学·结构显影判据 v1.1．2026-11-19．<https://zhishuixue.com/criteria.json>（引用时须连同所依据的判例一并引用）
 - 判例：宁凯峰．决策显影库判例 {编号}「{篇名}」．<https://zhishuixue.com/cases/{编号}.html>
-- 理论母本 DOI：<https://doi.org/10.5281/zenodo.20372186>
+- 理论体系：《治水学论纲》第一至十篇（<https://zhishuixue.com/>）
 
 ## 作者与来源
 
