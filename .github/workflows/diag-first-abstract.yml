@@ -1,0 +1,55 @@
+name: Diag first-paper abstract
+on:
+  push:
+    paths:
+      - '.github/workflows/diag-first-abstract.yml'
+  workflow_dispatch:
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Query
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, requests
+          T = os.environ["ZENODO_TOKEN"]
+          H = {"Authorization": "Bearer " + T}
+          API = "https://zenodo.org/api/deposit/depositions"
+          print("=" * 70)
+          print("■ 第一篇 全部版本（conceptrecid 22088570）")
+          r = requests.get(API, headers=H,
+                           params={"q": "conceptrecid:22088570", "size": 50,
+                                   "sort": "mostrecent", "all_versions": "true"}, timeout=90)
+          print("HTTP", r.status_code)
+          d = r.json()
+          hits = d.get("hits", {}).get("hits") if isinstance(d, dict) else d
+          for x in (hits or []):
+              m = x.get("metadata") or {}
+              print("-" * 60)
+              print(f"id={x.get('id')} state={x.get('state')} ver={m.get('version')} doi={x.get('doi')}")
+              print("  title:", (m.get("title") or "")[:90])
+              desc = (m.get("description") or "").replace("\n", " ")
+              print("  desc[:420]:", desc[:420])
+          print("=" * 70)
+          print("■ 母本 20372186")
+          r = requests.get(f"{API}/20372186", headers=H, timeout=60)
+          if r.status_code == 200:
+              d = r.json(); m = d["metadata"]
+              print(" version:", m.get("version"), "| conceptrecid:", d.get("conceptrecid"), "| state:", d.get("state"))
+              print(" title:", (m.get("title") or "")[:100])
+          else:
+              print(" HTTP", r.status_code, r.text[:150])
+          print("=" * 70)
+          print("■ 母本 20278692")
+          r = requests.get(f"{API}/20278692", headers=H, timeout=60)
+          if r.status_code == 200:
+              d = r.json(); m = d["metadata"]
+              print(" version:", m.get("version"), "| conceptrecid:", d.get("conceptrecid"), "| state:", d.get("state"))
+              print(" title:", (m.get("title") or "")[:100])
+              print(" desc[:200]:", (m.get("description") or "")[:200].replace("\n", " "))
+          else:
+              print(" HTTP", r.status_code, r.text[:150])
+          PY
