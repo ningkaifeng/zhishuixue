@@ -1,0 +1,40 @@
+name: Diag master v2
+on:
+  push:
+    paths:
+      - '.github/workflows/diag-m2.yml'
+  workflow_dispatch:
+
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, requests
+          H = {"Authorization": "Bearer " + os.environ["ZENODO_TOKEN"]}
+          API = "https://zenodo.org/api/deposit/depositions"
+          for rid in ["20372186", "20278692"]:
+              r = requests.get(API + "/" + rid, headers=H, timeout=90)
+              if r.status_code != 200:
+                  print("ID", rid, "HTTP", r.status_code); continue
+              d = r.json(); m = d.get("metadata") or {}
+              desc = m.get("description") or ""
+              print("ID", rid, "| state:", d.get("state"), "| ver:", m.get("version"),
+                    "| len:", len(desc), "| 新简介:", ("这是什么" in desc),
+                    "| 旧声明:", ("说明(2026-12-01)" in desc),
+                    "| updated:", d.get("updated"))
+              print("HEAD:", desc[:220].replace("\n", " "))
+          # 公开记录视角
+          for rid in ["20372186", "20278692"]:
+              r = requests.get("https://zenodo.org/api/records/" + rid, timeout=90)
+              print("PUBLIC", rid, "HTTP", r.status_code)
+              if r.status_code == 200:
+                  md = r.json().get("metadata") or {}
+                  ds = md.get("description") or ""
+                  print("   len:", len(ds), "| 新简介:", ("这是什么" in ds))
+                  print("   HEAD:", ds[:200].replace("\n", " "))
+          PY
