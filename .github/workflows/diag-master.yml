@@ -1,0 +1,36 @@
+name: Diag master description
+on:
+  push:
+    paths:
+      - '.github/workflows/diag-master.yml'
+  workflow_dispatch:
+
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, requests
+          H = {"Authorization": "Bearer " + os.environ["ZENODO_TOKEN"]}
+          API = "https://zenodo.org/api/deposit/depositions"
+          for rid in ["20372186", "20278692"]:
+              r = requests.get(API + "/" + rid, headers=H, timeout=90)
+              print("=" * 70)
+              print("ID", rid, "HTTP", r.status_code)
+              if r.status_code != 200:
+                  print(r.text[:200]); continue
+              d = r.json(); m = d.get("metadata") or {}
+              print("state:", d.get("state"), "| version:", m.get("version"),
+                    "| conceptrecid:", d.get("conceptrecid"), "| doi:", d.get("doi"))
+              print("title:", (m.get("title") or "")[:120])
+              desc = m.get("description") or ""
+              print("desc_len:", len(desc))
+              print("---- DESC FULL ----")
+              print(desc)
+              print("---- END ----")
+              print("files:", [(f.get("filename"), f.get("size")) for f in (d.get("files") or [])])
+          PY
