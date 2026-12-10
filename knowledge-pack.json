@@ -1581,7 +1581,7 @@
     "tier": "支柱",
     "broader": "存续",
     "partOf": "三条命题",
-    "definition": "治水学的工作假设：在哲学根本追问中，将“系统如何存续”置于“存在是什么”之前。",
+    "definition": "治水学的工作假设：以「系统如何存续」为入口，推出可判定的分析——「优先」是入口义，不是排序义。",
     "anchor": "https://zhishuixue.com/glossary.html#sustenance-priority",
     "doi": "https://doi.org/10.5281/zenodo.22783959"
    },
@@ -2744,7 +2744,7 @@
     "tier": "支柱",
     "broader": "模式连续性",
     "partOf": null,
-    "definition": "从静态合规转向动态诊断的治理范式，以模式连续性为本体论基础。",
+    "definition": "从静态合规转向动态诊断的治理范式，以模式连续性为分析框架基础。",
     "anchor": "https://zhishuixue.com/glossary.html#ai-governance",
     "doi": "https://doi.org/10.2139/ssrn.7453298"
    },

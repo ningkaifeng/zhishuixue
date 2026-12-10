@@ -386,7 +386,7 @@
    "en": "Sustenance Priority",
    "anchor": "sustenance-priority",
    "url": "https://zhishuixue.com/glossary.html#sustenance-priority",
-   "definition": "治水学的工作假设：在哲学根本追问中，将“系统如何存续”置于“存在是什么”之前。",
+   "definition": "治水学的工作假设：以「系统如何存续」为入口，推出可判定的分析——「优先」是入口义，不是排序义。",
    "layer": "B",
    "layerName": "本体论",
    "tier": "支柱",
@@ -2484,7 +2484,7 @@
    "en": "AI Governance",
    "anchor": "ai-governance",
    "url": "https://zhishuixue.com/glossary.html#ai-governance",
-   "definition": "从静态合规转向动态诊断的治理范式，以模式连续性为本体论基础。",
+   "definition": "从静态合规转向动态诊断的治理范式，以模式连续性为分析框架基础。",
    "layer": "L",
    "layerName": "应用层",
    "tier": "支柱",
@@ -2498,10 +2498,10 @@
    "doi": "https://doi.org/10.2139/ssrn.7453298",
    "conceptContrast": {
     "traditional": "AI 治理通常指围绕人工智能的开发、部署与使用所建立的制度安排——伦理原则、法律法规、技术标准、风险评估与监管机制；主流路径以合规与风险分级为核心（如欧盟《人工智能法案》、OECD 人工智能原则）。",
-    "dst_full": "AI 治理是从静态合规转向动态诊断的治理范式，以模式连续性为本体论基础：AI 是新的技术浪，规则永远滞后于动力（三浪异步），单纯堆合规清单会陷入语法锁定。治水学主张用结构判断做动态诊断——看边界划在哪、谁在承压、承重件是什么，而不只是问“符不符合条文”。",
+    "dst_full": "AI 治理是从静态合规转向动态诊断的治理范式，以模式连续性为分析框架：AI 是新的技术浪，规则永远滞后于动力（三浪异步），单纯堆合规清单会陷入语法锁定。治水学主张用结构判断做动态诊断——看边界划在哪、谁在承压、承重件是什么，而不只是问“符不符合条文”。",
     "boundary": "两种读法并存；治水学提供的是动态诊断视角，不否定合规路径的必要性。",
     "traditional_en": "AI governance conventionally refers to the institutional arrangements regulating the development, deployment and use of AI — ethical principles, laws, technical standards, risk assessment and supervisory bodies; the mainstream approach centres on compliance and risk tiering (e.g. the EU AI Act, the OECD AI Principles).",
-    "dst_full_en": "AI governance is a paradigm shift from static compliance to dynamic diagnosis, grounded ontologically in pattern continuity: AI is a new technological wave, and rules always lag behind forces (three-wave asynchrony); piling up compliance checklists invites grammatical lock-in. DST argues for dynamic diagnosis through structural judgement — where the boundary is drawn, who bears the pressure, what the load-bearing element is — rather than asking only whether the letter of the rule is met.",
+    "dst_full_en": "AI governance is a paradigm shift from static compliance to dynamic diagnosis, grounded in pattern continuity as an analytical framework: AI is a new technological wave, and rules always lag behind forces (three-wave asynchrony); piling up compliance checklists invites grammatical lock-in. DST argues for dynamic diagnosis through structural judgement — where the boundary is drawn, who bears the pressure, what the load-bearing element is — rather than asking only whether the letter of the rule is met.",
     "boundary_en": "Both readings coexist; DST offers a dynamic-diagnostic perspective without dismissing the necessity of compliance."
    }
   },
