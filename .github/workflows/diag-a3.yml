@@ -1,4 +1,4 @@
-name: Diag article3 desc
+name: Diag article3 desc v2
 on:
   push:
     paths:
@@ -10,25 +10,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Read
-        env:
-          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
         run: |
           python3 - <<'PY'
-          import os, requests
-          H = {"Authorization": "Bearer " + os.environ["ZENODO_TOKEN"]}
-          API = "https://zenodo.org/api/deposit/depositions"
-          for rid in ["24813098", "24643150"]:
-              r = requests.get(API + "/" + rid, headers=H, timeout=90)
+          import requests
+          for rid in ["24813098","24643150"]:
+              r = requests.get("https://zenodo.org/api/records/" + rid, timeout=60)
               if r.status_code != 200:
                   print(rid, "HTTP", r.status_code); continue
-              d = r.json(); m = d.get("metadata") or {}
-              ds = m.get("description") or ""
-              print("ID", rid, "| ver", m.get("version"), "| len", len(ds),
-                    "| 存在论:", ("存在论" in ds), "| 本体论:", ("本体论" in ds))
-              # 打印含关键词的片段
-              import re
-              for kw in ["存在论", "本体论"]:
-                  for mm in re.finditer(kw, ds):
-                      a = max(0, mm.start()-60); b = min(len(ds), mm.end()+60)
-                      print("   ...", ds[a:b].replace("\n"," "))
+              ds = ((r.json().get("metadata") or {}).get("description") or "")
+              print("PUB", rid, "len", len(ds), "| 存在论工作假设:", ("存在论工作假设" in ds), "| 关于系统同一性:", ("关于系统同一性的工作假设" in ds))
           PY
