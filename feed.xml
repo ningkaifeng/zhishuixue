@@ -5,13 +5,22 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
   </author>
   <rights>CC BY 4.0 — 署名「宁凯峰 / 治水学（DST）」即可自由使用</rights>
   <generator uri="https://zhishuixue.com/">build.py</generator>
+  <entry>
+    <title>治水文明与模式连续性——四个关系位置的四千年</title>
+    <link href="https://doi.org/10.5281/zenodo.25111550"/>
+    <id>https://doi.org/10.5281/zenodo.25111550</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <published>2026-12-12T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>一本问「凭什么算同一个文明」的判据之书。历史学讲叙述连续、考古学讲物质连续、文明比较讲类型与阶段、制度经济学讲路径依赖——四种回答都在说「延续了什么」，却很少有人先把「凭什么判同一个」立成待证命题。本书换一个问法：不问什么没变，问有没有断。它给出四个不变项（关系位置）、变化项与断裂期的读法，并明写「什么算证明这本书错了」。全书三部：第一部立判据并与四条研究路径对话，指出共同盲区（把连续当事实、只描述内容不给判据、不处理「断了怎么算」）；第二部用四千年做检验——跨部落协作、周公制礼、百家争鸣、秦汉大一统，经「成功的代价」与王朝周期律、三千年未有之大变局，到新中国成立与改革开放，直至新的洪水换了形态；第三部做普遍化（连续性不是中华文明的专利，与魏特夫「治水专制」说分野），结论收束为一句：连续性是可以被检验的。凡例声明：判同一性不判正当性；起点（跨部落协作，约四千年）是选择不是事实；判模式不判文</summary>
+  </entry>
   <entry>
     <title>治水学论纲·第一篇：从“是什么”到“如何存续”——问题域的一次替换</title>
     <link href="https://doi.org/10.5281/zenodo.22088570"/>
@@ -362,14 +371,5 @@
     <published>2026-11-05T00:00:00Z</published>
     <category term="判例"/>
     <summary>战国赵惠文王时，蔺相如位在廉颇之上，廉颇不服、扬言"我见相如，必辱之"。蔺相如称病避朝、引车避匿，并向舍人点明"强秦不敢加兵于赵，徒以吾两人在""两虎共斗，其势不俱生""先国家之急而后私仇"。廉颇闻之，肉袒负荆、托宾客上门谢罪，两人卒为刎颈之交。核心是：裂痕若只是排序之争，一方造台阶、一方以与伤害同等公开度的方式走台阶，就能从"两虎共斗"扳回"将相和"。</summary>
-  </entry>
-  <entry>
-    <title>B-0040｜纸上谈兵</title>
-    <link href="https://zhishuixue.com/cases/B-0040.html"/>
-    <id>https://zhishuixue.com/cases/B-0040.html</id>
-    <updated>2026-11-04T00:00:00Z</updated>
-    <published>2026-11-04T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>战国长平之战，赵王中秦反间计，凭赵括"名将之子、言兵事天下莫能当"的名声，用他替换坚守不出的老将廉颇。赵奢早已断言"兵，死地也，而括易言之"，蔺相如谏"王以名使括，若胶柱而鼓瑟"，赵母上书"父子异心"，赵王皆不听。赵括代廉颇后悉更约束、改守为攻，被白起断粮围困四十六日，突围被射杀，数十万赵军降后被尽数坑杀。核心是：选将时把"能谈兵"当"能带兵"，用错了尺子。</summary>
   </entry>
 </feed>

@@ -45,6 +45,7 @@
 
 - **治水文明与自主知识体系建设** ｜ v2.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.21753085
 - **治水文明与载体独立性** ｜ v2.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23613864
+- **治水文明与模式连续性——四个关系位置的四千年** ｜ v1.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.25111550
 
 ### AI治理（AI Governance）
 
