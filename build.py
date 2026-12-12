@@ -402,6 +402,11 @@ def render_terms_json(d):
             subs.setdefault(t["broader"], []).append(t["name"])
         if t.get("part_of"):
             parts.setdefault(t["part_of"], []).append(t["name"])
+    # 显式下位：papers.yml 条目可用 hyponyms 字段覆盖 broader 反推（如「位置」含不挂同一 broader 的「杠杆落点」）
+    for t in terms:
+        ex = t.get("hyponyms")
+        if ex:
+            subs[t["name"]] = list(ex)
     items = []
     for t in terms:
         _cc = None

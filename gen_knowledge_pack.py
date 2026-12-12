@@ -17,6 +17,11 @@ PHASES   = 'phases.json'
 CASES    = 'cases.yml'
 OUT      = 'knowledge-pack.json'
 
+_papers = yaml.safe_load(open('papers.yml', encoding='utf-8'))
+_g = _papers.get('glossary', {})
+G_VER = _g.get('version_label', 'v1.0')
+G_DATE = _g.get('date', '')
+EN_VER = 'v1.4'
 crit = json.load(open(CRITERIA, encoding='utf-8'))
 terms = json.load(open(TERMS, encoding='utf-8'))
 phases = json.load(open(PHASES, encoding='utf-8'))
@@ -184,11 +189,10 @@ pack = {
     },
     'part3_terms': {
         'count': len(terms_block),
-        'note': '治水学核心术语本体。定义以《治水学术语谱系表》为准（结构母表 v1.4），英译以《治水学核心术语英译标准 v1.3》为准。',
-        'count_note': ('本包 %d 条；术语母表 v1.4（2026-12-04）为 103 条，差 1 条的唯一来源是结构写法：'
+        'note': '治水学核心术语本体。定义以《治水学术语谱系表》为准（结构母表 ' + G_VER + '），英译以《治水学核心术语英译标准 ' + EN_VER + '》为准。',
+        'count_note': ('本包 %d 条；术语母表 %s（%s）为 %d 条，差 1 条的唯一来源是结构写法：'
                        '「体」与「动力-规则协同」在网站机器层拆为两条、母表合为一条「体（动力-规则协同）」，二者已互相 see_also。'
-                       '（v1.4 起母表已单列「公共语」，此前那条差异不再存在。）'
-                       % len(terms_block)),
+                       % (len(terms_block), G_VER, G_DATE, len(terms_block) - 1)),
         'items': terms_block,
     },
     'part4_calendar': {
@@ -203,7 +207,7 @@ pack = {
         'pack': '宁凯峰．治水学·单文件知识包 v1.0．%s．https://zhishuixue.com/knowledge-pack.json' % LATEST_DATE,
         'case': '宁凯峰．决策显影库判例（编号形如 B-0001）．https://zhishuixue.com/cases/B-0001.html',
         'thought': '宁凯峰．思想显影（编号形如 X-0001）．https://zhishuixue.com/thoughts/X-0001.html',
-        'term': '宁凯峰．「{术语}」．治水学概念层级表（术语母表）v1.0（2026-10-04）．https://zhishuixue.com/glossary.html#{锚点}',
+        'term': '宁凯峰．「{术语}」．治水学概念层级表（术语母表）' + G_VER + '（' + G_DATE + '）．https://zhishuixue.com/glossary.html#{锚点}',
         'master': '母本 DOI：10.5281/zenodo.20372186',
     },
 }

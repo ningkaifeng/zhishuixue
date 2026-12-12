@@ -53,13 +53,13 @@ glossary:
   title: "治水学概念层级表（术语母表）"
   title_en: "DST Master Term Table (Concept Hierarchy)"
   version: "1.5"
-  version_label: "v1.5"
-  date: "2026-12-04"
+  version_label: "v1.6"
+  date: "2026-12-13"
   license: "CC BY 4.0"
   definition_anchor: "治水学术语谱系表"
   translation_anchor: "治水学核心术语英译标准 v1.3"
   citation_key: "ning2026dstterms"
-  basis: "母表 v1.5 共 103 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 104 条——两种写法同构，不冲突"
+  basis: "母表 v1.6 共 107 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 108 条——两种写法同构，不冲突"
 
 # ------------------------------------------------------------
 #  治水历（定位刻度 · 把混沌劈开的语法）
@@ -927,6 +927,7 @@ terms:
   - {anchor: sustenance-priority, cat: "B · 本体论", code: "DST-B-11", name: "存续优先", en: "Sustenance Priority", desc: "治水学的工作假设：以「系统如何存续」为入口，推出可判定的分析——「优先」是入口义，不是排序义。", level: "B", tier: "支柱", broader: "存续", part_of: "三条命题", doi: "10.5281/zenodo.22783959"}
   - {anchor: perpetuity-of-flood, cat: "B · 本体论", code: "DST-B-12", name: "洪水永恒", en: "the Perpetuity of Flood", desc: "洪水（失序压力）永远存在、不可根除——治水的前提认知。", level: "B", tier: "支柱", broader: "洪水", part_of: "三条命题", doi: "10.5281/zenodo.22783959"}
   - {anchor: practice-precedence, cat: "B · 本体论", code: "DST-B-13", name: "治水实践先在", en: "the Primacy of Sustenance Practice", desc: "实践是理解存续相关属性的构成性方式，系统的存续属性在治水实践中生成并维持。", level: "B", tier: "支柱", broader: "治水实践", part_of: "三条命题", doi: "10.5281/zenodo.22789922"}
+  - {anchor: position, cat: "B · 本体论", code: "DST-B-14", name: "位置", en: "Position", desc: "在一个已指定的边界内，必须由某个承载物填充、且其填充状态改变系统存续结果的结构槽位。位置不等于填充物：换掉填充物，位置仍在；位置空着，系统出问题。位置相对于边界存在，边界一移，位置重新排布。", level: "B", tier: "核心", broader: "结构", part_of: "", doi: "10.5281/zenodo.23056450", hyponyms: ["承压位置", "功能位置", "关系位置", "主体位置", "杠杆落点（即杠杆位置）"]}
   - {anchor: three-waves, cat: "C · 动力层", code: "DST-C-01", name: "三浪", en: "the Three Waves", desc: "三种普适动能——突破性动能、稳定性动能、方向性动能；“技术浪／制度浪／思想浪”是隐喻命名，非定义本身。", level: "C", tier: "核心", broader: "体", part_of: "", doi: "10.5281/zenodo.22795174"}
   - {anchor: breakthrough-force, cat: "C · 动力层", code: "DST-C-02", name: "突破性动能", en: "Breakthrough Force", desc: "三浪之一：提供“能改变”的能力，服从累积-加速逻辑，变动周期以月-季计。", level: "C", tier: "延伸", broader: "三浪", part_of: "三浪", doi: "10.5281/zenodo.22795174"}
   - {anchor: stability-force, cat: "C · 动力层", code: "DST-C-03", name: "稳定性动能", en: "Stability Force", desc: "三浪之一：提供“能持续”的能力，服从程序-周期逻辑，变动周期以年-十年计。", level: "C", tier: "延伸", broader: "三浪", part_of: "三浪", doi: "10.5281/zenodo.22795174"}
@@ -945,7 +946,7 @@ terms:
   - {anchor: three-typenames, cat: "D · 规则层", code: "DST-D-05", name: "疏浚型／方舟型／祭祀型", en: "dredging-type / arking-type / sacrificing-type", desc: "特征层（相）的三种形容词性特征表现，按三元操作归类。", level: "D", tier: "延伸", broader: "相", part_of: "三元", doi: "10.5281/zenodo.23113642"}
   - {anchor: three-phase-operations, cat: "D · 规则层", code: "DST-D-06", name: "三元操作", en: "the Three Phase-Operations", desc: "三元作为规则层操作（动词性）的面相：疏浚／方舟／祭祀。", level: "D", tier: "延伸", broader: "三元", part_of: "", doi: "10.5281/zenodo.22805434"}
   - {anchor: three-phase-characteristics, cat: "D · 规则层", code: "DST-D-07", name: "三元特征", en: "the Three Phase-Characteristics", desc: "三元作为特征层（形容词性）的面相：疏浚型／方舟型／祭祀型。", level: "D", tier: "延伸", broader: "相", part_of: "", doi: "10.5281/zenodo.23113642"}
-  - {anchor: public-terms, cat: "D · 规则层", code: "DST-D-09", name: "公共语：源头改造／底线守护／共识凝聚", en: "Source Transformation / Boundary Safeguarding / Consensus Cohesion", desc: "三元的对外公共语言。内部语汇为疏浚／方舟／祭祀，向外表述时改用公共语，避免隐喻外衣造成理解障碍；两套表述所指同一组逻辑位置，不是两套理论。", level: "D", tier: "延伸", broader: "三元", part_of: "三元", doi: "10.5281/zenodo.22805433"}
+  - {anchor: public-terms, cat: "D · 规则层", code: "DST-D-09", name: "公共语：源头改造／底线守护／共识凝聚", en: "Source Transformation / Boundary Safeguarding / Consensus Cohesion", desc: "三元的对外公共语言。内部语汇为疏浚／方舟／祭祀，向外表述时改用公共语，避免隐喻外衣造成理解障碍；两套表述所指同一组功能位置，不是两套理论。", level: "D", tier: "延伸", broader: "三元", part_of: "三元", doi: "10.5281/zenodo.22805433"}
   - {anchor: rule-layer, cat: "D · 规则层", code: "DST-D-08", name: "规则层", en: "Rule Layer", desc: "规则对动力施加约束引导的层级——即三元。", level: "D", tier: "延伸", broader: "体", part_of: "", doi: "10.5281/zenodo.22842961"}
   - {anchor: layered-asynchrony, cat: "E · 动力学病理", code: "DST-E-01", name: "分层异步", en: "Layered Asynchrony", desc: "动力层与规则层之间结构性的非同步耦合：传导时间差恒大于零且不可消除，使动态适配无法完全闭合。其来源是传导时间差，三浪异步只是充分条件之一。", level: "E", tier: "核心", broader: "动力-规则共生", part_of: "", doi: "10.5281/zenodo.22842961"}
   - {anchor: response-gap, cat: "E · 动力学病理", code: "DST-E-02", name: "响应缺口", en: "Response Gap", desc: "规则层完成有效响应所需周期，超过系统承受而不发生核心功能损害的时间窗口的部分。响应缺口天然非负——超过窗口才有缺口。", level: "E", tier: "支柱", broader: "分层异步", part_of: "", doi: "10.5281/zenodo.22884352"}
@@ -1010,11 +1011,14 @@ terms:
   - {anchor: anchor, cat: "I · 方法论层", code: "DST-I-11", name: "锚点", en: "Anchor", desc: "在全面失序中，100% 由自己掌控、绝对不可被外界剥夺的核心进程或原点。", level: "I", tier: "延伸", broader: "加减法", part_of: "", doi: "10.5281/zenodo.22821827"}
   - {anchor: addition-subtraction, cat: "I · 方法论层", code: "DST-I-12", name: "加减法", en: "Addition and Subtraction", desc: "先清淤再筑堤、先减负再扩容的秩序重建策略，减法永远先于加法。", level: "I", tier: "支柱", broader: "破局", part_of: "", doi: "10.5281/zenodo.22821827"}
   - {anchor: snowball-effect, cat: "I · 方法论层", code: "DST-I-13", name: "滚雪球", en: "Snowball Effect", desc: "用系统性正反馈而非意志力，推动微小改变持续放大、自我强化的过程。", level: "I", tier: "延伸", broader: "加减法", part_of: "", doi: "10.5281/zenodo.22821827"}
+  - {anchor: functional-position, cat: "I · 方法论层", code: "DST-I-14", name: "功能位置", en: "Functional Position", desc: "三浪在系统中各自承担的不可替代作用：产生改变、维持秩序、给出方向。判法：去掉它，系统会以哪种方式失败——动不了、留不住、白忙。旧称「逻辑位置」，v1.6 起废弃（「逻辑」易被读成「逻辑上必然如此」，而这一格判的是「这股力在系统里干什么」）。常见误用：拿承载物当功能位置——看到技术判突破、看到制度判稳定。", level: "I", tier: "支柱", broader: "位置", part_of: "", doi: "10.5281/zenodo.22795174"}
+  - {anchor: relational-position, cat: "I · 方法论层", code: "DST-I-15", name: "关系位置", en: "Relational Position", desc: "不依赖具体的人与条文而存在的关系槽位。《治水文明与模式连续性》的四个不变项，即四个关系位置。判法：拿掉具体的人与制度，这个关系还在不在。与功能位置的分野——功能位置问「这股力在干什么」，关系位置问「这组关系还在不在」。", level: "I", tier: "支柱", broader: "位置", part_of: "", doi: "10.5281/zenodo.25111550"}
+  - {anchor: subject-position, cat: "I · 方法论层", code: "DST-I-16", name: "主体位置", en: "Subject Position", desc: "承压位置上做出决断的那一个环节。感知与决断可以不在同一个人身上：承压位置是「谁疼」，主体位置是「谁决定」。", level: "I", tier: "延伸", broader: "承压位置", part_of: "", doi: "10.5281/zenodo.22698810"}
   - {anchor: dst-interface, cat: "J · 接口层", code: "DST-J-01", name: "治水学接口", en: "DST Interface", desc: "显影库中每条判例所挂的治水学归位接口（术语 + 通俗角度）。", level: "J", tier: "延伸", broader: "三元", part_of: "索引", doi: "10.5281/zenodo.22698810"}
-  - {anchor: leverage-point, cat: "J · 接口层", code: "DST-J-02", name: "杠杆落点", en: "Leverage Point", desc: "显影库中每条判例所标注的杠杆位置。", level: "J", tier: "延伸", broader: "破局", part_of: "索引", doi: "10.5281/zenodo.22698810"}
+  - {anchor: leverage-point, cat: "J · 接口层", code: "DST-J-02", name: "杠杆落点", en: "Leverage Point", desc: "显影库中每条判例所标注的杠杆落点，即杠杆位置。", level: "J", tier: "延伸", broader: "破局", part_of: "索引", doi: "10.5281/zenodo.22698810"}
   - {anchor: category, cat: "J · 接口层", code: "DST-J-03", name: "归目", en: "Category", desc: "显影库判例的归类目录。", level: "J", tier: "延伸", broader: "显影法", part_of: "索引", doi: "10.5281/zenodo.22698810"}
   - {anchor: ai-governance, cat: "L · 应用层", code: "DST-K-01", name: "AI治理", en: "AI Governance", desc: "从静态合规转向动态诊断的治理范式，以模式连续性为分析框架基础。", level: "L", tier: "支柱", broader: "模式连续性", part_of: "", doi: "10.2139/ssrn.7453298", traditional: "AI 治理通常指围绕人工智能的开发、部署与使用所建立的制度安排——伦理原则、法律法规、技术标准、风险评估与监管机制；主流路径以合规与风险分级为核心（如欧盟《人工智能法案》、OECD 人工智能原则）。", traditional_en: "AI governance conventionally refers to the institutional arrangements regulating the development, deployment and use of AI — ethical principles, laws, technical standards, risk assessment and supervisory bodies; the mainstream approach centres on compliance and risk tiering (e.g. the EU AI Act, the OECD AI Principles).", dst_full: "AI 治理是从静态合规转向动态诊断的治理范式，以模式连续性为分析框架：AI 是新的技术浪，规则永远滞后于动力（三浪异步），单纯堆合规清单会陷入语法锁定。治水学主张用结构判断做动态诊断——看边界划在哪、谁在承压、承重件是什么，而不只是问“符不符合条文”。", dst_full_en: "AI governance is a paradigm shift from static compliance to dynamic diagnosis, grounded in pattern continuity as an analytical framework: AI is a new technological wave, and rules always lag behind forces (three-wave asynchrony); piling up compliance checklists invites grammatical lock-in. DST argues for dynamic diagnosis through structural judgement — where the boundary is drawn, who bears the pressure, what the load-bearing element is — rather than asking only whether the letter of the rule is met.", boundary: "两种读法并存；治水学提供的是动态诊断视角，不否定合规路径的必要性。", boundary_en: "Both readings coexist; DST offers a dynamic-diagnostic perspective without dismissing the necessity of compliance."}
-  - {anchor: burden-bearing-position, cat: "I · 方法论层", code: "DST-K-02", name: "承压位置", en: "Burden-Bearing Position", desc: "必须为错误后果负责的结构性位置，该位置的判断不可委托给 AI。", level: "I", tier: "支柱", broader: "结构", part_of: "", doi: "10.5281/zenodo.22698810"}
+  - {anchor: burden-bearing-position, cat: "I · 方法论层", code: "DST-K-02", name: "承压位置", en: "Burden-Bearing Position", desc: "必须为错误后果负责、且无法退出的结构性位置。该位置的判断只能由承担后果者作出。判法——这个位置上的判断错了，后果落在谁身上？那个人能不能退出？", level: "I", tier: "支柱", broader: "位置", part_of: "", doi: "10.5281/zenodo.22698810"}
 
 # rebuild-trigger-2
 
