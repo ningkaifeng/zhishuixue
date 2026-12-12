@@ -1,0 +1,35 @@
+name: Verify Zenodo aks3
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - ".github/workflows/verify-aks3.yml"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Verify record
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import os, requests
+          H={"Authorization":"Bearer "+os.environ["ZENODO_TOKEN"]}
+          j=requests.get("https://zenodo.org/api/deposit/depositions/25111551",headers=H,timeout=120).json()
+          md=j.get("metadata",{})
+          print("title:",md.get("title"))
+          print("type:",md.get("upload_type"),"/",md.get("publication_type"))
+          print("version:",md.get("version"),"| date:",md.get("publication_date"),"| lang:",md.get("language"),"| lic:",md.get("license"))
+          print("doi:",j.get("doi"),"| concept:",j.get("conceptdoi"))
+          print("files:",[(f.get("filename"),f.get("filesize")) for f in j.get("files",[])])
+          print("keywords:",md.get("keywords"))
+          print("related:",[(x.get("identifier"),x.get("relation")) for x in md.get("related_identifiers",[])])
+          print("desc_len:",len(md.get("description") or ""))
+          EOF
