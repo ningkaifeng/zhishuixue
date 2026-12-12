@@ -86,7 +86,7 @@
 | [llms.txt](https://zhishuixue.com/llms.txt) | 整站说明书（索引层，先读这个） |
 | [llms-full.txt](https://zhishuixue.com/llms-full.txt) | 全量内容（判据 + 判例 + 术语 + 治水历） |
 | [knowledge-pack.json](https://zhishuixue.com/knowledge-pack.json) | 结构化全量包（JSON） |
-| [terms.json](https://zhishuixue.com/terms.json) | 术语本体（100 条） |
+| [terms.json](https://zhishuixue.com/terms.json) | 术语本体（108 条） |
 | [criteria.json](https://zhishuixue.com/criteria.json) | 结构显影判据 |
 | [service.json](https://zhishuixue.com/service.json) | 服务契约（给 AI 的调用定义） |
 | [phases.json](https://zhishuixue.com/phases.json) | 治水历（18 格定位刻度） |
