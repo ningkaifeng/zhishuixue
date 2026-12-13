@@ -1,0 +1,25 @@
+name: Amend aks3 keywords
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/aks3-amend/**"
+  workflow_dispatch:
+
+jobs:
+  amend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Amend
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/aks3-amend/amend_keywords.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/aks3-amend/amend_result.json || true
