@@ -23,7 +23,7 @@ jobs:
           python3 - <<'EOF'
           import os, requests
           H={"Authorization":"Bearer "+os.environ["ZENODO_TOKEN"]}
-          j=requests.get("https://zenodo.org/api/deposit/depositions/25151540",headers=H,timeout=120).json()
+          j=requests.get("https://zenodo.org/api/deposit/depositions/25177334",headers=H,timeout=120).json()
           md=j.get("metadata",{})
           print("title:",md.get("title"))
           print("type:",md.get("upload_type"),"/",md.get("publication_type"))
