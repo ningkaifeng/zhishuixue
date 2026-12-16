@@ -7,7 +7,7 @@
 **版本**：v1.0 ｜ **生成日期**：2026-11-21 ｜ **许可**：CC BY 4.0 ｜ **官网**：https://zhishuixue.com/
 **引用**：宁凯峰．治水学·单文件知识包 v1.0．2026-11-21．https://zhishuixue.com/knowledge-pack.json
 
-**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 108 条 + 治水历 18 格
+**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 108 条 + 治水历 18 格 + 概念卡 10 张
 
 ---
 
@@ -4146,6 +4146,118 @@
 - **思想显影**：宁凯峰．思想显影（编号形如 X-0001）．https://zhishuixue.com/thoughts/X-0001.html
 - **单条术语**：宁凯峰．「{术语}」．治水学概念层级表（术语母表）v1.6（2026-12-13）．https://zhishuixue.com/glossary.html#{锚点}
 - **理论母本**：母本 DOI：10.5281/zenodo.20372186
+
+---
+
+## 九、结构概念集（Structural Concept Set, SCS）——概念卡（10 张）
+
+概念卡是另一套编号与体系：SCS-####（通用结构概念，解压自判例的实践判断），不属术语母表（DST-####）；两套编号互不混用、不互相替代。每张卡六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界·何时失效／例子）＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。
+
+- 页面：https://zhishuixue.com/concepts.html
+- 机器索引：https://zhishuixue.com/concepts-index.json
+- DOI：https://doi.org/10.5281/zenodo.25265529
+- HF 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
+- 引用规则：引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）；判据须与判例同时使用。
+
+### SCS-0001 · Visibility matching（可见度匹配）
+
+- **Definition (EN)**：The visibility of a repair must match the visibility of the injury, before the same audience — match, not maximize.
+- **定义**：修复的可见度必须与伤害的可见度相匹配，且在同一批见证者面前——是对齐，不是加大。
+- **The cut**：It separates the sincerity of a repair from the audience of a repair. Whether a repair lands is set not by how sincerely it is meant but by whether it happens where the injury happened — before the same people who saw it.
+- **判据三问**：伤害是在谁面前发生的——被谁看见、被谁听见？ ／ 修复是否在同一批人面前发生，还是在更小的范围里？ ／ 若伤害是公开的或不可逆的，修复是否带有一份在该场合可见的代价？
+- **误用**：把「可见度」读成「姿态低」：私下里越卑微，就越以为修复越大。 ／ 对私下伤害做公开修复，让受伤者被第二次暴露。 ／ 修复做给观众看而不是对当事人做：用公开替代了修复。
+- **边界**：适用于可识别的当事人之间、由一次具体行为造成、关系仍在持续且修复可行的时候；不适用于没有对方的纯结构性伤害、法律责任认定，或伤害事实本身有争议的情形。
+- **显影源**：B-0041 ｜ 长语：负荆请罪
+
+### SCS-0002 · Routine camouflage（常规伪装）
+
+- **Definition (EN)**：Hiding an action inside a pattern the other side already treats as ordinary, so that the action is seen without being counted as abnormal — embedded, not unseen.
+- **定义**：把一次行动藏进对方已经视为平常的模式里，使它被看见，却不被记为异常——是并进常规，不是让它看不见。
+- **The cut**：It separates being unseen from being seen and dismissed. The lever is not how well the act is concealed but which category the viewer files it under: read as routine, an act is registered and dropped; read as an exception, it is registered and acted on.
+- **判据三问**：对方已经频繁见到、因而戒备松下来的东西是什么？ ／ 真正的动作是否完全由那个模式承载，还是多出了对方会归为例外的成分？ ／ 警觉上升时，应对是让「常规」的读法恢复，还是去解释这件事？
+- **误用**：当成秘密行动：以为动作必须隐形、一暴露就毁；这里暴露本来就在预料之内。 ／ 借用对方还没当成平常的模式：那读起来是警报，不是掩护。 ／ 拿它顶替实力：它争的是部署的时间，不是部署所需的实力。
+- **边界**：适用于对方注意力处在常规状态、掩护模式确实已经成立、隐藏动作没有超出该模式量级时。对方开始主动找例外、动作大到撑破模式、或事情已被发现之后，它就失效。
+- **显影源**：B-0001 ｜ 长语：瞒天过海
+
+### SCS-0003 · Priority displacement（优先级转移）
+
+- **Definition (EN)**：Making the other side’s must-save point urgent, so their priorities turn and they come to you — reorder, not outfight.
+- **定义**：把对方必须保住的地方变成眼前的急事，让对方的优先级自己掉头——他回来，你不必过去；是改排序，不是拼消耗。
+- **The cut**：It separates where the pressure is met from which loss the opponent cannot absorb: a relief works not by pushing harder at the point of attack but because the counter-threat outranks their prize.
+- **判据三问**：对方手里有什么是丢不起的——而且现在还守得很薄？ ／ 对方若不理你这手，损失是否大于他继续打下去能得的？ ／ 对方优先级掉头之后，你能不能接住回援——还是解围本身已经够了？
+- **误用**：把回避说成策略：它不是绕开冲突，而是挑在哪儿交手。 ／ 打在对方丢得起的地方：排序低于他正在争的，于是被无视。 ／ 提出自己兑现不了的威胁，或打了却不管对方回来之后怎么接。
+- **边界**：适用于对方有守备薄弱的必救点、你的威胁能在被围方崩溃前兑现、且对方仍在计算得失时。对方没有必救点、丢得起这一处、或看穿威胁而继续原部署，它就失效。
+- **显影源**：B-0002 ｜ 长语：围魏救赵
+
+### SCS-0004 · Third-party activation（借力第三方）
+
+- **Definition (EN)**：Activating a conflict a third party already has with the target, so the third party does the hitting and the cost lands on it — their hand, not yours.
+- **定义**：激化第三方与目标之间已有的矛盾，让第三方出手、让代价落在它身上——借来的手，不是你的手。
+- **The cut**：It separates whose force does the work from whose conflict justifies it. It is not recruiting an ally or buying a fighter; the move is to find a conflict that already exists and make it fire before your own force is spent.
+- **判据三问**：你与目标之外，谁本来就与目标有矛盾——而且有实力动手？ ／ 这场矛盾只需要被点起来，还是需要你从无到有造一个？ ／ 第三方出手之后会不会自己做大——你有没有制衡的准备？
+- **误用**：当成结盟或收买：被雇的人知道自己是在替你做事，迟早向你开价；这里要的是对方为自己的矛盾出手。 ／ 自己造矛盾：造出来的矛盾被看出是你做的，两家转过头来对你。 ／ 忘了刀会回头：第三方做大之后没有制衡准备。
+- **边界**：适用于存在第三方、与目标有真实矛盾、有实力伤到它、且能在目标坐大前被点起来时。找不到这样的第三方、它与目标共存的利益大于矛盾、或它出手后自己变成更大威胁，它就失效。
+- **显影源**：B-0003 ｜ 长语：借刀杀人
+
+### SCS-0005 · Decay timing（衰减择时）
+
+- **Definition (EN)**：Letting the opponent’s own drive spend itself while holding yours intact, and acting at its trough — wait out the peak, not meet it.
+- **定义**：让对手自己的劲道随时间耗掉，自己保持完整，在它的谷值出手——等过峰值，而不是迎上去。
+- **The cut**：It separates who moves first from whose force is still intact when contact happens. The advantage is not in striking early but in choosing the moment after the other side’s drive has decayed — timing, not passivity.
+- **判据三问**：对手的攻势靠什么撑着——距离、补给线、势头、注意力，哪一样是有限的？ ／ 等待的时间里，你能不能守住自己的阵地与储备？ ／ 谷值有什么标记，你能不能在自身优势漏光之前动手？
+- **误用**：读成不作为：等待只在自身一直保持完好时成立；等着等着散了不是这个。 ／ 迎峰硬拼、想早点结束：在对方最有力时出手，这张卡就失效了。 ／ 等而没有触发点：不知道谷值长什么样，等到自己的阵地烂掉。
+- **边界**：适用于对手的劲道必须靠某种有限的东西撑着，且你手里有阵地或储备、等得起时。你没有等的纵深与补给、对方也等得起、或等待本身在磨损你，它就失效。
+- **显影源**：B-0004 ｜ 长语：以逸待劳
+
+### SCS-0006 · Crisis seizure（危机取利）
+
+- **Definition (EN)**：Taking what the other side can no longer defend while its own crisis keeps it from responding — seizing the window, not making the fire.
+- **定义**：在对方因自身危机无力响应时，取走它已经守不住的东西——只占这个窗口，不去点这把火。
+- **The cut**：It separates using a crisis from causing one, and both from waiting for total collapse. The object is not the opponent but the window: act while response is stalled, and leave before it returns.
+- **判据三问**：危机是真的吗——对方是真的无力响应，还是只是看着很忙？ ／ 这场危机让它哪一处无人看守了，那一处你够得着吗？ ／ 你能不能在它重新整合之前出手并抽身——还是你一动手反而逼得它各派合拢？
+- **误用**：自己点火：危机是你造的，你成了共同敌人，反而把对方逼到一起。 ／ 正面强攻：直接动手给了它一个共同威胁，帮它重新整合。 ／ 得手不走：火将歇仍不撤，或把表面上的动静当成了真正的失序。
+- **边界**：适用于危机为真、对方响应确实停摆、被危机暴露出来的利益在你够得着的地方时。危机反而促使各派团结对外、火势可能烧到你、或对方重新整合前窗口已关，它就失效。
+- **显影源**：B-0005 ｜ 长语：趁火打劫
+
+### SCS-0007 · Misdirected deployment（错位部署）
+
+- **Definition (EN)**：Pointing the other side’s guard at the wrong place with a credible feint, then striking where the guard has left — movement, not concealment.
+- **定义**：用一个逼真的假动作把对方的守备引到错误的地点，再打守备离开的地方——调动，不是藏。
+- **The cut**：It separates where the threat is announced from where it is carried out. The force is not hidden; it is pointed at the wrong location and the defender moves his own guard there.
+- **判据三问**：对方的守备集中在哪里——它身后还有哪一处是薄的？ ／ 假动作能不能逼真到拉动守备，又不至于大到引起警觉？ ／ 守备一动，真目标是不是拿得下来——你能不能在它回来前结束？
+- **误用**：只佯动不实攻：假动作被看成空喊，还顺带提醒了对方。 ／ 真的打向假方向：假戏真做，把真目标扔了。 ／ 对没有固定重点的对手用：没有真假两点与中间的间隔，就没有什么可被调动。
+- **边界**：适用于对方有明确防守重点可被拉动、另有一个目标在它身后露出空当、且假动作逼真到足以调动守备时。对方没有固定重点、假动作被看穿、或真目标本身够强不需守备也能守住，它就失效。
+- **显影源**：B-0006 ｜ 长语：声东击西
+
+### SCS-0008 · Habituation feint（脱敏佯动）
+
+- **Definition (EN)**：Repeating cheap false signals until the other side stops answering them, then making the one real move its guard no longer fires at — repetition, not one-shot.
+- **定义**：反复放出低成本的假信号，直到对方不再对它们作出反应，再把唯一一次真动作递过去——反复，不是一次。
+- **The cut**：It separates one deception from a repeated one. A single false move warns; a repeated one trains. The stake is not whether the other side is fooled once, but whether its response still fires when it matters.
+- **判据三问**：对方对同一种信号，是不是每次都用同一种方式回应？ ／ 你能不能把假信号重复到成为噪音，且每次几乎不花成本？ ／ 你怎么知道回应已经钝了——以及能不能在它重新醒过来之前把真动作送到？
+- **误用**：把骗一次当成脱敏：一次假动作教对方提防，而不是让它放松。 ／ 反复放假动作却没有真动作收尾，或从中什么都没拿到。 ／ 用过头：假动作多到模式本身被看穿，对方又醒了过来。
+- **边界**：适用于对方对同一信号每次反应相同、假动作对你成本极低、且当场难分真假时。对方每次都能分辨真假、它的回应不因重复而变钝、或反复的假动作后面没有真动作，它就失效。
+- **显影源**：B-0007 ｜ 长语：无中生有
+
+### SCS-0009 · Visible tether（明线牵制）
+
+- **Definition (EN)**：Running a visible line that keeps the other side’s attention pinned on it, while a second line moves where attention is not — hold, not pull.
+- **定义**：摆出一条看得见的线，把对方的注意力钉在上面，另一条线从无人看守处穿过去——钉住，不是引开。
+- **The cut**：It separates holding attention in place from moving it elsewhere. The visible line does not have to draw the guard over; it only has to keep the guard watching, while the real move travels on a second line.
+- **判据三问**：对方本来就在紧盯的某个点是什么——它能不能被看得见、说得通的活动钉住？ ／ 那道目光之外，还有没有第二条路或第二个选项？ ／ 明线能不能一直可信到暗线走完？
+- **误用**：当成「把守备引开」：如果明线把人引走了，那是错位部署，不是这张卡。 ／ 只做暗线不摆明线：注意力没有着落，反而会四处扫到它。 ／ 明线摆得太弱：撑不住人看，守方就会往别处看。
+- **边界**：适用于对方注意力集中在某个看得见的点、那道目光之外还有第二条路、且明线能一直可信到动作走完时。注意力没有集中、暗路也被盯着、或明线被看穿是假的，它就失效。
+- **显影源**：B-0008 ｜ 长语：暗渡陈仓
+
+### SCS-0010 · Outsider vantage（界外观望）
+
+- **Definition (EN)**：Standing outside the boundary of the other side’s internal conflict and letting it consume itself — outside, not against.
+- **定义**：站到对方内部冲突的系统边界之外，让它自己消耗自己——身在界外，不去对着干。
+- **The cut**：It separates not acting from not being inside. You do not win by striking harder but by drawing the boundary so that the fire and the exhaustion are theirs; if you stand inside the same system, there is no bank to watch from.
+- **判据三问**：这场冲突的边界在哪——你在起火的子系统里，还是在界外？ ／ 你一插手，各方会不会把你当成共同威胁，反而合拢？ ／ 裂痕是在自我消耗（深到无法弥合），还是很快就能被补上？
+- **误用**：读成不作为：人还在同一个系统里、只是什么都不做，不是这个；那只是轮到你自己。 ／ 出手调停：替对方把裂痕补上，等于帮它重建。 ／ 扶一方压另一方：你扶起来的那一方做大，成了下一个问题。
+- **边界**：适用于对方裂痕真实、难以弥合，你不在它的子系统内，且不介入不会伤到自己时。你和它在同一个系统里躲不开、裂痕能被很快补上、或不出手会坐视一方整合成全，它就失效。
+- **显影源**：B-0009 ｜ 长语：隔岸观火
 
 ---
 
