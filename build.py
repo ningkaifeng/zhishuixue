@@ -478,7 +478,7 @@ def render_terms_json(d):
             "⚠️ 无 conceptContrast 字段的术语，表示尚未收录对照，不等于该术语没有边界——"
             "读取时不得仅据 definition 单项把该术语外推到其他语境。"
             "已收录：治水学、文明、国家、自主知识体系、民族、文明比较、结构、AI治理。"),
-        "conceptSetNote": ("结构概念集（Structural Concept Set, SCS）是另一套编号与体系：概念卡 SCS-####｜"
+        "conceptSetNote": ("结构概念集（Structural Concept Set, SCS）是另一套编号与体系：概念卡 SCS-####"
                            "（通用结构概念，解压自判例，英文主稿＋中文对照），不属本术语表、不在本表内。"
                            "两套编号互不混用、不互相替代；同一词若两侧都有，各自以本体系编号与锚点引用。"
                            "入口见 conceptSetUrl。"),
