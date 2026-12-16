@@ -478,6 +478,11 @@ def render_terms_json(d):
             "⚠️ 无 conceptContrast 字段的术语，表示尚未收录对照，不等于该术语没有边界——"
             "读取时不得仅据 definition 单项把该术语外推到其他语境。"
             "已收录：治水学、文明、国家、自主知识体系、民族、文明比较、结构、AI治理。"),
+        "conceptSetNote": ("结构概念集（Structural Concept Set, SCS）是另一套编号与体系：概念卡 SCS-####｜"
+                           "（通用结构概念，解压自判例，英文主稿＋中文对照），不属本术语表、不在本表内。"
+                           "两套编号互不混用、不互相替代；同一词若两侧都有，各自以本体系编号与锚点引用。"
+                           "入口见 conceptSetUrl。"),
+        "conceptSetUrl": base + "concepts.html",
         "terms": items,
     }
     return json.dumps(obj, ensure_ascii=False, indent=1) + "\n"
@@ -2285,6 +2290,8 @@ def render_glossary_html(d):
     L.append("<h1>治水学（DST）核心术语表</h1>")
     L.append(f'<p class="intro">《{_g_title}》{_g_ver} ｜ {_g_date} ｜ 按 A–L 层级组织；🔴核心 / 🟡支柱 / ⚪延伸。概念图谱见 <a href="{base}graph.html">graph.html</a>。</p>')
     L.append(f'<p style="margin:0 0 16px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;border-radius:3px;font-size:0.86em;color:#555;">这一页服务于最小坐标 <b>第③步「站位置」</b>——六格是位置不是东西；这里的「三浪／三元／体／相」就是那些位置的名称与边界 · <a href="{base}mincoord.html">回最小坐标（四步）</a></p>')
+    if load_scs():
+        L.append(f'<p style="margin:0 0 16px;padding:8px 12px;background:#f7f7f8;border-left:3px solid #d0d0d5;border-radius:3px;font-size:0.86em;color:#555;">另有一套编号不同的体系：<a href="{base}concepts.html"><b>结构概念集（Structural Concept Set）</b></a>——概念卡 SCS-####（通用结构概念，解压自判例）。它不是治水学术语（DST-####）；两套编号互不混用、不互相替代，本表不设 SCS 条目。</p>')
     _byterm = cases_by_term(d)
     _seen = set()
     for t in terms:
@@ -2330,6 +2337,8 @@ def render_glossary_md(d):
              + (f' ｜ 定义锚点：{_g["definition_anchor"]}｜英译锚点：{_g["translation_anchor"]}' if _g.get("definition_anchor") else ""))
     L.append(f'> 本术语表由独立研究者宁凯峰（ORCID: {d["person"]["orcid"]}）维护，为治水学理论体系的核心概念提供机器可读的标准化定义。')
     L.append(f"> 主页：{base}")
+    if load_scs():
+        L.append(f"> 另见：结构概念集（Structural Concept Set, SCS）——概念卡 SCS-####，是另一套编号与体系，不属本术语表：{base}concepts.html")
     L.append("")
     L.append("---")
     for i, c in enumerate(order):

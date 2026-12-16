@@ -178,6 +178,7 @@ pack = {
         '10. 若要理解「一套体系／理论／方案如何回答存续问题」，用 part5_thoughts（五段框架），不要用 part2_cases 的六要素去量体系——六要素会问不出「承压者是谁」。反之，量具体事件不要用五段，五段会多出一句没有落点的判断。',
         '11. 引用思想显影时须连同其「剩余物」声明一并引用，并不得据此评价该思想的高低。',
         '12. 判断这套语法本身何时失效，用 part1_criteria.failure_boundaries：F1 模式断裂（系统层）／F2 功能损害累积（后果层）／F3 语法失效（工具层）。任何一条被触及，说明语法本身需要改，不是某个案例判错；F3 累积到 3 例即触发修订。另注意 part1_criteria.calibration：2026-11-19 起「元理论／存在论事实／第一哲学问题／可证伪条件」四项表述改按层级校准读。',
+        '13. 若要找某个通用结构概念（如 visibility matching／可见度匹配）的用法、判据三问、误用与失效边界，用 part6_concepts（结构概念集 SCS-####）。它解压自判例，与 part3_terms（治水学术语 DST-####）是两套编号，互不混用、不互相替代；引用概念卡须连同其判例编号（如 SCS-0001 ← B-0041）。',
     ],
 
     'part1_criteria': crit_block,
@@ -249,6 +250,31 @@ pack['part5_thoughts'] = {
     'count': len(th_block),
     'items': th_block,
 }
+
+# ---------- ⑥ 结构概念集（SCS · 概念卡）----------
+_scs_cards = []
+if __import__('os').path.exists('scs-cards.jsonl'):
+    for _ln in io.open('scs-cards.jsonl', encoding='utf-8'):
+        if _ln.strip():
+            _scs_cards.append(json.loads(_ln))
+    _scs_cards.sort(key=lambda x: x.get('id', ''))
+pack['part6_concepts'] = {
+    'name': '结构概念集（Structural Concept Set, SCS）——概念卡',
+    'note': ('概念卡是另一套编号与体系：SCS-####（通用结构概念，解压自判例的实践判断），'
+             '不属术语母表（DST-####）；两套编号互不混用、不互相替代。'
+             '每张卡六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界·何时失效／例子）'
+             '＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。'),
+    'citeRule': '引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）；判据须与判例同时使用。',
+    'citeFormat': 'Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set (SCS). Zenodo. https://doi.org/10.5281/zenodo.25265529',
+    'version': 'v1.0', 'batch': 1, 'date': '2026-12-16',
+    'url': 'https://zhishuixue.com/concepts.html',
+    'index': 'https://zhishuixue.com/concepts-index.json',
+    'doi': 'https://doi.org/10.5281/zenodo.25265529',
+    'hfDataset': 'https://huggingface.co/datasets/zhishuixue/structural-concept-set',
+    'count': len(_scs_cards),
+    'items': _scs_cards,
+}
+print('结构概念卡:', len(_scs_cards))
 
 s = json.dumps(pack, ensure_ascii=False, indent=1)
 io.open(OUT, 'w', encoding='utf-8').write(s)

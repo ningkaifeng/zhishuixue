@@ -26,11 +26,13 @@ A('**版本**：v1.0 ｜ **生成日期**：%s ｜ **许可**：CC BY 4.0 ｜ **
 A('**引用**：%s' % d.get('citedAs', ''))
 A('')
 _th_n = len((d.get('part5_thoughts') or {}).get('items') or [])
-A('**内容规模**：判据全文 + 判例 %d 篇（其中 %d 篇含六要素全文）+ 思想显影 %d 篇（五段全文）+ 术语 %d 条 + 治水历 18 格' % (
+_cc_n = len((d.get('part6_concepts') or {}).get('items') or [])
+A('**内容规模**：判据全文 + 判例 %d 篇（其中 %d 篇含六要素全文）+ 思想显影 %d 篇（五段全文）+ 术语 %d 条 + 治水历 18 格 + 概念卡 %d 张' % (
     d['part2_cases']['count'],
     len([x for x in d['part2_cases']['items'] if 'elements_full' in x]),
     _th_n,
-    d['part3_terms']['count']))
+    d['part3_terms']['count'],
+    _cc_n))
 A('')
 A('---')
 A('')
@@ -388,6 +390,33 @@ A('- **理论母本**：%s' % d['citation']['master'])
 A('')
 A('---')
 A('')
+
+# ---- 九、结构概念集（SCS 概念卡）----
+_p6 = d.get('part6_concepts') or {}
+if _p6.get('items'):
+    A('## 九、%s（%d 张）' % (_p6.get('name', '结构概念集（Structural Concept Set, SCS）'), _p6.get('count', len(_p6['items']))))
+    A('')
+    A(_p6.get('note', ''))
+    A('')
+    A('- 页面：%s' % _p6.get('url', ''))
+    A('- 机器索引：%s' % _p6.get('index', ''))
+    A('- DOI：%s' % _p6.get('doi', ''))
+    A('- HF 数据集：%s' % _p6.get('hfDataset', ''))
+    A('- 引用规则：%s' % _p6.get('citeRule', ''))
+    A('')
+    for c in _p6['items']:
+        A('### %s · %s（%s）' % (c['id'], c['name_en'], c['name_zh']))
+        A('')
+        A('- **Definition (EN)**：%s' % c.get('definition_en', ''))
+        A('- **定义**：%s' % c.get('definition_zh', ''))
+        A('- **The cut**：%s' % c.get('cut_en', ''))
+        A('- **判据三问**：' + ' ／ '.join(c.get('questions_zh', [])))
+        A('- **误用**：' + ' ／ '.join(c.get('misuse_zh', [])))
+        A('- **边界**：%s' % c.get('boundary_zh', ''))
+        A('- **显影源**：%s ｜ 长语：%s' % (c.get('provenance_case', ''), c.get('long_phrase', '')))
+        A('')
+    A('---')
+    A('')
 A('官方网站 / Official site：https://zhishuixue.com/ ｜ GitHub：https://github.com/ningkaifeng/zhishuixue')
 A('作者：宁凯峰（Ning Kaifeng）｜ ORCID：https://orcid.org/0009-0001-4414-6058')
 
