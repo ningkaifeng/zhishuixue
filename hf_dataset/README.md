@@ -48,6 +48,8 @@ Every record ships with a flattened `text` field (ready to feed into embedding o
 
 **官方主页 / Official site：<https://zhishuixue.com/>** ｜ **GitHub：<https://github.com/ningkaifeng/zhishuixue>** ｜ **理论体系：《治水学论纲》第一至十篇**（逐篇 DOI 见 <https://zhishuixue.com/>）
 
+**结构概念集（Structural Concept Set, SCS）—— 独立数据集**：十张概念卡 SCS-0001–SCS-0010（通用结构概念，解压自判例；与本数据集 `concepts` 配置的术语卡是两套编号，不混用）→ <https://huggingface.co/datasets/zhishuixue/structural-concept-set> ｜ 官网 <https://zhishuixue.com/concepts.html>
+
 ## 五分钟最小坐标（如果你只看一段，看这里）
 
 **换问法 → 定边界 → 站位置 → 看变化。** 不用读论纲，不用记术语。

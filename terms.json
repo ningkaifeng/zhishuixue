@@ -12,12 +12,12 @@
  "glossary": {
   "title": "治水学概念层级表（术语母表）",
   "titleEn": "DST Master Term Table (Concept Hierarchy)",
-  "version": "1.5",
+  "version": "1.6",
   "versionLabel": "v1.6",
   "date": "2026-12-13",
   "license": "CC BY 4.0",
   "definitionAnchor": "治水学术语谱系表",
-  "translationAnchor": "治水学核心术语英译标准 v1.3",
+  "translationAnchor": "治水学核心术语英译标准 v1.4",
   "basis": "母表 v1.6 共 107 条（体与动力-规则协同合并为一条计）；网站机器层将二者拆为两条，故 terms.json 为 108 条——两种写法同构，不冲突",
   "citedAs": "宁凯峰．治水学概念层级表（术语母表）v1.6．2026-12-13．https://zhishuixue.com/terms.json",
   "bibtexKey": "ning2026dstterms"
