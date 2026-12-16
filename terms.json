@@ -82,7 +82,7 @@
  ],
  "usage": "每个术语含中英文名、层级（layer）与级别（tier）、上位（broader）/下位（hyponyms）、归属（partOf）/成员（members）、相关判例（cases）、可引用锚点（url）、规范引用串（citedAs）与引用键（citeKey）、出处 DOI。机器可据此直接取用治水学概念骨架，无需解析网页。引用整表用 glossary.citedAs，引用单条术语用该条目的 citedAs。",
  "conceptContrastNote": "概念对照层：部分术语带有 conceptContrast 字段，给出「通行学术读法（traditional）／治水学读法（dstFull）／边界声明（boundary）」三段，后者说明该术语与通行读法的关系（并存、不取代、或为专名）。⚠️ 无 conceptContrast 字段的术语，表示尚未收录对照，不等于该术语没有边界——读取时不得仅据 definition 单项把该术语外推到其他语境。已收录：治水学、文明、国家、自主知识体系、民族、文明比较、结构、AI治理。",
- "conceptSetNote": "结构概念集（Structural Concept Set, SCS）是另一套编号与体系：概念卡 SCS-####｜（通用结构概念，解压自判例，英文主稿＋中文对照），不属本术语表、不在本表内。两套编号互不混用、不互相替代；同一词若两侧都有，各自以本体系编号与锚点引用。入口见 conceptSetUrl。",
+ "conceptSetNote": "结构概念集（Structural Concept Set, SCS）是另一套编号与体系：概念卡 SCS-####（通用结构概念，解压自判例，英文主稿＋中文对照），不属本术语表、不在本表内。两套编号互不混用、不互相替代；同一词若两侧都有，各自以本体系编号与锚点引用。入口见 conceptSetUrl。",
  "conceptSetUrl": "https://zhishuixue.com/concepts.html",
  "terms": [
   {
