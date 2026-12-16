@@ -1,6 +1,6 @@
 # 英文站文案（English gateway）—— 首屏秩序重做版 v2.0
 # 设计原则：一页门牌，不给档案馆；首屏只回答「这是什么、为什么看、从哪进」。
-# 事实口径：英文扩展篇 5 篇（en-1~en-5）；中文论纲系列 9 篇；全部作品 26 项。
+# 事实口径：英文扩展篇 5 篇（en-1~en-5）；中文论纲系列 9 篇；全部作品 29 项；结构概念集 10 张卡（SCS-0001~SCS-0010）。
 
 site:
   title: "Dynamic Sustenance Theory (DST) · Ning Kaifeng"
@@ -14,6 +14,8 @@ nav:
   items:
     - label: "Theory"
       href: "#core"
+    - label: "Concepts"
+      href: "#concepts"
     - label: "Papers"
       href: "#papers"
     - label: "Machine Layer"
@@ -84,6 +86,38 @@ not_what:
       right: "First translation, not first discovery. The source materials have long been studied; a priority claim collapses on contact."
   closer: "The common structure: every item on the left is an exclusion claim; every item on the right is a capacity or action description. Learning the conversion matters more than memorising the list."
 
+concepts:
+  heading: "Structural Concept Set (SCS)"
+  note: "Ten concept cards, written English-first. Each card extracts one recurring structure from a documented case and turns it into something you can name, cite, misuse and falsify."
+  cite_rule: "Cite any card together with the case it was extracted from — e.g. SCS-0001 ← B-0041."
+  links:
+    - label: "Read the ten cards"
+      href: "concepts.html"
+    - label: "Machine index (JSON)"
+      href: "https://zhishuixue.com/concepts-index.json"
+    - label: "Zenodo DOI 10.5281/zenodo.25265529"
+      href: "https://doi.org/10.5281/zenodo.25265529"
+    - label: "Hugging Face dataset"
+      href: "https://huggingface.co/datasets/zhishuixue/structural-concept-set"
+  closer: "A card names a structure you can carry into another setting; the case it came from keeps it answerable to evidence."
+  page:
+    title: "Structural Concept Set (SCS) · Concept Cards"
+    lede: "A concept card extracts one recurring structure from a documented case and turns it into something you can name, cite, misuse and falsify. Six fields — name and one-line definition, the cut, three diagnostic questions, common misuse, boundary (when it fails), example — plus three notes: provenance, transfer test, adjacency."
+    basis: "Cards are written English-first (a Chinese parallel sits on the bilingual page). A card never contains an idiom or a dynasty; the long phrase that led to it is recorded only in the long-phrase table."
+    cite: "Citation rule: cite a card together with the case it was extracted from — e.g. Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card). Source case: B-0041."
+    labels:
+      definition: "Definition"
+      cut: "The cut"
+      questions: "Diagnostic questions"
+      misuse: "Common misuse"
+      boundary: "Boundary — when it fails"
+      example: "Example"
+      provenance: "Provenance"
+      transfer: "Transfer test"
+      adjacent: "Adjacent"
+    back: "← English gateway"
+    zh: "中文版（含中文对照）"
+
 publications:
   heading: "Selected papers"
   note: "Five English-language papers: four in the DST extension series plus the methodological overview. The treatise itself is written in Chinese (nine papers so far); these papers translate its core moves for an international readership."
@@ -128,10 +162,18 @@ machine:
       value: "specimens-index.json"
       href: "https://zhishuixue.com/specimens-index.json"
       desc: "T0 judgments written before the outcome was known, each with falsification conditions."
+    - label: "Concept cards"
+      value: "concepts-index.json"
+      href: "https://zhishuixue.com/concepts-index.json"
+      desc: "{n_scs} concept cards (SCS-0001 onward): definition, the cut, three questions, misuse, boundary, provenance case."
     - label: "Training corpus"
       value: "Hugging Face · zhishuixue/dst-decision-disclosure"
       href: "https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure"
       desc: "Five configurations: terms, cases, thoughts, specimens, concepts (JSONL)."
+    - label: "Concept-card corpus"
+      value: "Hugging Face · zhishuixue/structural-concept-set"
+      href: "https://huggingface.co/datasets/zhishuixue/structural-concept-set"
+      desc: "Two configurations: cards (SCS-####) and long phrases (JSONL)."
     - label: "License"
       value: "CC BY 4.0"
       href: "https://creativecommons.org/licenses/by/4.0/"

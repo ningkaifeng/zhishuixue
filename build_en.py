@@ -38,6 +38,20 @@ def doi_url(doi):
     return "https://doi.org/" + doi
 
 
+def load_scs():
+    """读根目录 scs-cards.jsonl（结构概念集概念卡，唯一数据源）。"""
+    p = os.path.join(ROOT, "scs-cards.jsonl")
+    if not os.path.exists(p):
+        return []
+    out = []
+    with open(p, encoding="utf-8") as f:
+        for ln in f:
+            if ln.strip():
+                out.append(json.loads(ln))
+    out.sort(key=lambda x: x.get("id", ""))
+    return out
+
+
 CSS = """
 :root{--ink:#15181c;--muted:#5f6b7a;--accent:#1a4d8f;--accent2:#2f7fd1;
 --line:#e3e7ec;--bg:#fbfcfd;--dark:#111820;--dark2:#1a232e;}
@@ -137,6 +151,29 @@ border-bottom:1px solid var(--line);letter-spacing:0.02em;}
 .contact .note{color:var(--muted);font-size:0.92em;}
 
 footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-size:0.8em;}
+
+/* ---------- concept cards ---------- */
+.cs-list{margin:20px 0 8px;padding:0;list-style:none;}
+.cs-list li{padding:12px 0;border-bottom:1px solid #eef1f4;}
+.cs-list li:last-child{border-bottom:none;}
+.cs-list a{text-decoration:none;color:inherit;}
+.cs-list a:hover .nm{text-decoration:underline;}
+.cs-list .id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;color:#8a94a2;margin-right:9px;}
+.cs-list .nm{font-weight:650;color:var(--accent);}
+.cs-list .df{display:block;color:#48535f;font-size:0.93em;margin-top:3px;}
+.cs-links{margin:18px 0 6px;font-size:0.9em;color:var(--muted);line-height:2;}
+.cs-links a{color:var(--accent);text-decoration:none;}
+.cs-links .sep{color:#c3cad3;margin:0 8px;}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:20px 0;}
+.card h2{font-size:1.2em;margin:0 0 4px;color:var(--accent);}
+.card .cmeta{font-size:0.8em;color:#8a94a2;margin:0 0 12px;}
+.card .cmeta a{color:#8a94a2;}
+.card .cdef{font-size:1.02em;font-weight:600;color:var(--ink);margin:0 0 12px;}
+.card h3{font-size:0.8em;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 4px;}
+.card p{margin:9px 0;font-size:0.95em;color:#3b4652;}
+.card ol,.card ul{margin:4px 0 10px 20px;padding:0;font-size:0.94em;color:#3b4652;}
+.card li{margin:4px 0;}
+.card .csmall{font-size:0.86em;color:#6b7684;border-top:1px solid #f0f2f5;padding-top:8px;margin-top:10px;}
 
 @media (max-width:680px){
   header{padding:52px 20px 30px;}
@@ -273,6 +310,29 @@ def render(en, person, works, base_url):
     L.append(f'<p class="closer">{esc(nw["closer"])}</p>')
     L.append("</section>")
 
+    # ---------- structural concept set (SCS) ----------
+    cs = en.get("concepts") or {}
+    _scs = load_scs()
+    if cs and _scs:
+        L.append('<section id="concepts">')
+        L.append(f"<h2>{esc(cs['heading'])}</h2>")
+        if cs.get("note"):
+            L.append(f'<p style="color:#5f6b7a;font-size:0.93em;">{esc(cs["note"])}</p>')
+        L.append('<ul class="cs-list">')
+        for c in _scs:
+            L.append(f'<li><a href="concepts.html#{esc(c["id"])}">'
+                     f'<span class="id">{esc(c["id"])}</span><span class="nm">{esc(c.get("name_en", ""))}</span></a>'
+                     f'<span class="df">{esc(c.get("definition_en", ""))}</span></li>')
+        L.append("</ul>")
+        _links = [f'<a href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in (cs.get("links") or [])]
+        if _links:
+            L.append('<p class="cs-links">' + '<span class="sep">·</span>'.join(_links) + "</p>")
+        if cs.get("cite_rule"):
+            L.append(f'<p class="closer">{esc(cs["cite_rule"])}</p>')
+        if cs.get("closer"):
+            L.append(f'<p style="color:#5f6b7a;font-size:0.93em;">{esc(cs["closer"])}</p>')
+        L.append("</section>")
+
     # ---------- papers ----------
     L.append('<section id="papers">')
     L.append(f"<h2>{esc(pb['heading'])}</h2>")
@@ -304,7 +364,8 @@ def render(en, person, works, base_url):
     L.append(f'<p class="note">{esc(mc["note"])}</p>')
     L.append('<div class="items">')
     for it in mc["items"]:
-        _d = it["desc"].replace("{n_terms}", str(N_TERMS)).replace("{n_cases}", str(N_CASES))
+        _d = (it["desc"].replace("{n_terms}", str(N_TERMS)).replace("{n_cases}", str(N_CASES))
+              .replace("{n_scs}", str(N_SCS)))
         L.append(f'<a class="row" href="{esc(it["href"])}">'
                  f'<div class="k">{esc(it["label"])}</div>'
                  f'<div class="v">{esc(it["value"])}</div>'
@@ -335,15 +396,117 @@ def render(en, person, works, base_url):
 
 N_TERMS = 0
 N_CASES = 0
+N_SCS = 0
+
+
+def render_concepts_page(en, person, base_url):
+    """en/concepts.html —— 结构概念集十张卡英文全文页（纯英文，数据取 scs-cards.jsonl 的 *_en 字段）。"""
+    cs = en.get("concepts") or {}
+    pg = cs.get("page") or {}
+    lb = pg.get("labels") or {}
+    items = load_scs()
+    title = pg.get("title") or "Structural Concept Set (SCS) · Concept Cards"
+    url = base_url + "en/concepts.html"
+    L = []
+    A = L.append
+    A("<!DOCTYPE html>")
+    A('<html lang="en">')
+    A("<head>")
+    A('<meta charset="utf-8">')
+    A('<meta name="viewport" content="width=device-width, initial-scale=1">')
+    A(f"<title>{esc(title)} | Dynamic Sustenance Theory (DST)</title>")
+    A(f'<meta name="description" content="{esc(pg.get("lede", "")[:300])}">')
+    A(f'<link rel="canonical" href="{url}">')
+    A(f'<link rel="alternate" hreflang="en" href="{url}">')
+    A(f'<link rel="alternate" hreflang="zh-CN" href="{base_url}concepts.html">')
+    A(f'<link rel="describedby" type="text/plain" href="{base_url}llms.txt">')
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Structural Concept Set (SCS)",
+        "url": url,
+        "inLanguage": "en",
+        "isPartOf": {"@type": "WebSite", "name": "Dynamic Sustenance Theory (DST)", "url": base_url},
+        "author": {"@type": "Person", "name": person.get("alternate_name") or "Ning Kaifeng",
+                   "identifier": {"@type": "PropertyValue", "propertyID": "ORCID",
+                                  "value": person.get("orcid", "")}},
+        "about": {
+            "@type": "DefinedTermSet",
+            "name": "Structural Concept Set (SCS)",
+            "hasDefinedTerm": [
+                {"@type": "DefinedTerm", "termCode": c["id"], "name": c.get("name_en", ""),
+                 "description": c.get("definition_en", ""), "url": url + "#" + c["id"]}
+                for c in items],
+        },
+    }
+    A('<script type="application/ld+json">')
+    A(json.dumps(ld, ensure_ascii=False))
+    A("</script>")
+    A(f"<style>{CSS}</style>")
+    A("</head>")
+    A("<body>")
+    A("<nav><div class='inner'>")
+    A('<span class="brand">Dynamic Sustenance Theory (DST)</span>')
+    A('<span class="links">')
+    A(f'<a href="./">{esc(pg.get("back", "← English gateway"))}</a>')
+    A(f'<a href="{base_url}concepts.html">{esc(pg.get("zh", "中文版"))}</a>')
+    A("</span></div></nav>")
+    A("<header>")
+    A('<h1 style="font-size:2.1em;">Structural Concept Set (SCS)</h1>')
+    A(f'<p class="sub">{esc(pg.get("lede", ""))}</p>')
+    A(f'<p class="identity">{esc(pg.get("basis", ""))}</p>')
+    A(f'<p class="trust">Batch 1 · {len(items)} concept cards · v1.0 · 2026-12-16 · CC BY 4.0 · '
+      f'DOI 10.5281/zenodo.25265529</p>')
+    A("</header>")
+    A('<section id="toc">')
+    _links = [f'<a href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in (cs.get("links") or [])]
+    if _links:
+        A('<p class="cs-links">' + '<span class="sep">·</span>'.join(_links) + "</p>")
+    if pg.get("cite"):
+        A(f'<p class="closer">{esc(pg["cite"])}</p>')
+    A('<ul class="cs-list">')
+    for c in items:
+        A(f'<li><a href="#{esc(c["id"])}"><span class="id">{esc(c["id"])}</span>'
+          f'<span class="nm">{esc(c.get("name_en", ""))}</span></a></li>')
+    A("</ul>")
+    A("</section>")
+    A("<section>")
+    for c in items:
+        case = c.get("provenance_case", "")
+        A(f'<article class="card" id="{esc(c["id"])}">')
+        A(f'<h2>{esc(c["id"])} · {esc(c.get("name_en", ""))}</h2>')
+        A(f'<p class="cmeta">{esc(c.get("version", ""))} · {esc(c.get("date", ""))} · source case '
+          f'<a href="{base_url}cases/{esc(case)}.html">{esc(case)}</a></p>')
+        A(f'<p class="cdef">{esc(c.get("definition_en", ""))}</p>')
+        A(f'<p><b>{esc(lb.get("cut", "The cut"))}.</b> {esc(c.get("cut_en", ""))}</p>')
+        A(f'<h3>{esc(lb.get("questions", "Diagnostic questions"))}</h3><ol>'
+          + "".join(f"<li>{esc(q)}</li>" for q in (c.get("questions_en") or [])) + "</ol>")
+        A(f'<h3>{esc(lb.get("misuse", "Common misuse"))}</h3><ol>'
+          + "".join(f"<li>{esc(q)}</li>" for q in (c.get("misuse_en") or [])) + "</ol>")
+        A(f'<p><b>{esc(lb.get("boundary", "Boundary — when it fails"))}.</b> {esc(c.get("boundary_en", ""))}</p>')
+        A(f'<p><b>{esc(lb.get("example", "Example"))}.</b> {esc(c.get("example_en", ""))}</p>')
+        A(f'<p class="csmall"><b>{esc(lb.get("provenance", "Provenance"))}.</b> {esc(c.get("provenance_en", ""))}</p>')
+        A(f'<p class="csmall"><b>{esc(lb.get("transfer", "Transfer test"))}.</b> {esc(c.get("transfer_test_en", ""))}</p>')
+        A(f'<p class="csmall"><b>{esc(lb.get("adjacent", "Adjacent"))}.</b> {esc(c.get("adjacent_en", ""))}</p>')
+        A("</article>")
+    A("</section>")
+    A(f"<footer>{esc(en.get('footer', {}).get('license', ''))} ｜ "
+      f'<a href="./" style="color:#98a2af;">English gateway</a> ｜ '
+      f'<a href="{base_url}concepts.html" style="color:#98a2af;">中文版</a> ｜ '
+      f'<a href="{base_url}concepts-index.json" style="color:#98a2af;">concepts-index.json</a></footer>')
+    A("</body>")
+    A("</html>")
+    return "\n".join(L) + "\n"
 
 
 def main():
     papers = load_yml("papers.yml")
     _cases = load_yml("cases.yml")
-    global N_TERMS, N_CASES
+    global N_TERMS, N_CASES, N_SCS
     N_TERMS = len(papers.get("terms") or [])
     N_CASES = len(_cases.get("cases") or [])
-    print(f"  counts: terms={N_TERMS} cases={N_CASES}")
+    N_SCS = len(load_scs())
+    print(f"  counts: terms={N_TERMS} cases={N_CASES} scs={N_SCS}")
     en = load_yml("en.yml")
 
     person = papers.get("person", {})
@@ -361,6 +524,11 @@ def main():
     with open(out, "w", encoding="utf-8") as f:
         f.write(html_content)
     print(f"  OK en/index.html  ({len(html_content)} chars, {len(ids)} English papers)")
+    if N_SCS:
+        cp = render_concepts_page(en, person, base_url)
+        with open(os.path.join(EN_DIR, "concepts.html"), "w", encoding="utf-8") as f:
+            f.write(cp)
+        print(f"  OK en/concepts.html  ({len(cp)} chars, {N_SCS} concept cards)")
 
 
 if __name__ == "__main__":

@@ -1512,10 +1512,13 @@ def render_concepts_html(d):
          '<title>结构概念集 Structural Concept Set (SCS) | 治水学 DST</title>',
          '<meta name="description" content="结构概念集（SCS）：把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡，每张卡六字段＋三项附注，附判例溯源。">',
          f'<link rel="canonical" href="{url}">',
+         f'<link rel="alternate" hreflang="zh-CN" href="{url}">',
+         f'<link rel="alternate" hreflang="en" href="{base}en/concepts.html">',
          '<meta name="robots" content="index,follow">',
          f'<link rel="describedby" type="text/plain" href="{base}llms.txt">',
          '<style>', SCS_STYLE, '</style></head><body>',
-         f'<p style="font-size:0.9em;"><a href="{base}" style="color:#1a4d8f;text-decoration:none;">← 治水学主页</a></p>',
+         f'<p style="font-size:0.9em;"><a href="{base}" style="color:#1a4d8f;text-decoration:none;">← 治水学主页</a>'
+         f' ｜ <a href="{base}en/concepts.html" style="color:#1a4d8f;text-decoration:none;">English version →</a></p>',
          '<h1>结构概念集 · Structural Concept Set (SCS)</h1>',
          '<p class="intro">概念卡（concept card）：一张卡一个结构，解压自反复出现的实践判断。'
          '六字段——名称与一句话定义、切分（The cut）、判据三问、误用、边界／何时失效、例子；'
@@ -2618,6 +2621,7 @@ def render_llms(d):
         L.append(f"共 {len(_cc)} 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。")
         L.append("")
         L.append(f"- 概念集页面（人读，含中英全文）：{base}concepts.html")
+        L.append(f"- 概念集英文页（English-only，十张卡英文全文）：{base}en/concepts.html")
         L.append(f"- 机器可读索引（JSON，schema dst-scs/1.0）：{base}concepts-index.json")
         L.append("- Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set")
         L.append("")
@@ -3065,6 +3069,7 @@ def render_sitemap(d):
             pages.append((specimen_url(base, _s), "0.7", "weekly", _s.get("date") or _s.get("t0_date")))
     if load_scs():
         pages.append((base + "concepts.html", "0.8", "weekly"))
+        pages.append((base + "en/concepts.html", "0.8", "weekly"))
         pages.append((base + "concepts-index.json", "0.6", "weekly"))
     L = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

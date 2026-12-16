@@ -376,29 +376,16 @@ for cell in cal['cells']:
     A('- 忌：%s' % cell.get('avoid', ''))
     A('')
 
-# ---- 八、引用 ----
-A('## 八、引用规范')
-A('')
-A(d['citation']['rule'])
-A('')
-A('- **知识包**：%s' % d['citation']['pack'])
-A('- **判例**：%s' % d['citation']['case'])
-if d['citation'].get('thought'):
-    A('- **思想显影**：%s' % d['citation']['thought'])
-A('- **单条术语**：%s' % d['citation']['term'])
-A('- **理论母本**：%s' % d['citation']['master'])
-A('')
-A('---')
-A('')
-
 # ---- 九、结构概念集（SCS 概念卡）----
 _p6 = d.get('part6_concepts') or {}
 if _p6.get('items'):
-    A('## 九、%s（%d 张）' % (_p6.get('name', '结构概念集（Structural Concept Set, SCS）'), _p6.get('count', len(_p6['items']))))
+    A('## 八、%s（%d 张）' % (_p6.get('name', '结构概念集（Structural Concept Set, SCS）'), _p6.get('count', len(_p6['items']))))
     A('')
     A(_p6.get('note', ''))
     A('')
     A('- 页面：%s' % _p6.get('url', ''))
+    if _p6.get('urlEn'):
+        A('- English page (cards in English only)：%s' % _p6.get('urlEn', ''))
     A('- 机器索引：%s' % _p6.get('index', ''))
     A('- DOI：%s' % _p6.get('doi', ''))
     A('- HF 数据集：%s' % _p6.get('hfDataset', ''))
@@ -417,6 +404,21 @@ if _p6.get('items'):
         A('')
     A('---')
     A('')
+# ---- 九、引用 ----
+A('## 九、引用规范')
+A('')
+A(d['citation']['rule'])
+A('')
+A('- **知识包**：%s' % d['citation']['pack'])
+A('- **判例**：%s' % d['citation']['case'])
+if d['citation'].get('thought'):
+    A('- **思想显影**：%s' % d['citation']['thought'])
+A('- **单条术语**：%s' % d['citation']['term'])
+A('- **理论母本**：%s' % d['citation']['master'])
+A('')
+A('---')
+A('')
+
 A('官方网站 / Official site：https://zhishuixue.com/ ｜ GitHub：https://github.com/ningkaifeng/zhishuixue')
 A('作者：宁凯峰（Ning Kaifeng）｜ ORCID：https://orcid.org/0009-0001-4414-6058')
 

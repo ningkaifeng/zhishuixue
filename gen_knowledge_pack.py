@@ -268,6 +268,7 @@ pack['part6_concepts'] = {
     'citeFormat': 'Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set (SCS). Zenodo. https://doi.org/10.5281/zenodo.25265529',
     'version': 'v1.0', 'batch': 1, 'date': '2026-12-16',
     'url': 'https://zhishuixue.com/concepts.html',
+    'urlEn': 'https://zhishuixue.com/en/concepts.html',
     'index': 'https://zhishuixue.com/concepts-index.json',
     'doi': 'https://doi.org/10.5281/zenodo.25265529',
     'hfDataset': 'https://huggingface.co/datasets/zhishuixue/structural-concept-set',
