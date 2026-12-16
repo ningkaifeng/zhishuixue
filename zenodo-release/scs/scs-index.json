@@ -1,0 +1,160 @@
+{
+ "schema": "dst-scs/1.0",
+ "name": "Structural Concept Set (SCS)",
+ "name_zh": "结构概念集",
+ "batch": 1,
+ "version": "1.0",
+ "date": "2026-12-16",
+ "count": 10,
+ "license": "CC BY 4.0",
+ "language": "eng",
+ "author": {
+  "name": "Ning, Kaifeng",
+  "name_zh": "宁凯峰",
+  "affiliation": "Independent Researcher",
+  "orcid": "0009-0001-4414-6058"
+ },
+ "homepage": "https://zhishuixue.com/",
+ "concepts_page": "https://zhishuixue.com/concepts.html",
+ "citedAs": "Ning, K. (2026). Structural Concept Set (SCS), Batch 1 (SCS-0001–SCS-0010), v1.0. Zenodo. concept DOI: see record.",
+ "citeFormat": "Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card).",
+ "citeRule": "引用任一卡时，须连同其所依据的判例编号一并标出（如 SCS-0001 ← B-0041）。判据须与判例同时使用。",
+ "readingOrder": [
+  "name_en",
+  "definition_en",
+  "cut_en",
+  "questions_en",
+  "misuse_en",
+  "boundary_en",
+  "example_en",
+  "provenance_en",
+  "transfer_test_en",
+  "adjacent_en"
+ ],
+ "fieldNotes": {
+  "name_en / name_zh": "卡名（SKOS prefLabel）",
+  "definition_en / definition_zh": "一句话定义，可独立引用，不读全文也能复述（skos:definition）",
+  "cut_en / cut_zh": "这张卡把什么和什么分开了（The cut）",
+  "questions_en / questions_zh": "三条诊断自问，读者拿自己的案例即可判断",
+  "misuse_en / misuse_zh": "2–3 条最常见的用错方式（skos:editorialNote）",
+  "boundary_en / boundary_zh": "适用边界与失效条件（skos:scopeNote）",
+  "example_en / example_zh": "3–5 行中性例子（不含成语）",
+  "provenance_*": "显影源：判例编号 + 长语对照表行",
+  "transfer_test_*": "换承载物测试（结构同构，不证案例成功）",
+  "adjacent_*": "邻接研究与本卡所切之轴（skos:related）",
+  "long_phrase": "长语出处（成语）——只在汇总表与 06 长语对照表登记，不进卡正文",
+  "dst_interface / lever": "治水学内部坐标（仅作备注，不进卡正文）"
+ },
+ "cards": [
+  {
+   "id": "SCS-0001",
+   "name_en": "Visibility matching",
+   "name_zh": "可见度匹配",
+   "version": "v0.4",
+   "definition_en": "The visibility of a repair must match the visibility of the injury, before the same audience — match, not maximize.",
+   "definition_zh": "修复的可见度必须与伤害的可见度相匹配，且在同一批见证者面前——是对齐，不是加大。",
+   "provenance_case": "B-0041",
+   "long_phrase": "负荆请罪",
+   "url": "https://zhishuixue.com/concepts/SCS-0001.html"
+  },
+  {
+   "id": "SCS-0002",
+   "name_en": "Routine camouflage",
+   "name_zh": "常规伪装",
+   "version": "v0.4",
+   "definition_en": "Hiding an action inside a pattern the other side already treats as ordinary, so that the action is seen without being counted as abnormal — embedded, not unseen.",
+   "definition_zh": "把一次行动藏进对方已经视为平常的模式里，使它被看见，却不被记为异常——是并进常规，不是让它看不见。",
+   "provenance_case": "B-0001",
+   "long_phrase": "瞒天过海",
+   "url": "https://zhishuixue.com/concepts/SCS-0002.html"
+  },
+  {
+   "id": "SCS-0003",
+   "name_en": "Priority displacement",
+   "name_zh": "优先级转移",
+   "version": "v0.4",
+   "definition_en": "Making the other side’s must-save point urgent, so their priorities turn and they come to you — reorder, not outfight.",
+   "definition_zh": "把对方必须保住的地方变成眼前的急事，让对方的优先级自己掉头——他回来，你不必过去；是改排序，不是拼消耗。",
+   "provenance_case": "B-0002",
+   "long_phrase": "围魏救赵",
+   "url": "https://zhishuixue.com/concepts/SCS-0003.html"
+  },
+  {
+   "id": "SCS-0004",
+   "name_en": "Third-party activation",
+   "name_zh": "借力第三方",
+   "version": "v0.4",
+   "definition_en": "Activating a conflict a third party already has with the target, so the third party does the hitting and the cost lands on it — their hand, not yours.",
+   "definition_zh": "激化第三方与目标之间已有的矛盾，让第三方出手、让代价落在它身上——借来的手，不是你的手。",
+   "provenance_case": "B-0003",
+   "long_phrase": "借刀杀人",
+   "url": "https://zhishuixue.com/concepts/SCS-0004.html"
+  },
+  {
+   "id": "SCS-0005",
+   "name_en": "Decay timing",
+   "name_zh": "衰减择时",
+   "version": "v0.4",
+   "definition_en": "Letting the opponent’s own drive spend itself while holding yours intact, and acting at its trough — wait out the peak, not meet it.",
+   "definition_zh": "让对手自己的劲道随时间耗掉，自己保持完整，在它的谷值出手——等过峰值，而不是迎上去。",
+   "provenance_case": "B-0004",
+   "long_phrase": "以逸待劳",
+   "url": "https://zhishuixue.com/concepts/SCS-0005.html"
+  },
+  {
+   "id": "SCS-0006",
+   "name_en": "Crisis seizure",
+   "name_zh": "危机取利",
+   "version": "v0.4",
+   "definition_en": "Taking what the other side can no longer defend while its own crisis keeps it from responding — seizing the window, not making the fire.",
+   "definition_zh": "在对方因自身危机无力响应时，取走它已经守不住的东西——只占这个窗口，不去点这把火。",
+   "provenance_case": "B-0005",
+   "long_phrase": "趁火打劫",
+   "url": "https://zhishuixue.com/concepts/SCS-0006.html"
+  },
+  {
+   "id": "SCS-0007",
+   "name_en": "Misdirected deployment",
+   "name_zh": "错位部署",
+   "version": "v0.4",
+   "definition_en": "Pointing the other side’s guard at the wrong place with a credible feint, then striking where the guard has left — movement, not concealment.",
+   "definition_zh": "用一个逼真的假动作把对方的守备引到错误的地点，再打守备离开的地方——调动，不是藏。",
+   "provenance_case": "B-0006",
+   "long_phrase": "声东击西",
+   "url": "https://zhishuixue.com/concepts/SCS-0007.html"
+  },
+  {
+   "id": "SCS-0008",
+   "name_en": "Habituation feint",
+   "name_zh": "脱敏佯动",
+   "version": "v0.5",
+   "definition_en": "Repeating cheap false signals until the other side stops answering them, then making the one real move its guard no longer fires at — repetition, not one-shot.",
+   "definition_zh": "反复放出低成本的假信号，直到对方不再对它们作出反应，再把唯一一次真动作递过去——反复，不是一次。",
+   "provenance_case": "B-0007",
+   "long_phrase": "无中生有",
+   "url": "https://zhishuixue.com/concepts/SCS-0008.html"
+  },
+  {
+   "id": "SCS-0009",
+   "name_en": "Visible tether",
+   "name_zh": "明线牵制",
+   "version": "v0.5",
+   "definition_en": "Running a visible line that keeps the other side’s attention pinned on it, while a second line moves where attention is not — hold, not pull.",
+   "definition_zh": "摆出一条看得见的线，把对方的注意力钉在上面，另一条线从无人看守处穿过去——钉住，不是引开。",
+   "provenance_case": "B-0008",
+   "long_phrase": "暗渡陈仓",
+   "url": "https://zhishuixue.com/concepts/SCS-0009.html"
+  },
+  {
+   "id": "SCS-0010",
+   "name_en": "Outsider vantage",
+   "name_zh": "界外观望",
+   "version": "v0.5",
+   "definition_en": "Standing outside the boundary of the other side’s internal conflict and letting it consume itself — outside, not against.",
+   "definition_zh": "站到对方内部冲突的系统边界之外，让它自己消耗自己——身在界外，不去对着干。",
+   "provenance_case": "B-0009",
+   "long_phrase": "隔岸观火",
+   "url": "https://zhishuixue.com/concepts/SCS-0010.html"
+  }
+ ]
+}

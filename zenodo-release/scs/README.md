@@ -1,0 +1,80 @@
+---
+license: cc-by-4.0
+language:
+  - en
+  - zh
+pretty_name: "Structural Concept Set (SCS) — Concept Cards"
+tags:
+  - structural-concepts
+  - concept-cards
+  - decision-making
+  - decision-shadowing
+  - structural-grammar
+  - dynamic-sustenance-theory
+size_categories:
+  - n<1K
+configs:
+  - config_name: cards
+    data_files: scs-cards.jsonl
+  - config_name: long_phrases
+    data_files: scs-longphrases.jsonl
+---
+
+# Structural Concept Set (SCS) · 结构概念集
+
+**Concept cards from repeated structures of practical judgment — decompressed, nameable, quotable, misuse-proof, and falsifiable.**
+
+A *concept card* is one structure, named and defined so it can be used without reading a whole book:
+six fields — **name & definition**, **the cut**, **three diagnostic questions**, **misuse**,
+**boundary / when it fails**, **worked example** — plus provenance, transfer test and adjacent fields.
+
+Batch 1: **SCS-0001 – SCS-0010** (10 cards), v1.0, 2026-12-16. CC BY 4.0.
+
+## What is in the files
+
+| file | config | what |
+|---|---|---|
+| `scs-cards.jsonl` | `cards` | one concept card per row, full bilingual fields (en + zh) |
+| `scs-longphrases.jsonl` | `long_phrases` | the long-phrase (成语) ↔ concept registry: which compressed saying a card was decompressed from |
+
+## Batch 1 cards
+
+| id | Name | 中文名 | Case |
+|---|---|---|---|
+| SCS-0001 | Visibility matching | 可见度匹配 | B-0041 |
+| SCS-0002 | Routine camouflage | 常规伪装 | B-0001 |
+| SCS-0003 | Priority displacement | 优先级转移 | B-0002 |
+| SCS-0004 | Third-party activation | 借力第三方 | B-0003 |
+| SCS-0005 | Decay timing | 衰减择时 | B-0004 |
+| SCS-0006 | Crisis seizure | 危机取利 | B-0005 |
+| SCS-0007 | Misdirected deployment | 错位部署 | B-0006 |
+| SCS-0008 | Habituation feint | 脱敏佯动 | B-0007 |
+| SCS-0009 | Visible tether | 明线牵制 | B-0008 |
+| SCS-0010 | Outsider vantage | 界外观望 | B-0009 |
+
+## How to cite
+
+> Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set (SCS). (concept card).
+
+**Citation rule**: whenever you cite a card, cite the decision case it rests on as well — e.g. `SCS-0001 ← B-0041`.
+A card without its case is an incomplete citation.
+
+## Field notes
+
+- `definition_*` — one-sentence definition, quotable on its own (skos:definition)
+- `cut_*` — what this card separates (this, not that)
+- `questions_*` — three self-diagnostic questions
+- `misuse_*` — the 2–3 most common misreadings (skos:editorialNote)
+- `boundary_*` — when it applies, when it fails (skos:scopeNote)
+- `example_*` — a 3–5 line neutral example (no idioms)
+- `provenance_*` — the decision case and the long-phrase entry it comes from
+- `transfer_test_*` — carrier-substitution test (structural transfer only, not case success)
+- `adjacent_*` — adjacent literatures and the single axis this card cuts (skos:related)
+- `long_phrase` — the idiom registered in the long-phrase table (kept out of the card body by design)
+- `dst_interface`, `lever` — internal coordinates of the Dynamic Sustenance Theory layer (notes only)
+
+## Related
+
+- Dynamic Sustenance Theory — https://zhishuixue.com/
+- Decision Shadowing Library (case library) — https://doi.org/10.5281/zenodo.23664767
+- Concept index (machine-readable) — https://zhishuixue.com/concepts-index.json
