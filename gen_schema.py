@@ -654,7 +654,7 @@ EXAMPLES = [
         }
     }
 ]
-doc["version"] = "v1.5"
+doc["version"] = "v1.6"
 doc["x-changelog"] = [
     {"version": "v1.6", "date": "2026-12-13",
      "changes": [

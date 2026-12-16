@@ -78,5 +78,7 @@ A card without its case is an incomplete citation.
 ## Related
 
 - Dynamic Sustenance Theory — https://zhishuixue.com/
+- DST Structural Disclosure Dataset (terms / cases / thoughts / specimens / concepts) — https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure
+- Concept cards (bilingual page) — https://zhishuixue.com/concepts.html ｜ English page — https://zhishuixue.com/en/concepts.html
 - Decision Shadowing Library (case library) — https://doi.org/10.5281/zenodo.23664767
 - Concept index (machine-readable) — https://zhishuixue.com/concepts-index.json

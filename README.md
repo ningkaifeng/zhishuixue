@@ -2,7 +2,7 @@
 
 **一套面向复杂适应系统的存续分析元理论。** 它回答的核心问题是：系统如何在永恒流变中，通过动力与规则的协同，实现自身的存续。
 
-官网 → **https://zhishuixue.com/** ｜ 数据集（Hugging Face）→ **https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure**
+官网 → **https://zhishuixue.com/** ｜ 数据集（Hugging Face）→ **https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure** ｜ 结构概念集（独立数据集）→ **https://huggingface.co/datasets/zhishuixue/structural-concept-set**
 
 学术档案 → **https://scholar.google.com/citations?hl=zh-CN&user=40D7O5MAAAAJ**
 
@@ -26,23 +26,25 @@
 
 | 内容线 | 规模 | 尺度 |
 |---|---|---|
-| 论文与著作 | 26 篇 | 理论生产 |
-| 数据集 | 2 个（决策显影库 · 思想显影库）| 合辑定本，Zenodo |
+| 论文与著作 | 29 篇 | 理论生产 |
+| 数据集 | 3 个（决策显影库 · 思想显影库 · 结构概念集 SCS）| 合辑定本，Zenodo |
 | 决策判例（六要素） | 50 篇 | 事件尺度 |
-| 思想显影（五段） | 20 篇 | 体系尺度 |
-| 术语 | 100 条 | 概念骨架 |
+| 思想显影（五段） | 21 篇 | 体系尺度 |
+| 术语 | 108 条 | 概念骨架 |
+| 结构概念集（概念卡 SCS） | 10 张（Batch 1） | 通用结构，解压自判例 |
 | 治水历定位刻度 | 18 格 | 未发事件的坐标 |
 
-## 六层结构（按可调用顺序）
+## 七层结构（按可调用顺序）
 
 | 层 | 文件 | 用途 |
 |---|---|---|
 | 认识论层 | [`service.json`](service.json) | 接口契约：输入 / 输出 / pipeline / 拒答条款（**规范已定义，三个端点未实现**）|
 | 判据层 | [`criteria.json`](criteria.json) | 按什么标准判：六要素逐项判据、换承载物测试、可传承性四问 |
-| 术语层 | [`terms.json`](terms.json) | 概念骨架：100 条，含层级 / 上下位 / 锚点 / 出处 DOI |
+| 术语层 | [`terms.json`](terms.json) | 概念骨架：108 条，含层级 / 上下位 / 锚点 / 出处 DOI |
+| 概念层 | [`concepts-index.json`](concepts-index.json) | 结构概念集：10 张概念卡（SCS-####，通用结构、解压自判例），与术语层（DST-####）两套编号互不混用；人读页 [`concepts.html`](concepts.html) / 英文 [`en/concepts.html`](en/concepts.html) |
 | 刻度层 | [`phases.json`](phases.json) | 位置坐标：治水历 18 格，每格自动挂载判例 |
 | 案例层 | [`cases-index.json`](cases-index.json) | 50 篇判例的结构化字段（接口 / 杠杆 / 六要素） |
-| 思想层 | [`thoughts-index.json`](thoughts-index.json) | 20 篇思想显影的结构化字段（边界 / 威胁 / 三种动能 / 三类规则操作 / 关键判断） |
+| 思想层 | [`thoughts-index.json`](thoughts-index.json) | 21 篇思想显影的结构化字段（边界 / 威胁 / 三种动能 / 三类规则操作 / 关键判断） |
 
 ## 给 AI 与开发者的入口
 
@@ -51,10 +53,10 @@
 | 需求 | 读哪个 |
 |---|---|
 | 先理解整体 | [`llms.txt`](https://zhishuixue.com/llms.txt) —— 整站说明书，含引用规范与全部机器文件索引 |
-| 想一次读完 | [`llms-full.txt`](llms-full.txt) —— 全量纯文本：判据 + 50 篇判例 + 100 条术语 + 18 格治水历 + 20 篇思想显影 |
-| 想程序化调用 | [`knowledge-pack.json`](knowledge-pack.json) —— 结构化知识包，五部分分节，带 usage_boundary 拒答条款 |
+| 想一次读完 | [`llms-full.txt`](llms-full.txt) —— 全量纯文本：判据 + 50 篇判例 + 108 条术语 + 18 格治水历 + 21 篇思想显影 + 10 张概念卡（8 节） |
+| 想程序化调用 | [`knowledge-pack.json`](knowledge-pack.json) —— 结构化知识包，六部分分节（含 part6_concepts 结构概念集），带 usage_boundary 拒答条款 |
 
-另有 [`feed.xml`](feed.xml)（Atom 订阅，论文 / 判例 / 思想显影按日期倒序）与 [`hf_dataset/`](hf_dataset)（Hugging Face 数据集镜像，六配置）。
+另有 [`feed.xml`](feed.xml)（Atom 订阅，论文 / 判例 / 思想显影按日期倒序）与 [`hf_dataset/`](hf_dataset)（Hugging Face 主数据集镜像，五配置）、[`hf_scs/`](hf_scs)（结构概念集独立数据集，两配置：cards / long_phrases）。
 
 三条使用约束（已写入 `criteria.json` 的 `binding` 段）：
 
@@ -68,7 +70,9 @@
 - 结构显影的判据：`10.5281/zenodo.23486787`
 - 决策显影库（判例合辑 v1.0）：`10.5281/zenodo.23664767`
 - 思想显影库（结构显影合辑，最新 v4.0）：`10.5281/zenodo.23766352`
+- 结构概念集 SCS（Batch 1，概念 DOI）：`10.5281/zenodo.25265529`（版本 DOI `10.5281/zenodo.25265530`）
 - 训练与检索数据集（镜像）：<https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure>
+- 结构概念集数据集（HF，独立）：<https://huggingface.co/datasets/zhishuixue/structural-concept-set>
 - 机器可读引用条目：[`citations.bib`](citations.bib) / [`citations.txt`](citations.txt)
 - 整站引用格式：见 `llms.txt` 的「引用规范」一节
 - 项目引用元数据：[`CITATION.cff`](CITATION.cff)
@@ -80,6 +84,7 @@
 - 新增论文：在 `papers.yml` 的 `works:` 下加一条
 - 新增判例：在 `cases.yml` 下加一条（`cases-index.json`、`cases/<编号>.html` 随之重建）
 - 新增思想显影：在 `thoughts.yml` 下加一条（`thoughts-index.json`、`thoughts/X-000X.html` 随之重建）
+- 新增概念卡：在 `scs-cards.jsonl` 加一行（`concepts.html`、`concepts-index.json`、`en/concepts.html` 随之重建）
 - 提交后，GitHub Actions 会自动运行 `build.py` 并提交产物
 
 自动生成的 HTML / JSON / TXT 文件**请勿手动编辑**（下次构建会被覆盖）。
