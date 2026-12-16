@@ -226,6 +226,12 @@
   https://doi.org/10.5281/zenodo.23766352
   （引用一律用概念 DOI；最新版 的版本记录：https://doi.org/10.5281/zenodo.24211659）
 
+## 结构概念集（Structural Concept Set）
+
+- 结构概念集（SCS）· 概念卡 第一批（SCS-0001–SCS-0010）
+  https://doi.org/10.5281/zenodo.25265529
+  （引用一律用概念 DOI；v1.0 的版本记录：https://doi.org/10.5281/zenodo.25265530）
+
 ## 效力与校准
 
 - 治水学自我校准说明 v1.0
@@ -726,6 +732,35 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 - No.02｜全球塑料污染治理现状 · 结构显影（塑料污染治理）｜T0 落点：锁定态中后期｜记录日：2026-11-07
   判断：全球塑料污染治理处于锁定态中后期，核心约束（生产上限）四年调不动、内部已无调空间，唯一出口是外部介入——把干预从下游回收转到源头生产上限。
   https://zhishuixue.com/specimens/S-0002.html
+
+## 结构概念集（Structural Concept Set · 概念卡）
+把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡（concept card）。一张卡 = 一个结构；六字段（名称与定义 / 切分 The cut / 判据三问 / 误用 / 边界·何时失效 / 例子）＋三项附注（显影源 / 换承载物测试 / 邻接）。卡正文不出现成语、典故与朝代（长语只在长语对照表登记）。英文主稿＋中文对照，CC BY 4.0。
+共 10 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。
+
+- 概念集页面（人读，含中英全文）：https://zhishuixue.com/concepts.html
+- 机器可读索引（JSON，schema dst-scs/1.0）：https://zhishuixue.com/concepts-index.json
+- Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
+
+- SCS-0001 · Visibility matching（可见度匹配）｜ 显影源 B-0041｜修复的可见度必须与伤害的可见度相匹配，且在同一批见证者面前——是对齐，不是加大。
+  https://zhishuixue.com/concepts.html#SCS-0001
+- SCS-0002 · Routine camouflage（常规伪装）｜ 显影源 B-0001｜把一次行动藏进对方已经视为平常的模式里，使它被看见，却不被记为异常——是并进常规，不是让它看不见。
+  https://zhishuixue.com/concepts.html#SCS-0002
+- SCS-0003 · Priority displacement（优先级转移）｜ 显影源 B-0002｜把对方必须保住的地方变成眼前的急事，让对方的优先级自己掉头——他回来，你不必过去；是改排序，不是拼消耗。
+  https://zhishuixue.com/concepts.html#SCS-0003
+- SCS-0004 · Third-party activation（借力第三方）｜ 显影源 B-0003｜激化第三方与目标之间已有的矛盾，让第三方出手、让代价落在它身上——借来的手，不是你的手。
+  https://zhishuixue.com/concepts.html#SCS-0004
+- SCS-0005 · Decay timing（衰减择时）｜ 显影源 B-0004｜让对手自己的劲道随时间耗掉，自己保持完整，在它的谷值出手——等过峰值，而不是迎上去。
+  https://zhishuixue.com/concepts.html#SCS-0005
+- SCS-0006 · Crisis seizure（危机取利）｜ 显影源 B-0005｜在对方因自身危机无力响应时，取走它已经守不住的东西——只占这个窗口，不去点这把火。
+  https://zhishuixue.com/concepts.html#SCS-0006
+- SCS-0007 · Misdirected deployment（错位部署）｜ 显影源 B-0006｜用一个逼真的假动作把对方的守备引到错误的地点，再打守备离开的地方——调动，不是藏。
+  https://zhishuixue.com/concepts.html#SCS-0007
+- SCS-0008 · Habituation feint（脱敏佯动）｜ 显影源 B-0007｜反复放出低成本的假信号，直到对方不再对它们作出反应，再把唯一一次真动作递过去——反复，不是一次。
+  https://zhishuixue.com/concepts.html#SCS-0008
+- SCS-0009 · Visible tether（明线牵制）｜ 显影源 B-0008｜摆出一条看得见的线，把对方的注意力钉在上面，另一条线从无人看守处穿过去——钉住，不是引开。
+  https://zhishuixue.com/concepts.html#SCS-0009
+- SCS-0010 · Outsider vantage（界外观望）｜ 显影源 B-0009｜站到对方内部冲突的系统边界之外，让它自己消耗自己——身在界外，不去对着干。
+  https://zhishuixue.com/concepts.html#SCS-0010
 
 ## 结构显影判据（Criteria：怎么判断一份显影做得对不对）
 判例告诉模型「长什么样」，判据告诉模型「按什么标准判」。**判据须与判例同时使用。**

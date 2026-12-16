@@ -5,13 +5,22 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
   </author>
   <rights>CC BY 4.0 — 署名「宁凯峰 / 治水学（DST）」即可自由使用</rights>
   <generator uri="https://zhishuixue.com/">build.py</generator>
+  <entry>
+    <title>Structural Concept Set (SCS) — Concept Cards, Batch 1 (SCS-0001–SCS-0010)</title>
+    <link href="https://doi.org/10.5281/zenodo.25265529"/>
+    <id>https://doi.org/10.5281/zenodo.25265529</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <published>2026-12-16T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>结构概念集（Structural Concept Set, SCS）第一批：SCS-0001 至 SCS-0010 共十张双语概念卡。每张卡把一个反复出现的结构解压为可命名、可引用、可误用、可失效的单位——六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界与何时失效／例子）加三项附注（显影源、换承载物测试、邻接）。卡正文不出现成语、典故与朝代，长语只在长语对照表登记。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。CC BY 4.0。</summary>
+  </entry>
   <entry>
     <title>治水文明与模式连续性——四个关系位置的四千年</title>
     <link href="https://doi.org/10.5281/zenodo.25111550"/>
@@ -362,14 +371,5 @@
     <published>2026-11-05T00:00:00Z</published>
     <category term="论文"/>
     <summary>本文提出「存在」与「存续」的元分界——两域是两条平行的提问方向，不是上下层级。一个命题落在哪一域，不看它出自哪门学科，只看它问什么：追问「X 是什么」落在存在域，追问「X 如何维持自身」落在存续域。存在域以真理符合为旨归，存续域以可传承性检验＋换承载物测试为旨归。划界让跨域命题不再混战，并给「方法论动态、本体论静态」的学科一个重定位。哲学归为存在域的学术形态，存续域由实践学展开。全文中英双语。</summary>
-  </entry>
-  <entry>
-    <title>B-0041｜负荆请罪</title>
-    <link href="https://zhishuixue.com/cases/B-0041.html"/>
-    <id>https://zhishuixue.com/cases/B-0041.html</id>
-    <updated>2026-11-05T00:00:00Z</updated>
-    <published>2026-11-05T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>战国赵惠文王时，蔺相如位在廉颇之上，廉颇不服、扬言"我见相如，必辱之"。蔺相如称病避朝、引车避匿，并向舍人点明"强秦不敢加兵于赵，徒以吾两人在""两虎共斗，其势不俱生""先国家之急而后私仇"。廉颇闻之，肉袒负荆、托宾客上门谢罪，两人卒为刎颈之交。核心是：裂痕若只是排序之争，一方造台阶、一方以与伤害同等公开度的方式走台阶，就能从"两虎共斗"扳回"将相和"。</summary>
   </entry>
 </feed>

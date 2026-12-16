@@ -268,6 +268,16 @@
   note={版本 （版本 DOI: 10.5281/zenodo.24357739）；引用请用概念 DOI 10.5281/zenodo.24357738}
 }
 
+@misc{ning2026scs,
+  title={Structural Concept Set (SCS) — Concept Cards, Batch 1 (SCS-0001–SCS-0010)},
+  author={宁凯峰},
+  year={2026},
+  publisher={Zenodo},
+  doi={10.5281/zenodo.25265529},
+  url={https://doi.org/10.5281/zenodo.25265529},
+  note={版本 v1.0（版本 DOI: 10.5281/zenodo.25265530）；引用请用概念 DOI 10.5281/zenodo.25265529}
+}
+
 @misc{ning2026dstterms,
   title={治水学概念层级表（术语母表）},
   author={宁凯峰},

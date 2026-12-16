@@ -63,6 +63,10 @@
 
 - **思想显影库 · 结构显影合辑** ｜ 思想显影库 · 合辑 v4.0 · 20 篇 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23766352
 
+### 结构概念集（Structural Concept Set）
+
+- **Structural Concept Set (SCS) — Concept Cards, Batch 1 (SCS-0001–SCS-0010)** ｜ Dataset · v1.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.25265529
+
 ### 效力与校准
 
 - **治水学自我校准说明（Self-Calibration Statement of Dynamic Sustenance Theory, v1.0）** ｜ 规范声明 · Zenodo, 2026 · 收窄四项层级表述，给出失效边界三判据 ｜ https://doi.org/10.5281/zenodo.24357738
