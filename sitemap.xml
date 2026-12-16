@@ -649,6 +649,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://zhishuixue.com/en/concepts.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://zhishuixue.com/concepts-index.json</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>

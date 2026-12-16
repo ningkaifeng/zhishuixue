@@ -4137,23 +4137,12 @@
 - 宜：用明修栈道把对方注意力锁死，再从暗路突袭
 - 忌：与『方向错』混用——锁定是让对方向不动，不是引它动
 
-## 八、引用规范
-
-引用时务必带上版本号 / 编号 / 锚点，以保证精度。
-
-- **知识包**：宁凯峰．治水学·单文件知识包 v1.0．2026-11-21．https://zhishuixue.com/knowledge-pack.json
-- **判例**：宁凯峰．决策显影库判例（编号形如 B-0001）．https://zhishuixue.com/cases/B-0001.html
-- **思想显影**：宁凯峰．思想显影（编号形如 X-0001）．https://zhishuixue.com/thoughts/X-0001.html
-- **单条术语**：宁凯峰．「{术语}」．治水学概念层级表（术语母表）v1.6（2026-12-13）．https://zhishuixue.com/glossary.html#{锚点}
-- **理论母本**：母本 DOI：10.5281/zenodo.20372186
-
----
-
-## 九、结构概念集（Structural Concept Set, SCS）——概念卡（10 张）
+## 八、结构概念集（Structural Concept Set, SCS）——概念卡（10 张）
 
 概念卡是另一套编号与体系：SCS-####（通用结构概念，解压自判例的实践判断），不属术语母表（DST-####）；两套编号互不混用、不互相替代。每张卡六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界·何时失效／例子）＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。
 
 - 页面：https://zhishuixue.com/concepts.html
+- English page (cards in English only)：https://zhishuixue.com/en/concepts.html
 - 机器索引：https://zhishuixue.com/concepts-index.json
 - DOI：https://doi.org/10.5281/zenodo.25265529
 - HF 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
@@ -4258,6 +4247,18 @@
 - **误用**：读成不作为：人还在同一个系统里、只是什么都不做，不是这个；那只是轮到你自己。 ／ 出手调停：替对方把裂痕补上，等于帮它重建。 ／ 扶一方压另一方：你扶起来的那一方做大，成了下一个问题。
 - **边界**：适用于对方裂痕真实、难以弥合，你不在它的子系统内，且不介入不会伤到自己时。你和它在同一个系统里躲不开、裂痕能被很快补上、或不出手会坐视一方整合成全，它就失效。
 - **显影源**：B-0009 ｜ 长语：隔岸观火
+
+---
+
+## 九、引用规范
+
+引用时务必带上版本号 / 编号 / 锚点，以保证精度。
+
+- **知识包**：宁凯峰．治水学·单文件知识包 v1.0．2026-11-21．https://zhishuixue.com/knowledge-pack.json
+- **判例**：宁凯峰．决策显影库判例（编号形如 B-0001）．https://zhishuixue.com/cases/B-0001.html
+- **思想显影**：宁凯峰．思想显影（编号形如 X-0001）．https://zhishuixue.com/thoughts/X-0001.html
+- **单条术语**：宁凯峰．「{术语}」．治水学概念层级表（术语母表）v1.6（2026-12-13）．https://zhishuixue.com/glossary.html#{锚点}
+- **理论母本**：母本 DOI：10.5281/zenodo.20372186
 
 ---
 

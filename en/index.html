@@ -110,6 +110,29 @@ border-bottom:1px solid var(--line);letter-spacing:0.02em;}
 
 footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-size:0.8em;}
 
+/* ---------- concept cards ---------- */
+.cs-list{margin:20px 0 8px;padding:0;list-style:none;}
+.cs-list li{padding:12px 0;border-bottom:1px solid #eef1f4;}
+.cs-list li:last-child{border-bottom:none;}
+.cs-list a{text-decoration:none;color:inherit;}
+.cs-list a:hover .nm{text-decoration:underline;}
+.cs-list .id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:0.78em;color:#8a94a2;margin-right:9px;}
+.cs-list .nm{font-weight:650;color:var(--accent);}
+.cs-list .df{display:block;color:#48535f;font-size:0.93em;margin-top:3px;}
+.cs-links{margin:18px 0 6px;font-size:0.9em;color:var(--muted);line-height:2;}
+.cs-links a{color:var(--accent);text-decoration:none;}
+.cs-links .sep{color:#c3cad3;margin:0 8px;}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:20px 0;}
+.card h2{font-size:1.2em;margin:0 0 4px;color:var(--accent);}
+.card .cmeta{font-size:0.8em;color:#8a94a2;margin:0 0 12px;}
+.card .cmeta a{color:#8a94a2;}
+.card .cdef{font-size:1.02em;font-weight:600;color:var(--ink);margin:0 0 12px;}
+.card h3{font-size:0.8em;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin:16px 0 4px;}
+.card p{margin:9px 0;font-size:0.95em;color:#3b4652;}
+.card ol,.card ul{margin:4px 0 10px 20px;padding:0;font-size:0.94em;color:#3b4652;}
+.card li{margin:4px 0;}
+.card .csmall{font-size:0.86em;color:#6b7684;border-top:1px solid #f0f2f5;padding-top:8px;margin-top:10px;}
+
 @media (max-width:680px){
   header{padding:52px 20px 30px;}
   h1{font-size:1.86em;}
@@ -131,6 +154,7 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 <span class="brand">Dynamic Sustenance Theory (DST)</span>
 <span class="links">
 <a href="#core">Theory</a>
+<a href="#concepts">Concepts</a>
 <a href="#papers">Papers</a>
 <a href="#machine">Machine Layer</a>
 <a href="#contact">Contact</a>
@@ -138,6 +162,7 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 </span>
 <details class='menu'><summary>&#9776;</summary><div class='panel'>
 <a href="#core">Theory</a>
+<a href="#concepts">Concepts</a>
 <a href="#papers">Papers</a>
 <a href="#machine">Machine Layer</a>
 <a href="#contact">Contact</a>
@@ -191,6 +216,25 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 </ul>
 <p class="closer">The common structure: every item on the left is an exclusion claim; every item on the right is a capacity or action description. Learning the conversion matters more than memorising the list.</p>
 </section>
+<section id="concepts">
+<h2>Structural Concept Set (SCS)</h2>
+<p style="color:#5f6b7a;font-size:0.93em;">Ten concept cards, written English-first. Each card extracts one recurring structure from a documented case and turns it into something you can name, cite, misuse and falsify.</p>
+<ul class="cs-list">
+<li><a href="concepts.html#SCS-0001"><span class="id">SCS-0001</span><span class="nm">Visibility matching</span></a><span class="df">The visibility of a repair must match the visibility of the injury, before the same audience — match, not maximize.</span></li>
+<li><a href="concepts.html#SCS-0002"><span class="id">SCS-0002</span><span class="nm">Routine camouflage</span></a><span class="df">Hiding an action inside a pattern the other side already treats as ordinary, so that the action is seen without being counted as abnormal — embedded, not unseen.</span></li>
+<li><a href="concepts.html#SCS-0003"><span class="id">SCS-0003</span><span class="nm">Priority displacement</span></a><span class="df">Making the other side’s must-save point urgent, so their priorities turn and they come to you — reorder, not outfight.</span></li>
+<li><a href="concepts.html#SCS-0004"><span class="id">SCS-0004</span><span class="nm">Third-party activation</span></a><span class="df">Activating a conflict a third party already has with the target, so the third party does the hitting and the cost lands on it — their hand, not yours.</span></li>
+<li><a href="concepts.html#SCS-0005"><span class="id">SCS-0005</span><span class="nm">Decay timing</span></a><span class="df">Letting the opponent’s own drive spend itself while holding yours intact, and acting at its trough — wait out the peak, not meet it.</span></li>
+<li><a href="concepts.html#SCS-0006"><span class="id">SCS-0006</span><span class="nm">Crisis seizure</span></a><span class="df">Taking what the other side can no longer defend while its own crisis keeps it from responding — seizing the window, not making the fire.</span></li>
+<li><a href="concepts.html#SCS-0007"><span class="id">SCS-0007</span><span class="nm">Misdirected deployment</span></a><span class="df">Pointing the other side’s guard at the wrong place with a credible feint, then striking where the guard has left — movement, not concealment.</span></li>
+<li><a href="concepts.html#SCS-0008"><span class="id">SCS-0008</span><span class="nm">Habituation feint</span></a><span class="df">Repeating cheap false signals until the other side stops answering them, then making the one real move its guard no longer fires at — repetition, not one-shot.</span></li>
+<li><a href="concepts.html#SCS-0009"><span class="id">SCS-0009</span><span class="nm">Visible tether</span></a><span class="df">Running a visible line that keeps the other side’s attention pinned on it, while a second line moves where attention is not — hold, not pull.</span></li>
+<li><a href="concepts.html#SCS-0010"><span class="id">SCS-0010</span><span class="nm">Outsider vantage</span></a><span class="df">Standing outside the boundary of the other side’s internal conflict and letting it consume itself — outside, not against.</span></li>
+</ul>
+<p class="cs-links"><a href="concepts.html">Read the ten cards</a><span class="sep">·</span><a href="https://zhishuixue.com/concepts-index.json">Machine index (JSON)</a><span class="sep">·</span><a href="https://doi.org/10.5281/zenodo.25265529">Zenodo DOI 10.5281/zenodo.25265529</a><span class="sep">·</span><a href="https://huggingface.co/datasets/zhishuixue/structural-concept-set">Hugging Face dataset</a></p>
+<p class="closer">Cite any card together with the case it was extracted from — e.g. SCS-0001 ← B-0041.</p>
+<p style="color:#5f6b7a;font-size:0.93em;">A card names a structure you can carry into another setting; the case it came from keeps it answerable to evidence.</p>
+</section>
 <section id="papers">
 <h2>Selected papers</h2>
 <p style="color:#5f6b7a;font-size:0.93em;">Five English-language papers: four in the DST extension series plus the methodological overview. The treatise itself is written in Chinese (nine papers so far); these papers translate its core moves for an international readership.</p>
@@ -223,7 +267,9 @@ footer{max-width:780px;margin:0 auto;padding:30px 22px 56px;color:#98a2af;font-s
 <a class="row" href="https://zhishuixue.com/dst-diagnosis.schema.json"><div class="k">Diagnosis contract</div><div class="v">dst-diagnosis.schema.json</div><div class="d">JSON Schema defining two callable tools: system diagnosis (five judgements) and event shadowing (six elements).</div></a>
 <a class="row" href="https://zhishuixue.com/cases-index.json"><div class="k">Case library</div><div class="v">cases-index.json</div><div class="d">50 annotated decision cases with interface, leverage point and six-element structure.</div></a>
 <a class="row" href="https://zhishuixue.com/specimens-index.json"><div class="k">Specimen library</div><div class="v">specimens-index.json</div><div class="d">T0 judgments written before the outcome was known, each with falsification conditions.</div></a>
+<a class="row" href="https://zhishuixue.com/concepts-index.json"><div class="k">Concept cards</div><div class="v">concepts-index.json</div><div class="d">10 concept cards (SCS-0001 onward): definition, the cut, three questions, misuse, boundary, provenance case.</div></a>
 <a class="row" href="https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure"><div class="k">Training corpus</div><div class="v">Hugging Face · zhishuixue/dst-decision-disclosure</div><div class="d">Five configurations: terms, cases, thoughts, specimens, concepts (JSONL).</div></a>
+<a class="row" href="https://huggingface.co/datasets/zhishuixue/structural-concept-set"><div class="k">Concept-card corpus</div><div class="v">Hugging Face · zhishuixue/structural-concept-set</div><div class="d">Two configurations: cards (SCS-####) and long phrases (JSONL).</div></a>
 <a class="row" href="https://creativecommons.org/licenses/by/4.0/"><div class="k">License</div><div class="v">CC BY 4.0</div><div class="d">Free to copy, redistribute, adapt and use commercially, with attribution.</div></a>
 </div></div></section>
 <section>

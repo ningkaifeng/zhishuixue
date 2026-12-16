@@ -738,6 +738,7 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 共 10 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。
 
 - 概念集页面（人读，含中英全文）：https://zhishuixue.com/concepts.html
+- 概念集英文页（English-only，十张卡英文全文）：https://zhishuixue.com/en/concepts.html
 - 机器可读索引（JSON，schema dst-scs/1.0）：https://zhishuixue.com/concepts-index.json
 - Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
 
