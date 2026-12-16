@@ -9,6 +9,7 @@ on:
       - "questions.json"
       - "thoughts.yml"
       - "specimens.yml"
+      - "scs-cards.jsonl"
       - "build.py"
       - "indexnow.py"
       - "gen_knowledge_pack.py"

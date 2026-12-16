@@ -399,6 +399,11 @@ sections:
     intro: "用同一套五段语法对思想体系做结构提取。显影不为评价思想高低，只为提取它在「系统如何存续」问题上的结构判断。"
     series_name: "思想显影库"
     lang: "zh-CN"
+  - id: concepts
+    heading: "结构概念集（Structural Concept Set）"
+    intro: "把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡——六字段加三项附注，英文主稿＋中文对照。"
+    series_name: "结构概念集"
+    lang: "zh-CN"
   - id: calibration
     heading: "效力与校准"
     intro: "这套体系自己承认的限制：哪些表述已撤回，以及在什么条件下它算失效。"
@@ -903,6 +908,24 @@ works:
     bib_title: "治水学自我校准说明"
     bib_key: ning2026calibration
     bib_type: techreport
+    bib_publisher: Zenodo
+
+  # ---------- 结构概念集（SCS） ----------
+  - id: scs-1
+    section: concepts
+    type: Dataset
+    title: "Structural Concept Set (SCS) — Concept Cards, Batch 1 (SCS-0001–SCS-0010)"
+    card_title: "结构概念集（SCS）· 概念卡 第一批（SCS-0001–SCS-0010）"
+    doi: "10.5281/zenodo.25265529"
+    doi_version: "10.5281/zenodo.25265530"
+    version_label: "v1.0"
+    date: "2026-12-16"
+    lang: "en"
+    card_meta: "Dataset · v1.0 · Zenodo, 2026"
+    abstract: "结构概念集（Structural Concept Set, SCS）第一批：SCS-0001 至 SCS-0010 共十张双语概念卡。每张卡把一个反复出现的结构解压为可命名、可引用、可误用、可失效的单位——六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界与何时失效／例子）加三项附注（显影源、换承载物测试、邻接）。卡正文不出现成语、典故与朝代，长语只在长语对照表登记。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。CC BY 4.0。"
+    keywords: ["结构概念集", "概念卡", "结构概念", "Structural Concept Set", "concept card", "structural grammar", "decision making", "宁凯峰"]
+    bib_key: ning2026scs
+    bib_type: misc
     bib_publisher: Zenodo
 
 # ============================================================

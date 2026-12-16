@@ -1394,6 +1394,146 @@ def render_specimen_page(s, d, all_items):
     return "\n".join(L) + "\n"
 
 
+
+# ---------------------------- 结构概念集（SCS · 概念卡） ----------------------------
+SCS_STYLE = """body{max-width:820px;margin:0 auto;padding:32px 20px;font-family:-apple-system,BlinkMacSystemFont,
+"Segoe UI",Roboto,sans-serif;line-height:1.75;color:#222;background:#fafafa;}
+h1{font-size:1.7em;border-bottom:2px solid #1a4d8f;padding-bottom:8px;}
+h2{font-size:1.25em;margin:30px 0 6px;color:#1a4d8f;}
+h2 .zh{font-size:0.85em;color:#555;font-weight:normal;margin-left:8px;}
+h3{font-size:0.95em;color:#555;margin:14px 0 4px;text-transform:uppercase;letter-spacing:0.5px;}
+.scs-meta{font-size:0.85em;color:#888;margin:0 0 8px;}
+.scs-card{background:#fff;border:1px solid #e0e0e0;border-radius:10px;padding:18px 22px;margin:22px 0;}
+.scs-f{font-size:0.95em;color:#333;margin:4px 0;}
+.scs-f b{color:#1a4d8f;}
+.scs-ol{margin:4px 0 8px 20px;padding:0;font-size:0.95em;}
+.scs-toc a{color:#1a4d8f;text-decoration:none;font-size:0.92em;}
+.scs-toc{columns:2;}
+.intro{color:#555;font-size:0.95em;}"""
+
+
+def load_scs():
+    p = os.path.join(ROOT, "scs-cards.jsonl")
+    if not os.path.exists(p):
+        return []
+    out = []
+    with open(p, encoding="utf-8") as f:
+        for ln in f:
+            if ln.strip():
+                out.append(json.loads(ln))
+    out.sort(key=lambda x: x.get("id", ""))
+    return out
+
+
+def _scs_health(items):
+    probs = []
+    for c in items:
+        for k in ("id", "name_en", "name_zh", "definition_en", "definition_zh",
+                  "cut_en", "boundary_en", "provenance_case"):
+            if not c.get(k):
+                probs.append(c.get("id", "?") + ":missing-" + k)
+        if len(c.get("questions_en") or []) != 3 or len(c.get("questions_zh") or []) != 3:
+            probs.append(c.get("id", "?") + ":questions-not-3")
+    return {"cardsMissingFields": probs}
+
+
+def render_concepts_json(d):
+    base = d["site"]["base_url"]
+    items = load_scs()
+    out = {
+        "schema": "dst-scs/1.0",
+        "name": "Structural Concept Set (SCS)",
+        "name_zh": "结构概念集",
+        "batch": 1,
+        "version": "1.0",
+        "date": "2026-12-16",
+        "count": len(items),
+        "license": "CC BY 4.0",
+        "language": "eng",
+        "url": base + "concepts.html",
+        "citedAs": "Ning, K. (2026). Structural Concept Set (SCS), Batch 1 (SCS-0001–SCS-0010), v1.0. Zenodo. https://doi.org/10.5281/zenodo.25265529",
+        "citeFormat": "Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card).",
+        "citeRule": "引用任一卡时，须连同其所依据的判例编号一并标出（如 SCS-0001 ← B-0041）。判据须与判例同时使用。",
+        "doi": "https://doi.org/10.5281/zenodo.25265529",
+        "doiVersion": "https://doi.org/10.5281/zenodo.25265530",
+        "hfDataset": "https://huggingface.co/datasets/zhishuixue/structural-concept-set",
+        "health": _scs_health(items),
+        "cards": items,
+    }
+    return json.dumps(out, ensure_ascii=False, indent=1)
+
+
+def _scs_card_html(c, base):
+    e = []
+    e.append(f'<section class="scs-card" id="{c["id"]}">')
+    e.append(f'<h2>{c["id"]} · {c["name_en"]}<span class="zh">{c["name_zh"]}</span></h2>')
+    e.append(f'<p class="scs-meta">{c.get("version","")} ｜ {c.get("date","")} ｜ 显影源 {c.get("provenance_case","")} ｜ 长语 {c.get("long_phrase","")}</p>')
+    e.append('<h3>English</h3>')
+    e.append(f'<p class="scs-f"><b>Name:</b> {c.get("name_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>Definition:</b> {c.get("definition_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>The cut:</b> {c.get("cut_en","")}</p>')
+    e.append('<p class="scs-f"><b>Diagnostic questions:</b></p><ol class="scs-ol">' +
+             "".join(f'<li>{q}</li>' for q in (c.get("questions_en") or [])) + '</ol>')
+    e.append('<p class="scs-f"><b>Misuse:</b></p><ol class="scs-ol">' +
+             "".join(f'<li>{q}</li>' for q in (c.get("misuse_en") or [])) + '</ol>')
+    e.append(f'<p class="scs-f"><b>Boundary / when it fails:</b> {c.get("boundary_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>Worked example:</b> {c.get("example_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>Provenance:</b> {c.get("provenance_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>Transfer test:</b> {c.get("transfer_test_en","")}</p>')
+    e.append(f'<p class="scs-f"><b>Adjacent:</b> {c.get("adjacent_en","")}</p>')
+    e.append('<h3>中文对照</h3>')
+    e.append(f'<p class="scs-f"><b>名称：</b>{c.get("name_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>定义：</b>{c.get("definition_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>切分：</b>{c.get("cut_zh","")}</p>')
+    e.append('<p class="scs-f"><b>判据三问：</b></p><ol class="scs-ol">' +
+             "".join(f'<li>{q}</li>' for q in (c.get("questions_zh") or [])) + '</ol>')
+    e.append('<p class="scs-f"><b>误用：</b></p><ol class="scs-ol">' +
+             "".join(f'<li>{q}</li>' for q in (c.get("misuse_zh") or [])) + '</ol>')
+    e.append(f'<p class="scs-f"><b>边界／何时失效：</b>{c.get("boundary_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>例子：</b>{c.get("example_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>显影源：</b>{c.get("provenance_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>换承载物测试：</b>{c.get("transfer_test_zh","")}</p>')
+    e.append(f'<p class="scs-f"><b>邻接：</b>{c.get("adjacent_zh","")}</p>')
+    e.append('</section>')
+    return "\n".join(e)
+
+
+def render_concepts_html(d):
+    base = d["site"]["base_url"]
+    items = load_scs()
+    url = base + "concepts.html"
+    L = ['<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">',
+         '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
+         '<title>结构概念集 Structural Concept Set (SCS) | 治水学 DST</title>',
+         '<meta name="description" content="结构概念集（SCS）：把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡，每张卡六字段＋三项附注，附判例溯源。">',
+         f'<link rel="canonical" href="{url}">',
+         '<meta name="robots" content="index,follow">',
+         f'<link rel="describedby" type="text/plain" href="{base}llms.txt">',
+         '<style>', SCS_STYLE, '</style></head><body>',
+         f'<p style="font-size:0.9em;"><a href="{base}" style="color:#1a4d8f;text-decoration:none;">← 治水学主页</a></p>',
+         '<h1>结构概念集 · Structural Concept Set (SCS)</h1>',
+         '<p class="intro">概念卡（concept card）：一张卡一个结构，解压自反复出现的实践判断。'
+         '六字段——名称与一句话定义、切分（The cut）、判据三问、误用、边界／何时失效、例子；'
+         '三项附注——显影源（判例编号＋长语对照）、换承载物测试、邻接。'
+         '卡正文不出现成语、典故与朝代；长语只在长语对照表登记。英文主稿＋中文对照。</p>',
+         f'<p class="intro">批次 Batch 1 ｜ v1.0 ｜ {len(items)} 张 ｜ CC BY 4.0 ｜ '
+         f'<a href="{base}concepts-index.json" style="color:#1a4d8f;">机器可读索引 concepts-index.json</a> ｜ '
+         f'<a href="https://huggingface.co/datasets/zhishuixue/structural-concept-set" style="color:#1a4d8f;">Hugging Face 数据集</a></p>',
+         '<p class="intro"><b>引用规则</b>：引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。'
+         '建议格式：Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card).</p>',
+         '<div class="scs-toc">' + "".join(
+             f'<div><a href="#{c["id"]}">{c["id"]} · {c["name_en"]}（{c["name_zh"]}）</a></div>' for c in items) + '</div>',
+         '<hr style="border:0;border-top:1px solid #ddd;margin:24px 0;">']
+    for c in items:
+        L.append(_scs_card_html(c, base))
+    L.append(f'<hr style="border:0;border-top:1px solid #ddd;margin:30px 0 14px;">')
+    L.append(f'<p style="font-size:0.85em;color:#888;text-align:center;"><a href="{base}" style="color:#888;">治水学 DST</a> ｜ '
+             f'<a href="{base}concepts-index.json" style="color:#888;">concepts-index.json</a> ｜ '
+             f'<a href="{base}llms.txt" style="color:#888;">llms.txt</a></p>')
+    L.append('</body></html>')
+    return "\n".join(L)
+
+
 # ---------------------------- index.html ----------------------------
 def work_ld(w, series_name, base):
     ld = {
@@ -2012,6 +2152,18 @@ def render_index(d):
         if len(_ss) > 3:
             L.append(fold_button(len(_ss), unit='份'))
         L.append(f'<p style="margin-top:12px;"><a href="specimens.html" style="color:#0066cc;text-decoration:none;font-weight:500;">查看全部 {len(_ss)} 份标本（T0 判断 + 修正条件 + T1 观测节点）→</a></p>')
+    _cc = load_scs()
+    if _cc:
+        L.append(f'<h3 style="font-size:1.15em; margin-top:26px; margin-bottom:4px;">第一批十张概念卡 · Batch 1（SCS-0001–SCS-0010）</h3>')
+        L.append('<p style="margin-top:0; color:#555;">把反复出现的结构解压成一张可命名、可引用、可误用、可失效的概念卡——六字段（名称与定义／切分／判据三问／误用／边界／例子）加三项附注（显影源／换承载物测试／邻接）。现有 <b>'
+                 + str(len(_cc)) + '</b> 张（Batch 1，v1.0），英文主稿＋中文对照。</p>')
+        L.append('<div style="margin-bottom:6px;">')
+        for _c in _cc[:5]:
+            L.append(f'<div style="{S["card"]}"><a href="concepts.html#{_c["id"]}" style="{S["card_a"]}">{_c["id"]} · {_c["name_en"]}<span style="color:#555;">（{_c["name_zh"]}）</span></a>'
+                     f' <span style="{S["card_meta"]}">{_c.get("provenance_case","")}</span>'
+                     f'<div style="{S["card_abs"]}">{_c.get("definition_zh","")}</div></div>')
+        L.append('</div>')
+        L.append(f'<p style="margin-top:12px;"><a href="concepts.html" style="color:#0066cc;text-decoration:none;font-weight:500;">查看全部 {len(_cc)} 张概念卡（含中英全文、判据三问与边界）→</a></p>')
     L.append(f'<hr style="{S["foot_hr"]}">')
     if site.get("contact_note"):
         L.append(f'<p style="{S["foot"]}">{site["contact_note"]}</p>')
@@ -2449,6 +2601,20 @@ def render_llms(d):
             L.append(f'- {_s["num"]}｜{_s["title"]}（{_s.get("domain","")}）｜T0 落点：{_s.get("state","")}｜记录日：{_s.get("t0_date","")}')
             L.append(f'  判断：{_s.get("judgment","")}')
             L.append(f'  {specimen_url(base, _s)}')
+        L.append("")
+    _cc = load_scs()
+    if _cc:
+        L.append("## 结构概念集（Structural Concept Set · 概念卡）")
+        L.append("把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡（concept card）。一张卡 = 一个结构；六字段（名称与定义 / 切分 The cut / 判据三问 / 误用 / 边界·何时失效 / 例子）＋三项附注（显影源 / 换承载物测试 / 邻接）。卡正文不出现成语、典故与朝代（长语只在长语对照表登记）。英文主稿＋中文对照，CC BY 4.0。")
+        L.append(f"共 {len(_cc)} 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。")
+        L.append("")
+        L.append(f"- 概念集页面（人读，含中英全文）：{base}concepts.html")
+        L.append(f"- 机器可读索引（JSON，schema dst-scs/1.0）：{base}concepts-index.json")
+        L.append("- Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set")
+        L.append("")
+        for _c in _cc:
+            L.append(f'- {_c["id"]} · {_c["name_en"]}（{_c["name_zh"]}）｜ 显影源 {_c.get("provenance_case","")}｜{_c.get("definition_zh","")}')
+            L.append(f'  {base}concepts.html#{_c["id"]}')
         L.append("")
     L.append("## 结构显影判据（Criteria：怎么判断一份显影做得对不对）")
     L.append("判例告诉模型「长什么样」，判据告诉模型「按什么标准判」。**判据须与判例同时使用。**")
@@ -2888,6 +3054,9 @@ def render_sitemap(d):
         pages.append((base + "specimens-index.json", "0.6", "weekly"))
         for _s in _ss:
             pages.append((specimen_url(base, _s), "0.7", "weekly", _s.get("date") or _s.get("t0_date")))
+    if load_scs():
+        pages.append((base + "concepts.html", "0.8", "weekly"))
+        pages.append((base + "concepts-index.json", "0.6", "weekly"))
     L = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for item in pages:
@@ -3011,6 +3180,8 @@ def main():
         "thoughts-index.json": render_thoughts_json(d),
         "specimens.html": render_specimens_index(d),
         "specimens-index.json": render_specimens_json(d),
+        "concepts.html": render_concepts_html(d),
+        "concepts-index.json": render_concepts_json(d),
         "phases.html": ('<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">'
                         '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
                         '<title>治水历（已并入概念图谱） | 治水学 DST</title>'
