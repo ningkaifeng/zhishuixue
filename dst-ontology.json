@@ -3,7 +3,7 @@
   "title": "治水学诊断本体",
   "titleEn": "DST Diagnosis Ontology",
   "version": "v0.2",
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-20",
   "license": "CC BY 4.0",
   "maintainer": "宁凯峰（独立研究者）· ORCID 0009-0001-4414-6058",
   "source": "https://zhishuixue.com/ontology.json",
@@ -12,7 +12,7 @@
     {
       "id": "terms",
       "name": "terms.json",
-      "full": "terms.json（术语母表，100 条）",
+      "full": "terms.json（术语母表 · 条数以 count 字段为准）",
       "url": "https://zhishuixue.com/terms.json",
       "role": "概念定义（术语层权威）"
     },
@@ -47,7 +47,7 @@
       "definition": "存在在可观测层面的唯一形式：系统通过持续对抗失序压力以维持自身运作完整性。",
       "termId": "DST-B-01",
       "termUrl": "https://zhishuixue.com/glossary.html#sustenance",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "ti",
@@ -56,7 +56,7 @@
       "definition": "动力-规则协同的内在结构（不是动力层）；由动力层（三浪）与规则层（三元）协同构成。",
       "termId": "DST-B-07",
       "termUrl": "https://zhishuixue.com/glossary.html#ti",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "force-generation",
@@ -89,7 +89,7 @@
       "definition": "规则引导动力去改造、转化、消除压力源；作用对象是压力的生成源。",
       "termId": "DST-D-02",
       "termUrl": "https://zhishuixue.com/glossary.html#dredging",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "op-boundary",
@@ -98,7 +98,7 @@
       "definition": "规则引导动力去守护底线、建立防御、维持核心结构稳定；作用对象是系统边界。",
       "termId": "DST-D-03",
       "termUrl": "https://zhishuixue.com/glossary.html#arking",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "op-consensus",
@@ -107,7 +107,7 @@
       "definition": "规则引导动力去凝聚共识、校准方向、协调集体行动；作用对象是主体间关系。",
       "termId": "DST-D-04",
       "termUrl": "https://zhishuixue.com/glossary.html#sacrificing",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "state",
@@ -166,7 +166,7 @@
       "definition": "动力层与规则层之间结构性的非同步耦合：传导时间差恒大于零且不可消除，使动态适配无法完全闭合。",
       "termId": "DST-E-01",
       "termUrl": "https://zhishuixue.com/glossary.html#layered-asynchrony",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "response-gap",
@@ -175,7 +175,7 @@
       "definition": "规则层完成有效响应所需周期，超过系统承受而不发生核心功能损害的时间窗口的部分。响应缺口天然非负——超过窗口才有缺口。",
       "termId": "DST-E-02",
       "termUrl": "https://zhishuixue.com/glossary.html#response-gap",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     }
   ],
   "relations": [
@@ -232,7 +232,7 @@
       "predicate": "actsOn",
       "object": "pressure-source",
       "description": "源头改造的作用对象是压力的生成源。",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "r-op-boundary",
@@ -240,7 +240,7 @@
       "predicate": "actsOn",
       "object": "system-boundary",
       "description": "底线守护的作用对象是系统边界。",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "r-op-consensus",
@@ -248,7 +248,7 @@
       "predicate": "actsOn",
       "object": "intersubjective-relation",
       "description": "共识凝聚的作用对象是主体间关系。",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "r-response-gap",
@@ -256,7 +256,7 @@
       "predicate": "isA",
       "object": "layered-asynchrony",
       "description": "响应缺口是分层异步的表现（术语母表中其上位即分层异步）。",
-      "source": "terms.json（术语母表，100 条）"
+      "source": "terms.json（术语母表 · 条数以 count 字段为准）"
     },
     {
       "id": "r-op-form",

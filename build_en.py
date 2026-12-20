@@ -213,6 +213,7 @@ def render(en, person, works, base_url):
     L.append(f'<meta name="description" content="{esc(s["description"])}">')
     L.append(f'<link rel="canonical" href="{base_url}en/">')
     L.append(f'<link rel="alternate" hreflang="zh-CN" href="{base_url}">')
+    L.append(f'<link rel="describedby" type="text/plain" href="{base_url}llms.txt">')
 
     ld = {
         "@context": "https://schema.org",

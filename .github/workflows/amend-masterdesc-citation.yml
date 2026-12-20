@@ -1,0 +1,26 @@
+name: Amend master citation name
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/masterdesc-amend/**"
+  workflow_dispatch:
+
+jobs:
+  amend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Amend
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 -u zenodo-release/masterdesc-amend/amend_citation.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/masterdesc-amend/amend_result.json || true

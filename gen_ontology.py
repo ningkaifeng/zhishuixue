@@ -3,7 +3,7 @@
 
 铁律：每一条概念/关系/取值/判据都来自知识库已有文档，逐条标注 source，
 不虚拟创造。三条权威源：
-  S1 = terms.json（术语母表 100 条，官网已发布）
+  S1 = terms.json（术语母表，官网已发布）
   S2 = 《复杂系统诊断的判据 v1.1》（AI治理库·标本库）
   S3 = 《标本库·领域对接口径 v1.2》（AI治理库·标本库）
 """
@@ -12,7 +12,7 @@ import json, datetime
 NOW = datetime.datetime.now().strftime("%Y-%m-%d")
 BASE = "https://zhishuixue.com"
 
-S1 = "terms.json（术语母表，100 条）"
+S1 = "terms.json（术语母表 · 条数以 count 字段为准）"
 S2 = "《复杂系统诊断的判据 v1.1》"
 S3 = "《标本库·领域对接口径 v1.2》"
 S6 = "《通用结构语法·诊断工作表 v2.0》"

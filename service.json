@@ -430,7 +430,7 @@
   },
   "terms": {
    "url": "https://zhishuixue.com/terms.json",
-   "desc": "100 条术语本体：中英名 / 层级 / 上下位 / 归属 / 相关判例 / DOI"
+   "desc": "术语本体：中英名 / 层级 / 上下位 / 归属 / 相关判例 / DOI（条数以 count 字段为准）"
   },
   "cases": {
    "url": "https://zhishuixue.com/cases-index.json",

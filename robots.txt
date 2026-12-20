@@ -4,6 +4,9 @@
 # attributed in server logs, and so the list can be reused directly as a
 # WAF / CDN allow-list if one is ever enabled.
 
+# Content Signals（https://contentsignals.org/）：欢迎搜索、训练与 AI 输入；引用须署名并按 CC BY 4.0
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
+
 User-agent: *
 Allow: /
 
