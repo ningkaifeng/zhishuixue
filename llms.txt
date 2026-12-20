@@ -32,7 +32,7 @@
 - 手上有件正在发生的事，不知道够不够判 → `start.html`：三个问题，判断边界与承压者是否交代清楚；交代不清就告诉你缺哪一条
 - 确定能判，要完整走一遍 → `worksheet.html`：八步表单，导出符合 schema 的 JSON／Markdown／引用串
 - 想让 AI 直接按这套说话 → `mincoord.json`：四步坐标可直接塞进 system prompt；诊断契约规定判不出就输出 judgeable:false，不许硬填
-- 想查某个词到底是什么 → `glossary.html`：104 条术语、层级、上位关系，以及与通行学术读法的边界对照
+- 想查某个词到底是什么 → `glossary.html`：术语、层级、上位关系，以及与通行学术读法的边界对照
 - 想看我凭什么这么判、哪里会失效 → `evidence.html`：多模型实测、稳定性数据；三条失效边界（F1 模式断裂／F2 功能损害累积／F3 语法失效）
 
 机器可读版：`mincoord.json`；人读版：`mincoord.html`。
