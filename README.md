@@ -97,6 +97,14 @@
 
 ## 联系
 
+合作与授权：内容全部 CC BY 4.0 开放、可自取；需要定制或嵌入时，可交付三样——
+
+1. **双语术语与概念卡机读包**：`terms.json` ／ [`concepts-index.json`](concepts-index.json) ／ Hugging Face 数据集（可商用）
+2. **判据与诊断契约**：[`criteria.json`](criteria.json) ／ [`dst-diagnosis.schema.json`](dst-diagnosis.schema.json) ／ 反例集与回归用例——可嵌入自有 agent 作 rubric（附边界与拒答条款）
+3. **结构审计**：按你提供的材料出一份可核对字段表（边界／承压者／五态落点／杠杆点／失效条件；只显影结构、不代答）
+
+出版、翻译与 AI 智能体授权同一邮箱。
+
 - ORCID: https://orcid.org/0009-0001-4414-6058
 - Google Scholar: https://scholar.google.com/citations?hl=zh-CN&user=40D7O5MAAAAJ
 - Hugging Face 数据集: https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure
