@@ -73,7 +73,7 @@
 
 ### 存档（早期文献）
 
-- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981176
+- **存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）** ｜ 第零卷·认识论部分 · 中英双语 · v1.1 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23981176
 - **结构到结构——治水学知识形态的认识论奠基** ｜ 认识论 · v1.2 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23056449
 
 ## 决策显影库（判例）

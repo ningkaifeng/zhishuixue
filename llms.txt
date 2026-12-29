@@ -242,6 +242,7 @@
 
 - 存在与存续：元分界宣言
   https://doi.org/10.5281/zenodo.23981176
+  （引用一律用概念 DOI；v1.1 的版本记录：https://doi.org/10.5281/zenodo.25772570）
 - 结构到结构——治水学知识形态的认识论奠基
   https://doi.org/10.5281/zenodo.23056449
   （引用一律用概念 DOI；v1.2 的版本记录：https://doi.org/10.5281/zenodo.24737076）

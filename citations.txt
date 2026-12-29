@@ -22,7 +22,8 @@
   year={2026},
   publisher={Zenodo},
   doi={10.5281/zenodo.23981176},
-  url={https://doi.org/10.5281/zenodo.23981176}
+  url={https://doi.org/10.5281/zenodo.23981176},
+  note={版本 v1.1（版本 DOI: 10.5281/zenodo.25772570）；引用请用概念 DOI 10.5281/zenodo.23981176}
 }
 
 @misc{ning2026dayu,
