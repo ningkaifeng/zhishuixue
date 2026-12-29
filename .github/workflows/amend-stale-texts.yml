@@ -1,0 +1,26 @@
+name: Amend stale texts in Zenodo records
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "zenodo-release/staletext-amend/**"
+  workflow_dispatch:
+
+jobs:
+  amend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Amend
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 -u zenodo-release/staletext-amend/amend_stale_texts.py
+      - name: Show result
+        if: always()
+        run: cat zenodo-release/staletext-amend/amend_result.json || true
