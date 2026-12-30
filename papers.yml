@@ -548,6 +548,25 @@ works:
     bib_type: misc
     bib_publisher: Zenodo
 
+  - id: litpos-shared-problem-domain
+    section: epistemology
+    type: ScholarlyArticle
+    title: "共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位"
+    card_title: "共享问题域与止步处"
+    doi: "10.5281/zenodo.25776950"
+    doi_version: "10.5281/zenodo.25776951"
+    version_label: "v1.0"
+    date: "2026-12-30"
+    lang: "zh-CN"
+    card_meta: "认识论 · 文献定位 · v1.0 · Zenodo, 2026"
+    abstract: "本文把与「存续」相邻的四族文献——过程／关系／动词诸本体论、元本体论、persistence 讨论、以及「另开一栏」的尝试——放在同一张表上，逐族标出已到之处与止步之处，并给出三条可操作的判据：①并置诸本体论并指认共享问题域；②把 persistence 从该问题域的收编中析出；③给出不依赖本体论承诺、且附失效条件与止步处的差异判据。检索读数：①已到；②只见收编实录，未见析出；③未见。全篇为文献定位（文献依据层，非理论层），不评高下、不代签被引作者意图、不把「未见」读成「没有」。"
+    jsonld_abstract: "A literature-positioning note (a basis layer, not a theoretical claim). Four adjacent families of literature are placed on one table — process / relational / verbal ontologies, meta-ontology, the persistence debates, and attempts to open another column. Three checkable criteria are stated: (1) juxtapose the ontologies and name the shared problem domain; (2) extract persistence from that domain's assimilation; (3) offer a difference criterion that does not rely on ontological commitment and carries its own failure conditions. Retrieval reading: (1) reached; (2) only records of assimilation, no extraction; (3) not found."
+    keywords: ["共享问题域", "止步处", "文献定位", "过程本体论", "关系本体论", "动词存在论", "persistence", "元本体论", "存在域", "存续域", "结构显影", "治水学", "Dynamic Sustenance Theory"]
+    cite_title: "共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位"
+    bib_key: ning2026litpos
+    bib_type: misc
+    bib_publisher: Zenodo
+
   - id: article-1
     section: theory
     type: ScholarlyArticle
