@@ -455,7 +455,7 @@ works:
 
   # ---------- 第零卷 ----------
   - id: volume-0-meta-declaration
-    section: archive
+    section: epistemology
     type: ScholarlyArticle
     title: "存在与存续：元分界宣言（Existence and Sustenance: A Meta-Demarcation Declaration）"
     card_title: "存在与存续：元分界宣言"
