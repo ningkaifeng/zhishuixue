@@ -3,7 +3,7 @@
  "title": "治水学·生长记录",
  "titleEn": "DST Growth Log",
  "versionLabel": "v1.0",
- "updated": "2026-12-16",
+ "updated": "2026-12-30",
  "license": "CC BY 4.0",
  "source": "https://zhishuixue.com/growth.json",
  "maintainer": {
@@ -11,9 +11,9 @@
   "orcid": "https://orcid.org/0009-0001-4414-6058"
  },
  "citeKey": "dst-growth-v1.0",
- "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-16．https://zhishuixue.com/growth.json",
+ "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-30．https://zhishuixue.com/growth.json",
  "totals": {
-  "papers": 29,
+  "papers": 30,
   "terms": 108,
   "cases": 50
  },
@@ -832,6 +832,19 @@
      "id": "scs-1",
      "title": "Structural Concept Set (SCS) — Concept Cards, Batch 1 (SCS-0001–SCS-0010)",
      "doi": "10.5281/zenodo.25265529"
+    }
+   ],
+   "cases": [],
+   "nPapers": 1,
+   "nCases": 0
+  },
+  {
+   "date": "2026-12-30",
+   "papers": [
+    {
+     "id": "litpos-shared-problem-domain",
+     "title": "共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位",
+     "doi": "10.5281/zenodo.25776950"
     }
    ],
    "cases": [],

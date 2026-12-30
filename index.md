@@ -41,6 +41,7 @@
 - **大禹治水与存续域的知识形态——一种被遮蔽的认识论原型** ｜ 认识论 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23185395
 - **命题式与结构式：人类知识形态的另一种读法** ｜ 认识论 · v2.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.23609362
 - **不做本体论：治水学为什么不占「这一格」（Not Doing Ontology: Why Dynamic Sustenance Theory Does Not Enter the Ontological Tier）** ｜ 认识论 · 中英双语 · v1.3 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.24436102
+- **共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位** ｜ 认识论 · 文献定位 · v1.0 · Zenodo, 2026 ｜ https://doi.org/10.5281/zenodo.25776950
 
 ### 自主知识体系建设
 
