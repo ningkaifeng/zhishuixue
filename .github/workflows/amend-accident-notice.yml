@@ -1,0 +1,23 @@
+name: Amend accident notice in 5 mistaken records (2026-12-31)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'zenodo-release/accident-notice/**'
+      - '.github/workflows/amend-accident-notice.yml'
+  workflow_dispatch:
+
+jobs:
+  amend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Amend descriptions
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/accident-notice/amend.py
