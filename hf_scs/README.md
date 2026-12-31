@@ -28,9 +28,11 @@ A *concept card* is one structure, named and defined so it can be used without r
 six fields — **name & definition**, **the cut**, **three diagnostic questions**, **misuse**,
 **boundary / when it fails**, **worked example** — plus provenance, transfer test and adjacent fields.
 
-Batch 1: **SCS-0001 – SCS-0010** (10 cards), v1.0, 2026-12-16. CC BY 4.0.
+Batch 1–2: **SCS-0001 – SCS-0020** (20 cards), v1.1, 2026-12-31. CC BY 4.0.
 
-Concept DOI: **10.5281/zenodo.25265529** ｜ Version DOI (v1.0): 10.5281/zenodo.25265530 ｜ Website: https://zhishuixue.com/concepts.html
+Batch 1 (SCS-0001 – SCS-0010) released 2026-12-16; Batch 2 (SCS-0011 – SCS-0020) added 2026-12-31.
+
+Concept DOI: **10.5281/zenodo.25265529** ｜ Version DOI (v1.1): 10.5281/zenodo.25828770 ｜ Website: https://zhishuixue.com/concepts.html
 
 ## What is in the files
 
@@ -39,7 +41,7 @@ Concept DOI: **10.5281/zenodo.25265529** ｜ Version DOI (v1.0): 10.5281/zenodo.
 | `scs-cards.jsonl` | `cards` | one concept card per row, full bilingual fields (en + zh) |
 | `scs-longphrases.jsonl` | `long_phrases` | the long-phrase (成语) ↔ concept registry: which compressed saying a card was decompressed from |
 
-## Batch 1 cards
+## Batch 1–2 cards
 
 | id | Name | 中文名 | Case |
 |---|---|---|---|
@@ -53,6 +55,16 @@ Concept DOI: **10.5281/zenodo.25265529** ｜ Version DOI (v1.0): 10.5281/zenodo.
 | SCS-0008 | Habituation feint | 脱敏佯动 | B-0007 |
 | SCS-0009 | Visible tether | 明线牵制 | B-0008 |
 | SCS-0010 | Outsider vantage | 界外观望 | B-0009 |
+| SCS-0011 | Manufactured trust | 制造信任 | B-0010 |
+| SCS-0012 | Loss redirection | 损失改道 | B-0011 |
+| SCS-0013 | Incidental gain | 顺手取利 | B-0012 |
+| SCS-0014 | Reconnaissance probe | 试探侦察 | B-0013 |
+| SCS-0015 | Legitimacy grafting | 名号嫁接 | B-0014 |
+| SCS-0016 | Dislodging lure | 引离依托 | B-0015 |
+| SCS-0017 | Strategic loosening | 主动松手 | B-0016 |
+| SCS-0018 | Bait matching | 诱饵匹配 | B-0017 |
+| SCS-0019 | Hub strike | 枢纽打击 | B-0018 |
+| SCS-0020 | Supply severance | 切断供给 | B-0019 |
 
 ## How to cite
 

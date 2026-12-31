@@ -1449,18 +1449,18 @@ def render_concepts_json(d):
         "schema": "dst-scs/1.0",
         "name": "Structural Concept Set (SCS)",
         "name_zh": "结构概念集",
-        "batch": 1,
-        "version": "1.0",
-        "date": "2026-12-16",
+        "batch": "1–2",
+        "version": "1.1",
+        "date": "2026-12-31",
         "count": len(items),
         "license": "CC BY 4.0",
         "language": "eng",
         "url": base + "concepts.html",
-        "citedAs": "Ning, K. (2026). Structural Concept Set (SCS), Batch 1 (SCS-0001–SCS-0010), v1.0. Zenodo. https://doi.org/10.5281/zenodo.25265529",
+        "citedAs": "Ning, K. (2026). Structural Concept Set (SCS), Batch 1–2 (SCS-0001–SCS-0020), v1.1. Zenodo. https://doi.org/10.5281/zenodo.25265529",
         "citeFormat": "Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card).",
         "citeRule": "引用任一卡时，须连同其所依据的判例编号一并标出（如 SCS-0001 ← B-0041）。判据须与判例同时使用。",
         "doi": "https://doi.org/10.5281/zenodo.25265529",
-        "doiVersion": "https://doi.org/10.5281/zenodo.25265530",
+        "doiVersion": "https://doi.org/10.5281/zenodo.25828770",
         "hfDataset": "https://huggingface.co/datasets/zhishuixue/structural-concept-set",
         "health": _scs_health(items),
         "cards": items,
@@ -1524,7 +1524,7 @@ def render_concepts_html(d):
          '六字段——名称与一句话定义、切分（The cut）、判据三问、误用、边界／何时失效、例子；'
          '三项附注——显影源（判例编号＋长语对照）、换承载物测试、邻接。'
          '卡正文不出现成语、典故与朝代；长语只在长语对照表登记。英文主稿＋中文对照。</p>',
-         f'<p class="intro">批次 Batch 1 ｜ v1.0 ｜ {len(items)} 张 ｜ CC BY 4.0 ｜ '
+         f'<p class="intro">批次 Batch 1–2 ｜ v1.1 ｜ {len(items)} 张 ｜ CC BY 4.0 ｜ '
          f'<a href="{base}concepts-index.json" style="color:#1a4d8f;">机器可读索引 concepts-index.json</a> ｜ '
          f'<a href="https://huggingface.co/datasets/zhishuixue/structural-concept-set" style="color:#1a4d8f;">Hugging Face 数据集</a></p>',
          '<p class="intro"><b>引用规则</b>：引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。'
@@ -2162,9 +2162,9 @@ def render_index(d):
         L.append(f'<p style="margin-top:12px;"><a href="specimens.html" style="color:#0066cc;text-decoration:none;font-weight:500;">查看全部 {len(_ss)} 份标本（T0 判断 + 修正条件 + T1 观测节点）→</a></p>')
     _cc = load_scs()
     if _cc:
-        L.append(f'<h3 style="font-size:1.15em; margin-top:26px; margin-bottom:4px;">第一批十张概念卡 · Batch 1（SCS-0001–SCS-0010）</h3>')
+        L.append(f'<h3 style="font-size:1.15em; margin-top:26px; margin-bottom:4px;">概念卡 Batch 1–2（SCS-0001–SCS-0020）</h3>')
         L.append('<p style="margin-top:0; color:#555;">把反复出现的结构解压成一张可命名、可引用、可误用、可失效的概念卡——六字段（名称与定义／切分／判据三问／误用／边界／例子）加三项附注（显影源／换承载物测试／邻接）。现有 <b>'
-                 + str(len(_cc)) + '</b> 张（Batch 1，v1.0），英文主稿＋中文对照。</p>')
+                 + str(len(_cc)) + '</b> 张（Batch 1–2，v1.1），英文主稿＋中文对照。</p>')
         L.append('<div style="margin-bottom:6px;">')
         for _c in _cc[:5]:
             L.append(f'<div style="{S["card"]}"><a href="concepts.html#{_c["id"]}" style="{S["card_a"]}">{_c["id"]} · {_c["name_en"]}<span style="color:#555;">（{_c["name_zh"]}）</span></a>'
@@ -2618,10 +2618,10 @@ def render_llms(d):
     if _cc:
         L.append("## 结构概念集（Structural Concept Set · 概念卡）")
         L.append("把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡（concept card）。一张卡 = 一个结构；六字段（名称与定义 / 切分 The cut / 判据三问 / 误用 / 边界·何时失效 / 例子）＋三项附注（显影源 / 换承载物测试 / 邻接）。卡正文不出现成语、典故与朝代（长语只在长语对照表登记）。英文主稿＋中文对照，CC BY 4.0。")
-        L.append(f"共 {len(_cc)} 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。")
+        L.append(f"共 {len(_cc)} 张（Batch 1–2，v1.1，2026-12-31）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。")
         L.append("")
         L.append(f"- 概念集页面（人读，含中英全文）：{base}concepts.html")
-        L.append(f"- 概念集英文页（English-only，十张卡英文全文）：{base}en/concepts.html")
+        L.append(f"- 概念集英文页（English-only，全部卡英文全文）：{base}en/concepts.html")
         L.append(f"- 机器可读索引（JSON，schema dst-scs/1.0）：{base}concepts-index.json")
         L.append("- Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set")
         L.append("")

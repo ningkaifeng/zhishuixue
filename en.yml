@@ -1,6 +1,6 @@
 # 英文站文案（English gateway）—— 首屏秩序重做版 v2.0
 # 设计原则：一页门牌，不给档案馆；首屏只回答「这是什么、为什么看、从哪进」。
-# 事实口径：英文扩展篇 5 篇（en-1~en-5）；中文论纲系列 9 篇；全部作品 29 项；结构概念集 10 张卡（SCS-0001~SCS-0010）。
+# 事实口径：英文扩展篇 5 篇（en-1~en-5）；中文论纲系列 9 篇；全部作品 30 项；结构概念集 20 张卡（SCS-0001~SCS-0020）。
 
 site:
   title: "Dynamic Sustenance Theory (DST) · Ning Kaifeng"
@@ -88,10 +88,10 @@ not_what:
 
 concepts:
   heading: "Structural Concept Set (SCS)"
-  note: "Ten concept cards, written English-first. Each card extracts one recurring structure from a documented case and turns it into something you can name, cite, misuse and falsify."
+  note: "Twenty concept cards (Batch 1–2), written English-first. Each card extracts one recurring structure from a documented case and turns it into something you can name, cite, misuse and falsify."
   cite_rule: "Cite any card together with the case it was extracted from — e.g. SCS-0001 ← B-0041."
   links:
-    - label: "Read the ten cards"
+    - label: "Read the twenty cards"
       href: "concepts.html"
     - label: "Machine index (JSON)"
       href: "https://zhishuixue.com/concepts-index.json"

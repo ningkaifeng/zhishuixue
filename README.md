@@ -31,7 +31,7 @@
 | 决策判例（六要素） | 50 篇 | 事件尺度 |
 | 思想显影（五段） | 21 篇 | 体系尺度 |
 | 术语 | 108 条 | 概念骨架 |
-| 结构概念集（概念卡 SCS） | 10 张（Batch 1） | 通用结构，解压自判例 |
+| 结构概念集（概念卡 SCS） | 20 张（Batch 1–2） | 通用结构，解压自判例 |
 | 治水历定位刻度 | 18 格 | 未发事件的坐标 |
 
 ## 七层结构（按可调用顺序）
@@ -53,7 +53,7 @@
 | 需求 | 读哪个 |
 |---|---|
 | 先理解整体 | [`llms.txt`](https://zhishuixue.com/llms.txt) —— 整站说明书，含引用规范与全部机器文件索引 |
-| 想一次读完 | [`llms-full.txt`](llms-full.txt) —— 全量纯文本：判据 + 50 篇判例 + 108 条术语 + 18 格治水历 + 21 篇思想显影 + 10 张概念卡（8 节） |
+| 想一次读完 | [`llms-full.txt`](llms-full.txt) —— 全量纯文本：判据 + 50 篇判例 + 108 条术语 + 18 格治水历 + 21 篇思想显影 + 20 张概念卡（9 节） |
 | 想程序化调用 | [`knowledge-pack.json`](knowledge-pack.json) —— 结构化知识包，六部分分节（含 part6_concepts 结构概念集），带 usage_boundary 拒答条款 |
 
 另有 [`feed.xml`](feed.xml)（Atom 订阅，论文 / 判例 / 思想显影按日期倒序）与 [`hf_dataset/`](hf_dataset)（Hugging Face 主数据集镜像，五配置）、[`hf_scs/`](hf_scs)（结构概念集独立数据集，两配置：cards / long_phrases）。
@@ -70,7 +70,7 @@
 - 结构显影的判据：`10.5281/zenodo.23486787`
 - 决策显影库（判例合辑 v1.0）：`10.5281/zenodo.23664767`
 - 思想显影库（结构显影合辑，最新 v4.0）：`10.5281/zenodo.23766352`
-- 结构概念集 SCS（Batch 1，概念 DOI）：`10.5281/zenodo.25265529`（版本 DOI `10.5281/zenodo.25265530`）
+- 结构概念集 SCS（Batch 1–2，v1.1，概念 DOI）：`10.5281/zenodo.25265529`（版本 DOI `10.5281/zenodo.25828770`）
 - 训练与检索数据集（镜像）：<https://huggingface.co/datasets/zhishuixue/dst-decision-disclosure>
 - 结构概念集数据集（HF，独立）：<https://huggingface.co/datasets/zhishuixue/structural-concept-set>
 - 机器可读引用条目：[`citations.bib`](citations.bib) / [`citations.txt`](citations.txt)

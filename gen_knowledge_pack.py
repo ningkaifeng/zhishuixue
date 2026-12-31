@@ -266,7 +266,7 @@ pack['part6_concepts'] = {
              '＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。'),
     'citeRule': '引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）；判据须与判例同时使用。',
     'citeFormat': 'Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set (SCS). Zenodo. https://doi.org/10.5281/zenodo.25265529',
-    'version': 'v1.0', 'batch': 1, 'date': '2026-12-16',
+    'version': 'v1.1', 'batch': '1–2', 'date': '2026-12-31',
     'url': 'https://zhishuixue.com/concepts.html',
     'urlEn': 'https://zhishuixue.com/en/concepts.html',
     'index': 'https://zhishuixue.com/concepts-index.json',

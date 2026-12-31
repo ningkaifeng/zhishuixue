@@ -401,7 +401,7 @@ N_SCS = 0
 
 
 def render_concepts_page(en, person, base_url):
-    """en/concepts.html —— 结构概念集十张卡英文全文页（纯英文，数据取 scs-cards.jsonl 的 *_en 字段）。"""
+    """en/concepts.html —— 结构概念集全部卡英文全文页（纯英文，数据取 scs-cards.jsonl 的 *_en 字段）。"""
     cs = en.get("concepts") or {}
     pg = cs.get("page") or {}
     lb = pg.get("labels") or {}
@@ -456,7 +456,7 @@ def render_concepts_page(en, person, base_url):
     A('<h1 style="font-size:2.1em;">Structural Concept Set (SCS)</h1>')
     A(f'<p class="sub">{esc(pg.get("lede", ""))}</p>')
     A(f'<p class="identity">{esc(pg.get("basis", ""))}</p>')
-    A(f'<p class="trust">Batch 1 · {len(items)} concept cards · v1.0 · 2026-12-16 · CC BY 4.0 · '
+    A(f'<p class="trust">Batch 1–2 · {len(items)} concept cards · v1.1 · 2026-12-31 · CC BY 4.0 · '
       f'DOI 10.5281/zenodo.25265529</p>')
     A("</header>")
     A('<section id="toc">')
