@@ -4146,6 +4146,9 @@
 - 机器索引：https://zhishuixue.com/concepts-index.json
 - DOI：https://doi.org/10.5281/zenodo.25265529
 - HF 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
+- GitHub 数据包（hf_scs/，同内容）：https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs
+  - cards raw：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl
+  - long phrases raw：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl
 - 引用规则：引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）；判据须与判例同时使用。
 
 ### SCS-0001 · Visibility matching（可见度匹配）

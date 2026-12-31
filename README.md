@@ -58,6 +58,16 @@
 
 另有 [`feed.xml`](feed.xml)（Atom 订阅，论文 / 判例 / 思想显影按日期倒序）与 [`hf_dataset/`](hf_dataset)（Hugging Face 主数据集镜像，五配置）、[`hf_scs/`](hf_scs)（结构概念集独立数据集，两配置：cards / long_phrases）。
 
+### 结构概念集数据包（SCS v1.1 · Batch 1–2 · 20 张卡）
+
+GitHub 侧就在 [`hf_scs/`](hf_scs)（README · `CITATION.cff` · `LICENSE` · 两个 JSONL），HF 侧同内容：<https://huggingface.co/datasets/zhishuixue/structural-concept-set>。raw 直链可直接抓：
+
+- [`scs-cards.jsonl`](https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl) —— 20 行，一行一张卡，中英全字段
+- [`scs-longphrases.jsonl`](https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl) —— 20 条长语对照
+- [`concepts-index.json`](https://zhishuixue.com/concepts-index.json) —— 机器索引（schema dst-scs/1.0）
+
+引用：概念 DOI `10.5281/zenodo.25265529` ｜ 版本 DOI（v1.1）`10.5281/zenodo.25828770` ｜ 许可 CC BY 4.0。
+
 三条使用约束（已写入 `criteria.json` 的 `binding` 段）：
 
 1. **判据须与判例同时使用。** 单独使用判据、不参照具体判例所形成的判断，不属于治水学结构显影。

@@ -389,6 +389,11 @@ if _p6.get('items'):
     A('- 机器索引：%s' % _p6.get('index', ''))
     A('- DOI：%s' % _p6.get('doi', ''))
     A('- HF 数据集：%s' % _p6.get('hfDataset', ''))
+    if _p6.get('githubDataset'):
+        A('- GitHub 数据包（hf_scs/，同内容）：%s' % _p6.get('githubDataset'))
+    if (_p6.get('githubRaw') or {}).get('cards'):
+        A('  - cards raw：%s' % _p6['githubRaw']['cards'])
+        A('  - long phrases raw：%s' % _p6['githubRaw'].get('longPhrases', ''))
     A('- 引用规则：%s' % _p6.get('citeRule', ''))
     A('')
     for c in _p6['items']:

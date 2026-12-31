@@ -99,6 +99,8 @@ concepts:
       href: "https://doi.org/10.5281/zenodo.25265529"
     - label: "Hugging Face dataset"
       href: "https://huggingface.co/datasets/zhishuixue/structural-concept-set"
+    - label: "GitHub data package (hf_scs/)"
+      href: "https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs"
   closer: "A card names a structure you can carry into another setting; the case it came from keeps it answerable to evidence."
   page:
     title: "Structural Concept Set (SCS) · Concept Cards"
@@ -173,7 +175,7 @@ machine:
     - label: "Concept-card corpus"
       value: "Hugging Face · zhishuixue/structural-concept-set"
       href: "https://huggingface.co/datasets/zhishuixue/structural-concept-set"
-      desc: "Two configurations: cards (SCS-####) and long phrases (JSONL)."
+      desc: "Two configurations: cards (SCS-####) and long phrases (JSONL). GitHub mirror folder: hf_scs/ (raw JSONL under raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/)."
     - label: "License"
       value: "CC BY 4.0"
       href: "https://creativecommons.org/licenses/by/4.0/"

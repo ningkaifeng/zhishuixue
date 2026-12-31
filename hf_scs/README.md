@@ -87,6 +87,13 @@ A card without its case is an incomplete citation.
 - `long_phrase` — the idiom registered in the long-phrase table (kept out of the card body by design)
 - `dst_interface`, `lever` — internal coordinates of the Dynamic Sustenance Theory layer (notes only)
 
+## Direct raw files (for agents)
+
+- cards (JSONL, 20 rows) — https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl
+- long phrases (JSONL, 20 rows) — https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl
+- machine index (JSON) — https://zhishuixue.com/concepts-index.json
+- GitHub mirror folder — https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs
+
 ## Related
 
 - Dynamic Sustenance Theory — https://zhishuixue.com/

@@ -15,6 +15,11 @@
  "doi": "https://doi.org/10.5281/zenodo.25265529",
  "doiVersion": "https://doi.org/10.5281/zenodo.25828770",
  "hfDataset": "https://huggingface.co/datasets/zhishuixue/structural-concept-set",
+ "githubDataset": "https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs",
+ "githubRaw": {
+  "cards": "https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl",
+  "longPhrases": "https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl"
+ },
  "health": {
   "cardsMissingFields": []
  },

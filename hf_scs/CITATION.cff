@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Structural Concept Set (SCS) — Concept Cards, Batch 1-2 (SCS-0001 to SCS-0020)"
+version: "1.1"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+url: "https://zhishuixue.com/concepts.html"
+repository-code: "https://github.com/ningkaifeng/zhishuixue"
+authors:
+  - family-names: "Ning"
+    given-names: "Kaifeng"
+    orcid: "https://orcid.org/0009-0001-4414-6058"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25265529"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25828770"
+    description: "Version DOI (v1.1)"
+keywords:
+  - structural concepts
+  - concept cards
+  - decision-making
+  - structural grammar
+  - dynamic sustenance theory

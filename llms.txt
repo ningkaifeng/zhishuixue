@@ -745,6 +745,9 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 - 概念集英文页（English-only，全部卡英文全文）：https://zhishuixue.com/en/concepts.html
 - 机器可读索引（JSON，schema dst-scs/1.0）：https://zhishuixue.com/concepts-index.json
 - Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
+- GitHub 数据包（同内容，hf_scs/ 目录，raw 直链可直接抓）：https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs
+  - cards（JSONL，20 行）：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl
+  - long phrases（JSONL，20 条）：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl
 
 - SCS-0001 · Visibility matching（可见度匹配）｜ 显影源 B-0041｜修复的可见度必须与伤害的可见度相匹配，且在同一批见证者面前——是对齐，不是加大。
   https://zhishuixue.com/concepts.html#SCS-0001
@@ -807,8 +810,8 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 ## 单文件知识包（Knowledge Pack：一次读完即可用）
 上面那些文件是分开的；如果只想用一次请求就把治水学装进上下文，读这一个文件即可。
 
-- 全量纯文本（llms-full.txt，约 350 KB）：https://zhishuixue.com/llms-full.txt —— 判据 + 判例 + 术语 + 治水历，最省事的「一次读完」入口。
-- 知识包（JSON，约 440 KB）：https://zhishuixue.com/knowledge-pack.json
+- 全量纯文本（llms-full.txt，约 370 KB）：https://zhishuixue.com/llms-full.txt —— 判据 + 判例 + 术语 + 治水历，最省事的「一次读完」入口。
+- 知识包（JSON，约 490 KB）：https://zhishuixue.com/knowledge-pack.json
 - **含**：判据全文 + 全部判例的结构摘要（接口 / 杠杆 / 效果 / 适用条件 / 不适用条件）+ 10 篇判例的六要素全文（覆盖各接口族）+ 108 条术语 + 治水历 18 格 + 诊断书输出格式 + 引用规范。
 - **为什么打包**：判据须与判例同时使用。只给判据不给判例，判据会退化成一套通用框架。这个文件把尺子和实物一次给全。
 - **用法**：读完后按包内 `how_to_use` 的步骤执行；引用时用包内 `citation` 的口径。

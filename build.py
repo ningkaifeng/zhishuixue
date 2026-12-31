@@ -1462,6 +1462,11 @@ def render_concepts_json(d):
         "doi": "https://doi.org/10.5281/zenodo.25265529",
         "doiVersion": "https://doi.org/10.5281/zenodo.25828770",
         "hfDataset": "https://huggingface.co/datasets/zhishuixue/structural-concept-set",
+        "githubDataset": "https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs",
+        "githubRaw": {
+            "cards": "https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl",
+            "longPhrases": "https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl",
+        },
         "health": _scs_health(items),
         "cards": items,
     }
@@ -1526,7 +1531,8 @@ def render_concepts_html(d):
          '卡正文不出现成语、典故与朝代；长语只在长语对照表登记。英文主稿＋中文对照。</p>',
          f'<p class="intro">批次 Batch 1–2 ｜ v1.1 ｜ {len(items)} 张 ｜ CC BY 4.0 ｜ '
          f'<a href="{base}concepts-index.json" style="color:#1a4d8f;">机器可读索引 concepts-index.json</a> ｜ '
-         f'<a href="https://huggingface.co/datasets/zhishuixue/structural-concept-set" style="color:#1a4d8f;">Hugging Face 数据集</a></p>',
+         f'<a href="https://huggingface.co/datasets/zhishuixue/structural-concept-set" style="color:#1a4d8f;">Hugging Face 数据集</a> ｜ '
+         f'<a href="https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs" style="color:#1a4d8f;">GitHub 数据包 hf_scs/</a></p>',
          '<p class="intro"><b>引用规则</b>：引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。'
          '建议格式：Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set. (concept card).</p>',
          '<div class="scs-toc">' + "".join(
@@ -2624,6 +2630,9 @@ def render_llms(d):
         L.append(f"- 概念集英文页（English-only，全部卡英文全文）：{base}en/concepts.html")
         L.append(f"- 机器可读索引（JSON，schema dst-scs/1.0）：{base}concepts-index.json")
         L.append("- Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set")
+        L.append("- GitHub 数据包（同内容，hf_scs/ 目录，raw 直链可直接抓）：https://github.com/ningkaifeng/zhishuixue/tree/main/hf_scs")
+        L.append("  - cards（JSONL，20 行）：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-cards.jsonl")
+        L.append("  - long phrases（JSONL，20 条）：https://raw.githubusercontent.com/ningkaifeng/zhishuixue/main/hf_scs/scs-longphrases.jsonl")
         L.append("")
         for _c in _cc:
             L.append(f'- {_c["id"]} · {_c["name_en"]}（{_c["name_zh"]}）｜ 显影源 {_c.get("provenance_case","")}｜{_c.get("definition_zh","")}')
