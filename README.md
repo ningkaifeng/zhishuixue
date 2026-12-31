@@ -41,7 +41,7 @@
 | 认识论层 | [`service.json`](service.json) | 接口契约：输入 / 输出 / pipeline / 拒答条款（**规范已定义，三个端点未实现**）|
 | 判据层 | [`criteria.json`](criteria.json) | 按什么标准判：六要素逐项判据、换承载物测试、可传承性四问 |
 | 术语层 | [`terms.json`](terms.json) | 概念骨架：108 条，含层级 / 上下位 / 锚点 / 出处 DOI |
-| 概念层 | [`concepts-index.json`](concepts-index.json) | 结构概念集：10 张概念卡（SCS-####，通用结构、解压自判例），与术语层（DST-####）两套编号互不混用；人读页 [`concepts.html`](concepts.html) / 英文 [`en/concepts.html`](en/concepts.html) |
+| 概念层 | [`concepts-index.json`](concepts-index.json) | 结构概念集：20 张概念卡（SCS-####，通用结构、解压自判例），与术语层（DST-####）两套编号互不混用；人读页 [`concepts.html`](concepts.html) / 英文 [`en/concepts.html`](en/concepts.html) |
 | 刻度层 | [`phases.json`](phases.json) | 位置坐标：治水历 18 格，每格自动挂载判例 |
 | 案例层 | [`cases-index.json`](cases-index.json) | 50 篇判例的结构化字段（接口 / 杠杆 / 六要素） |
 | 思想层 | [`thoughts-index.json`](thoughts-index.json) | 21 篇思想显影的结构化字段（边界 / 威胁 / 三种动能 / 三类规则操作 / 关键判断） |
