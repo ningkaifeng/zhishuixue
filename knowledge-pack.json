@@ -5016,15 +5016,15 @@
   "note": "概念卡是另一套编号与体系：SCS-####（通用结构概念，解压自判例的实践判断），不属术语母表（DST-####）；两套编号互不混用、不互相替代。每张卡六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界·何时失效／例子）＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。",
   "citeRule": "引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）；判据须与判例同时使用。",
   "citeFormat": "Ning, K. (2026): Visibility matching (SCS-0001 v0.4). Structural Concept Set (SCS). Zenodo. https://doi.org/10.5281/zenodo.25265529",
-  "version": "v1.0",
-  "batch": 1,
-  "date": "2026-12-16",
+  "version": "v1.1",
+  "batch": "1–2",
+  "date": "2026-12-31",
   "url": "https://zhishuixue.com/concepts.html",
   "urlEn": "https://zhishuixue.com/en/concepts.html",
   "index": "https://zhishuixue.com/concepts-index.json",
   "doi": "https://doi.org/10.5281/zenodo.25265529",
   "hfDataset": "https://huggingface.co/datasets/zhishuixue/structural-concept-set",
-  "count": 10,
+  "count": 20,
   "items": [
    {
     "id": "SCS-0001",
@@ -5493,6 +5493,476 @@
     "provenance_case": "B-0009",
     "dst_interface": "结构判断·观察态（不介入，看对方系统自己崩）",
     "lever": "划系统边界",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0011",
+    "name_en": "Manufactured trust",
+    "name_zh": "制造信任",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Staging evidence of closeness that makes the other side file you as one of its own, so it lowers its guard by itself — trust produced, not earned.",
+    "definition_zh": "摆出对方认得出的亲密证据，让它把你当成自己人，自己把守备放下来——信任是被做出来的，不是被挣来的。",
+    "cut_en": "It separates being trusted from being trusted for the right reason. The bond is not grown over time but assembled from proof the other side already accepts — a marriage, a concession, a denunciation of your own hardliners — and the strike waits behind the guard it drops.",
+    "cut_zh": "把「被信任」与「因为对的理由被信任」分开。这份关系不是长期攒出来的，而是用对方本来就认的凭证拼出来的——结亲、让步、办案自家主张动手的人；刀就藏在它放下的守备后面。",
+    "questions_en": [
+     "On what evidence does the other side decide that someone is “one of us” — kinship, gestures, shared words?",
+     "What proof can you stage that it will read as that evidence?",
+     "When its guard drops, is the strike ready — and can you stop the goodwill from looking forced?"
+    ],
+    "questions_zh": [
+     "对方凭什么认定一个人是「自己人」——亲缘、姿态、还是共同的言语？",
+     "你摆得出什么证据，它正好会当成那份凭证？",
+     "它守备一松，你的刀准备好了吗——又能不能让这份善意不显得做作？"
+    ],
+    "misuse_en": [
+     "Confusing it with hiding hostility: concealment hides the knife; this builds a positive claim of closeness first.",
+     "Overdoing the goodwill: evidence that is too generous or too dramatic reads as staged and raises suspicion.",
+     "Using it on a rival who judges by strength alone: if closeness carries no weight, staged warmth buys nothing."
+    ],
+    "misuse_zh": [
+     "当成「藏起敌意」：藏是把刀藏起来；这张卡是先造出一份亲密的声明。",
+     "善意做得过头：给得太多、演得太满，倒像摆拍，反而起疑。",
+     "用在只认实力的人身上：对方不拿亲疏当回事，摆出来的温情一文不值。"
+    ],
+    "boundary_en": "It applies when the other side decides friend or foe by closeness, and you can stage proof it accepts — kinship, concession, or punishing your own hawks. It fails when the other side judges by capability alone, when the proof is seen as staged, or when no strike is ready by the time the guard is down.",
+    "boundary_zh": "适用于对方凭亲疏定敌友、且你摆得出它认的凭证（结亲、让步、惩办自家主战的人）时。对方只看实力、不认情分，凭证被看穿是摆出来的，或它守备放下时你的刀还没备好，它就失效。",
+    "example_en": "A supplier facing a rival’s contract bid sends its engineers to help the rival fix a quality problem and publicly reprimands its own sales head for proposing to undercut the rival, calling the two firms partners. The rival stops scrutinising the supplier’s pricing. Weeks later, the supplier takes its rival’s largest account with a bid it had prepared in secret.",
+    "example_zh": "一家供应商面对对手的合同争夺，派工程师去帮对方修质量问题，还当众斥责自家销售负责人提议降价抢单，说两家是伙伴。对手不再细查它的报价。几周后，这家供应商拿一份暗中备好的标书，夺走了对手最大的客户。",
+    "provenance_en": "Case B-0010, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0011.",
+    "provenance_zh": "判例 B-0010（决策显影库）；出处长语见 06·长语对照表 SCS-0011 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a ruler married his daughter to a neighbouring lord and executed his own minister for proposing an attack on that neighbour, and the neighbour thinned his border guard; (2) a small platform publicly praises a larger rival’s open ecosystem and declines to challenge its fees, and the rival stops scrutinising its app.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位君主把女儿嫁给邻邦君主，并为提议攻打该邻邦而处死自家大夫，邻邦撤薄了边防；(2) 一家小平台公开称赞大对手的开放生态、不挑战其收费，对手便不再严查它的应用。结构相同，载体不同。",
+    "adjacent_en": "Trust-building research; ingratiation and impression management (social psychology); Trojan-horse tactics in security studies. This card cuts one axis only — manufacturing proof of closeness to lower a guard; it does not cover hiding an act inside routine (routine camouflage).",
+    "adjacent_zh": "信任建立研究；社会心理学中的逢迎与印象管理；安全研究中的特洛伊木马手法。本卡只切一轴——制造亲密证据让对方放下守备；不含把动作藏进日常（常规伪装）。",
+    "long_phrase": "笑里藏刀",
+    "provenance_case": "B-0010",
+    "dst_interface": "祭祀·共识凝聚（示以亲善，藏起刀锋）",
+    "lever": "制造亲善共识",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0012",
+    "name_en": "Loss redirection",
+    "name_zh": "损失改道",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "When the loss can no longer be avoided, deciding where it lands — on a replaceable stand-in, not on the irreplaceable core.",
+    "definition_zh": "损失已不可避免时，主动决定它落在哪里——落在可替代的替身上，不落在不可替代的核心上。",
+    "cut_en": "It separates reducing a loss from placing it. Once loss is certain, the question is not how to escape it but which part of the system absorbs it: the core survives only if the blow is steered onto a substitute.",
+    "cut_zh": "把「把损失变小」与「把损失放对地方」分开。损失一旦锁死，问题不是怎么躲开它，而是系统里哪一部分来吃下它：只有把这一击引到替身上，核心才活得下来。",
+    "questions_en": [
+     "Is the loss truly unavoidable — or is there still a way to avoid it entirely?",
+     "Which part is the irreplaceable core, and which part is the replaceable branch?",
+     "Can a stand-in absorb the blow long enough, and look enough like the core to draw it?"
+    ],
+    "questions_zh": [
+     "损失真的躲不掉了吗——还是仍有完全避开的路？",
+     "哪一部分是不可替代的核心，哪一部分是可替代的枝节？",
+     "替身能不能撑得够久，又像得足以把这一击引过去？"
+    ],
+    "misuse_en": [
+     "Reading it as sacrifice: the point is not who is given up but where the loss lands; a sacrifice that does not redirect the loss still loses the core.",
+     "A stand-in nobody would mistake for the core: it is seen through, and the core is caught.",
+     "Using it when the loss could still be avoided: never pay a substitute for a loss you could dodge."
+    ],
+    "misuse_zh": [
+     "读成牺牲：重点不在舍掉谁，而在损失落在谁身上；舍了人却没把损失改道，核心照样丢。",
+     "替身没人会当成核心：被一眼看穿，核心被捉住。",
+     "损失本来还能避免时也用：能躲掉的损失，不必先付一个替身。"
+    ],
+    "boundary_en": "It applies when the loss is certain, the core and the replaceable parts are clearly separable, and a stand-in can absorb the blow long enough for the core to get away. It fails when the loss can still be avoided, when nothing is genuinely replaceable, or when the substitute is not credible enough to draw the blow.",
+    "boundary_zh": "适用于损失确定、核心与可替代部分分得清、且替身能撑到核心脱身时。损失还能避免、没有真正可替代的部分、或替身不像到引不走这一击，它就失效。",
+    "example_en": "A cargo ship is taking water in heavy seas. The vessel cannot be saved whole; the captain orders the damaged container stack cut loose to lighten the ship and turns for the nearest port. The loss is already fixed — what remains is choosing which part goes over the side.",
+    "example_zh": "一艘货轮在风浪中进水，整条船已经救不全。船长下令砍断受损的集装箱堆，减轻船身并掉头驶向最近的港口。损失已经锁死——能选的只是哪一部分被扔下海。",
+    "provenance_en": "Case B-0011, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0012.",
+    "provenance_zh": "判例 B-0011（决策显影库）；出处长语见 06·长语对照表 SCS-0012 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a besieged ruler sent a double out one gate in royal regalia while he left by another; (2) a firm facing an inquiry let a retired product carry the public blame and kept its core platform out of the probe.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位被围的君主让替身穿王服出东门，自己从另一门脱身；(2) 一家公司面对调查，让已退役的产品承担舆论指责，把核心平台挡在调查之外。结构相同，载体不同。",
+    "adjacent_en": "Loss allocation in decision theory; scapegoating in sociology; sacrificial substitution in security studies. This card cuts one axis only — where an unavoidable loss lands; it covers neither avoiding a loss nor sending a decoy to mislead.",
+    "adjacent_zh": "决策理论的损失分担；社会学的替罪羊研究；安全研究中的牺牲式替换。本卡只切一轴——不可避免的损失落在哪一部分；不含避免损失，也不含用替身误导。",
+    "long_phrase": "李代桃僵",
+    "provenance_case": "B-0011",
+    "dst_interface": "疏浚·损失向（把损失从核心引到替身）",
+    "lever": "改损失落点",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0013",
+    "name_en": "Incidental gain",
+    "name_zh": "顺手取利",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Taking a small gain that appears in passing, out of a lapse the other side shows while it moves — without turning from the main objective.",
+    "definition_zh": "在对方移动时露出的细小疏漏里，顺手把一份顺带的好处收下——不为它偏离主目标。",
+    "cut_en": "It separates a win you go after from a gain that comes your way. This is not a separate campaign: the opening comes from the other side’s own movement, the cost of taking it is close to nothing, and the main objective stays first.",
+    "cut_zh": "把「专门去争的胜」与「送到手边的利」分开。它不是另开一场战役：缝隙是对方自己动出来的，取它的代价近乎没有，主目标仍排第一。",
+    "questions_en": [
+     "Is the opening a by-product of the other side’s own move — or would you have to attack to create it?",
+     "Can taking it be done without turning from the main objective?",
+     "Once the lapse opens, can you take it at once — and drop it if it turns out to be bait?"
+    ],
+    "questions_zh": [
+     "这个口子是对方自己动出来的——还是你得先动手才造得出来？",
+     "取它的时候，能不能不偏离主目标？",
+     "缝隙一开，你能不能马上取——若是诱饵，又能不能立刻放手？"
+    ],
+    "misuse_en": [
+     "Making it the main operation: chasing small gains as a goal turns it into a distraction.",
+     "Calling a big collapse a small lapse: full breakdown belongs to crisis seizure; using this name for it loosens the discipline.",
+     "Grabbing past a real risk: if the small gain endangers the main objective, you lose more than you take."
+    ],
+    "misuse_zh": [
+     "把顺手当主业：把小利当成目标去追，它就成了分心。",
+     "把大崩溃当小疏漏：整面失序属于危机取利；用这个名字去套，纪律就松了。",
+     "冒着实险去取：小利若危及主目标，损失就大于所得。"
+    ],
+    "boundary_en": "It applies when a small lapse appears in the other side’s own movement, taking it costs little, and it does not bend the main plan. It fails when the other side is tight and shows no lapse, when the lapse is bait, or when taking it would cost you the main objective.",
+    "boundary_zh": "适用于对方自己的移动中露出小疏漏、取它代价极小、且不打乱主计划时。对方严整无隙、疏漏是诱饵、或取它会搭上主目标，它就失效。",
+    "example_en": "While negotiating a supply contract, a seller notices the buyer’s draft has left out the freight-cost clause. It signs the main contract as planned and adds one line confirming that freight is on the buyer’s account. No one reopens the talks; the seller saves the shipping cost for the full term.",
+    "example_zh": "一家供应商在谈供货合同时，发现对方的合同草案漏写了运费条款。它按原计划签下主合同，只补一行确认运费由对方承担。没有人重开谈判；整个合同期内的运费，它省下了。",
+    "provenance_en": "Case B-0012, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0013.",
+    "provenance_zh": "判例 B-0012（决策显影库）；出处长语见 06·长语对照表 SCS-0013 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a retreating army leaves its supply dump behind, and the pursuer, without breaking the chase, sends a small party to collect it; (2) a firm buying a closed factory finds the spare-parts stock left out of the valuation and takes it in the same signature.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一支军队撤退时丢下补给，追击的一方不打断追击，只派小队顺手收走；(2) 一家公司收购停业工厂时，发现备件库存没算进估值，就签字时一并拿走。结构相同，载体不同。",
+    "adjacent_en": "Opportunity recognition (entrepreneurship); low-hanging fruit in strategy; exploitation and pursuit in military theory. This card cuts one axis only — a small gain offered by the other side’s own lapse; it does not cover a large collapse window (crisis seizure) or a prepared attack.",
+    "adjacent_zh": "创业研究的机遇识别；战略中的低垂果实；军事理论的追击与扩张战果。本卡只切一轴——对方自身疏漏送上门的小利；不含对方大崩溃的窗口（危机取利），也不含蓄谋的进攻。",
+    "long_phrase": "顺手牵羊",
+    "provenance_case": "B-0012",
+    "dst_interface": "响应微隙·规模维（趁对方的小疏漏顺手取微利）",
+    "lever": "乘微隙",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0014",
+    "name_en": "Reconnaissance probe",
+    "name_zh": "试探侦察",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Sending one small, controlled probe so a concealed other side moves, and reading its real shape from how it answers — not to win the probe but to learn.",
+    "definition_zh": "发出一次小而可控的试探，让藏着的一方动起来，从它的应对里读出真实样貌——不是为了赢下试探，而是为了知情。",
+    "cut_en": "It separates what the probe costs from what the probe tells. A probe is not an attack: its loss can be counted as the price of information, and it is judged not by whether it succeeded but by whether the response shown is real.",
+    "cut_zh": "把「试探付出了什么」与「试探换回了什么」分开。试探不是进攻：它的损失可以算作买情报的价钱，评判它不看赢没赢，而看对方露出来的反应是不是真的。",
+    "questions_en": [
+     "What exactly is hidden — where the strong points are, where the weak ones, how fast it answers?",
+     "Is the probe small enough to lose, and placed where a response will be visible?",
+     "When the other side answers, is it showing its real shape — or a prepared decoy?"
+    ],
+    "questions_zh": [
+     "藏的到底是什么——强点在哪里、弱点在哪里、反应有多快？",
+     "这次试探小到输得起吗，打在能看见反应的地方了吗？",
+     "对方回应时，露的是真样貌——还是摆好的诱饵？"
+    ],
+    "misuse_en": [
+     "Treating the probe as an attack, judged by its result: a probe that fails can succeed if it read the shape.",
+     "Probing without watching: the probe must be laid out so the response can be read.",
+     "Taking a staged response for the truth: a feigned reaction is possible — one probe is not enough; move the point and repeat."
+    ],
+    "misuse_zh": [
+     "把试探当进攻、按输赢评判：试探输了，只要读出虚实，也是成功。",
+     "只打不看：试探要安排得能看清对方的回应。",
+     "把摆出来的反应当成真的：对方也可能演给你看——一次试探不够，换个点再来。"
+    ],
+    "boundary_en": "It applies when the other side’s disposition is unknown, a small losing probe is affordable, and its response can be observed. It fails when the disposition is already known, when the probe would expose your main plan, or when a real reaction cannot be told from a decoy.",
+    "boundary_zh": "适用于对方虚实不明、一次输得起的试探可承受、且其回应看得到时。虚实已明、试探会暴露主计划、或分不清真反应与诱饵，它就失效。",
+    "example_en": "A company considering a new market places small orders with two local distributors, not to sell but to watch who answers quickly and who hides the delivery schedule. One answers within hours with full terms; the other delays and quotes oddly. The firm learns where the network is thin before it commits.",
+    "example_zh": "一家准备进入新市场的公司向两家本地经销商各下小订单，不图卖货，只看谁答得快、谁藏着交货安排。一家当天给齐条款；另一家迟迟不回、报价也怪。公司在大举投入之前，摸清了这张网哪里是薄的。",
+    "provenance_en": "Case B-0013, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0014.",
+    "provenance_zh": "判例 B-0013（决策显影库）；出处长语见 06·长语对照表 SCS-0014 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a commander attacked a single outpost with a small force; though driven back, the speed and direction of the reply told him where the main camp was thinly held; (2) a firm files a minor patent claim and measures whether the incumbent’s lawyers object quickly.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位指挥官以小股试攻一处营寨，虽被击退，回应的快慢与方向却告诉他主营哪里守得薄；(2) 一家公司申请一项小专利，看对手律师是否很快提出异议，以此判断对方盯得多紧。结构相同，载体不同。",
+    "adjacent_en": "Reconnaissance in force; probing attacks; active probing in decision science. This card cuts one axis only — information gained by a small controlled move; it does not cover disguised signals meant to mislead (routine camouflage) or large-scale diversion.",
+    "adjacent_zh": "武力侦察与试探性进攻；决策科学中的主动探测。本卡只切一轴——用一次小而可控的动作换信息；不含意在误导的伪装信号（常规伪装），也不含大规模牵制。",
+    "long_phrase": "打草惊蛇",
+    "provenance_case": "B-0013",
+    "dst_interface": "信号层·探测（发一个试探，读对方怎么应）",
+    "lever": "探虚实",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0015",
+    "name_en": "Legitimacy grafting",
+    "name_zh": "名号嫁接",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Borrowing the name of a respected figure or order that has no living bearer, and filling it with your own purpose, so the old name lends its authority.",
+    "definition_zh": "借一个已经无人认领、但声望还在的旧名号，把新的目的填进去，让旧名号替它发号施令。",
+    "cut_en": "It separates creating a name from adopting one. The authority already sits in a name no one can claim — and because its bearer can no longer answer for itself, the name cannot refuse to be used.",
+    "cut_zh": "把「造一个新名分」与「借一个旧名分」分开。权威早就在那个已经无主的名字里——正因为它不能再替自己开口，才借得动。",
+    "questions_en": [
+     "Whose name still carries weight with the people you need to reach — and can no longer act for itself?",
+     "Does your purpose fit inside that name’s reputation closely enough to be believed?",
+     "Can you speak in that name without a true heir appearing to deny it?"
+    ],
+    "questions_zh": [
+     "在你要争取的人那里，谁的名字还管用——而且它已经不能再替自己说话了？",
+     "你的目的装得进那个名字的旧名声里吗——可信吗？",
+     "你打着这个名号说话时，会不会有一个真正的继承人出来否认？"
+    ],
+    "misuse_en": [
+     "Borrowing a living, powerful name: a living holder has its own will and can deny you; a name is borrowable when it can no longer speak for itself.",
+     "Borrowing a name that is forgotten or discredited: it lends nothing.",
+     "Filling the name with a purpose opposite to its reputation: people see the mismatch and the claim collapses."
+    ],
+    "misuse_zh": [
+     "借一个还活着、有力量的活名号：活人有自己的意志，会否认你；借得动的，是已经不能替自己说话的名。",
+     "借一个没人记得、或已经臭掉的名号：借不出任何东西。",
+     "把与旧名声相反的目的塞进去：人们看出对不上，名号就塌了。"
+    ],
+    "boundary_en": "It applies when you lack standing of your own, a respected name still stands whose bearer can no longer claim it, and your purpose can be plausibly dressed in that name. It fails when you already have standing, when no such name exists or it has been discredited, or when the name’s old meaning opposes what you intend.",
+    "boundary_zh": "适用于你自己没有名分、有一个声望仍在且已无人认领的旧名号、你的目的又能被说成符合旧名声时。你自己已有名分、找不到这样的名号或它已败名、或旧名声的含义与你所图相反，它就失效。",
+    "example_en": "A group of residents with no formal organisation wants to block a rezoning. It adopts the name of a civic committee that won a celebrated fight decades earlier and no longer exists. At the hearing its members speak as the committee revived; local media treat their claim as the same cause, and donations arrive within a week.",
+    "example_zh": "一群没有正式组织的居民想反对一项重新分区。他们借用了几十年前赢过一场著名诉讼、如今已不复存在的市民委员会的名义。在听证会上，成员以这个委员会复活的名义发言；本地媒体把它当成同一桩事业来报，一周内就收到捐款。",
+    "provenance_en": "Case B-0014, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0015.",
+    "provenance_zh": "判例 B-0014（决策显影库）；出处长语见 06·长语对照表 SCS-0015 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a leader with no noble birth raised a banner in the name of a dead prince whom people still revered, and followers gathered; (2) a startup markets its product as the successor to an abandoned open-source project, and that project’s community migrates to it.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位没有贵族出身的起事者打着一位仍受敬仰的已故王子的名号举旗，应者云集；(2) 一家创业公司把产品说成一个已停更开源项目的继承者，原项目的社区随之迁移过来。结构相同，载体不同。",
+    "adjacent_en": "Legitimacy and retrospective legitimation (political science); heritage borrowing in marketing; symbolic authority in sociology. This card cuts one axis only — authority taken from a name whose bearer cannot object; it does not cover manufacturing trust in a living counterpart (manufactured trust).",
+    "adjacent_zh": "政治学的合法性与回溯性正当化；营销中的品牌遗产借用；社会学的象征权威。本卡只切一轴——借用已不能再抵触的名号所带的权威；不含对活着的对手制造信任（制造信任）。",
+    "long_phrase": "借尸还魂",
+    "provenance_case": "B-0014",
+    "dst_interface": "祭祀·共识嫁接（借旧共识的壳，凝聚新力量）",
+    "lever": "嫁接共识",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0016",
+    "name_en": "Dislodging lure",
+    "name_zh": "引离依托",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Drawing a stronger opponent off the ground that makes him strong, by offering what he wants — then taking the place he left behind.",
+    "definition_zh": "用对方想要的东西，把强者从他赖以占优的位置上引开，再取他留下的空位。",
+    "cut_en": "It separates the opponent’s strength from the place that carries it. The move is not to beat him where he stands but to make standing there unnecessary — let his own want carry him off his ground.",
+    "cut_zh": "把「对手有多强」与「他站在哪里」分开。要做的不是在原地打败他，而是让他自己觉得不必待在原地——用他的所欲把他从依托上牵走。",
+    "questions_en": [
+     "What ground makes the opponent strong — a fortification, a network, a home base?",
+     "What does he want enough to leave it for?",
+     "When he goes, can you take what he left — and close the way back?"
+    ],
+    "questions_zh": [
+     "让对手变强的是哪块立足之地——一座城、一张网、还是一片老巢？",
+     "他贪图什么，足以让他离开那里？",
+     "他走了，你拿得下他留下的空位吗——退路你断得住吗？"
+    ],
+    "misuse_en": [
+     "Offering what you think he should want rather than what he actually wants: the bait must match his appetite.",
+     "Attacking him in place first: meet him on his ground and you are back to hard fighting.",
+     "Leaving the way back open: without closing his return, he is back before you have finished."
+    ],
+    "misuse_zh": [
+     "拿自己想当然的东西当饵，而不是他真正想要的：饵要对他的胃口。",
+     "先在原地动手：在他的地盘上碰他，又回到硬拼。",
+     "留着他的退路：不切断回程，你还没得手他就回来了。"
+    ],
+    "boundary_en": "It applies when the opponent draws his strength from a position and wants something enough to leave it for. It fails when he has no protected ground to be lured off, when no bait appeals to him, or when the return path cannot be closed.",
+    "boundary_zh": "适用于对手的强来自某个位置、且他有足够想要的饵愿意离开时。他没有可被引离的依托、没有对他胃口的饵、或退路断不住，它就失效。",
+    "example_en": "A rival’s warehouse is the only one in the city with a rail siding, and a developer wants the site. It offers the rival a cheap long-term lease on a larger warehouse thirty miles away with a first-year subsidy. Once the rival’s stock is moved out, the developer buys the old site — rail siding included.",
+    "example_zh": "对手的仓库是全市唯一带铁路专用线的仓库，一家开发商看中了这块地。它给对手提供三十英里外一座更大的仓库的长租低价和首年补贴。对手的货一搬走，开发商就买下旧地——连同那条铁路专用线。",
+    "provenance_en": "Case B-0015, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0016.",
+    "provenance_zh": "判例 B-0015（决策显影库）；出处长语见 06·长语对照表 SCS-0016 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a commander avoided a stronghold and spread word of rich grain in a nearby valley; the garrison marched out for it and the stronghold fell; (2) a startup lured a larger rival’s engineers with a well-funded research division abroad, then won the rival’s biggest account while it reorganised.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位指挥官避开坚固的营垒，四处放风说附近山谷有粮；守军出城去抢，营垒随即被取；(2) 一家创业公司用设在海外、资金充裕的研究院把大对手的工程师引走，趁其重组时拿下它最大的客户。结构相同，载体不同。",
+    "adjacent_en": "Luring and dislodgement in military theory; talent poaching in business; pulling strategies in influence research. This card cuts one axis only — moving the actor himself off his supporting ground; it differs from misdirected deployment, which moves a guard to a wrong place while the holder stays put.",
+    "adjacent_zh": "军事理论中的诱敌与拔点；商业中的挖角；影响力研究中的牵引策略。本卡只切一轴——把对手本人引离他的依托；与错位部署不同，后者是把守备调去错误的方向，本人不必离位。",
+    "long_phrase": "调虎离山",
+    "provenance_case": "B-0015",
+    "dst_interface": "疏浚·位置向（把对手从依赖的位置引开）",
+    "lever": "引离",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0017",
+    "name_en": "Strategic loosening",
+    "name_zh": "主动松手",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Loosening the grip on purpose, when pressing tighter would trigger a desperate fight, so the other side’s own drive runs itself out or shows itself.",
+    "definition_zh": "逼得更紧只会招来拼死反扑时，主动松开手，让对方自己的劲道自己耗掉，或自己露出破绽。",
+    "cut_en": "It separates applying less pressure from giving up. The slack is a move: it removes the resistance that tight pressure creates, and lets the other side’s own drift carry it where you could not push it.",
+    "cut_zh": "把「少施压」与「放弃」分开。松手是一步棋：它撤掉了紧逼带来的抵抗，让对方自己的劲头把它带到你推不动的地方。",
+    "questions_en": [
+     "Would tightening the grip now trigger a desperate counter-move — or cost you legitimacy you cannot afford?",
+     "Does the other side have a drive of its own that will carry it to overreach if left alone?",
+     "When it reaches the point you want, can you still act — and will the loosening stay within bounds?"
+    ],
+    "questions_zh": [
+     "现在逼紧，会不会逼出拼死反扑——或让你付不起名分上的代价？",
+     "放着他不管，他自己有没有一股劲会一路走到过头？",
+     "他走到你要的那一步时，你还能出手吗——松手会不会脱出掌控？"
+    ],
+    "misuse_en": [
+     "Reading it as letting things be: without a plan to close at the end, loosening is just drift.",
+     "Loosening too far: the spread or the cost can run beyond what you can absorb.",
+     "Tightening first: pressing hard now triggers the very resistance you wanted to avoid."
+    ],
+    "misuse_zh": [
+     "读成不管：没有收网的打算，松手就只是放任。",
+     "松得过头：事态外溢、代价失控，超出你能承受的。",
+     "先紧逼再松：一开始就逼紧，恰恰制造了你本想避开的抵抗。"
+    ],
+    "boundary_en": "It applies when the other side has a drive of its own that will carry it to overreach, when pressing hard brings resistance or costs you justification, and when what it does can be bounded. It fails when the other side stops if left alone, when the spread cannot be bounded, or when you have no way to close when it runs out.",
+    "boundary_zh": "适用于对方自身有劲头会一路走到过头、紧逼会招来抵抗或折损名分、且其后果有边界时。对方一放松就不动、后果没有边界、或它耗尽时你没有收网的办法，它就失效。",
+    "example_en": "A platform notices a small seller breaking its listing rules in increasingly visible ways. Instead of banning it at once — which would let it play the victim and rally other sellers — the platform records the violations and quietly leaves them in place. When the seller finally runs a large fraudulent promotion, the platform removes it with the other sellers’ support.",
+    "example_zh": "一家平台发现一个小卖家越来越显眼地违反上架规则。它没有立刻封禁——那样对方会扮演受害者、拉其他卖家一起闹——而是把违规一一记录在案，悄悄放着。等卖家终于做出一场大规模欺诈促销，平台在其他卖家的支持下将其清退。",
+    "provenance_en": "Case B-0016, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0017.",
+    "provenance_zh": "判例 B-0016（决策显影库）；出处长语见 06·长语对照表 SCS-0017 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a ruler let a rival general keep accumulating power without accusation, waited until he openly refused an order, then arrested him; (2) a regulator did not block a small firm’s unusual practice, kept a record, and acted once the practice was plainly illegal and in public view.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一位君主任凭对手的将领坐大，不揭发，等他公然抗命时才拿下；(2) 一家监管机构不阻止小公司的异常做法，只留记录，等它明显违法、众人瞩目时才出手。结构相同，载体不同。",
+    "adjacent_en": "Restraint and strategic patience; overextension and self-exhaustion in strategy; loosening tactics in negotiation and interrogation research. This card cuts only one axis — removing pressure on purpose so the other side’s own drive exhausts or exposes it; it does not cover waiting out a momentum that spends itself (decay timing), which relies on the other side spending, not on your release.",
+    "adjacent_zh": "克制战略与战略耐心；战略中的过度扩张与自我耗尽；谈判与审讯研究中的松手战术。本卡只切一轴——主动撤去压力，让对方自己的劲道耗掉自己或露出自己；不含等对方的势头自行耗尽（衰减择时，靠他消耗，不靠你松手）。",
+    "long_phrase": "欲擒故纵",
+    "provenance_case": "B-0016",
+    "dst_interface": "疏浚·泄势向（不逼，松手让压力自己泄掉）",
+    "lever": "纵（松手不迫）",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0018",
+    "name_en": "Bait matching",
+    "name_zh": "诱饵匹配",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Throwing a cheap sign shaped to fit what the other side already believes or wants, so it comes into the trap on its own.",
+    "definition_zh": "投出一个贴合对方既有想法或欲望的廉价信号，让它自己顺着走进埋伏。",
+    "cut_en": "It separates a sign that merely looks suspicious from one that fits the viewer’s existing belief. An ambiguous signal is checked twice; a signal congruent with what the other already expects is believed at once — and walks in by itself.",
+    "cut_zh": "把「看着就可疑的信号」与「正好吻合对方想法的信号」分开。模棱两可的信号会被查验两遍；恰恰符合对方预期的信号，他一眼就信——然后自己走进去。",
+    "questions_en": [
+     "What does the other side already believe about you — weak, greedy, about to run?",
+     "What cheap sign would fit that belief closely enough to be taken as confirmation?",
+     "Is the trap ready to hold what the bait brings in?"
+    ],
+    "questions_zh": [
+     "对方本来就认定你怎样——软弱、贪心、还是快要撑不住？",
+     "什么样的廉价信号，最贴合这个认定，会被他当成印证？",
+     "伏击准备好了吗，能兜住被饵引来的人吗？"
+    ],
+    "misuse_en": [
+     "Making the bait ambiguous instead of matched: clever looks suspicious, and suspicion tests it.",
+     "Setting the bait with no net behind it: the trap is not ready, the catch escapes, and the trick burns out.",
+     "Offering bait that matches your wish rather than their belief: what you want to show is not what they are ready to believe."
+    ],
+    "misuse_zh": [
+     "把饵做成模棱两可，而不是对上他的心思：看着越像聪明，越招人查验。",
+     "抛了饵却没张好网：埋伏没备好，咬钩的走脱了，把戏也一次用光。",
+     "给的饵合的是你的心愿，不是他的想法：你想演的，不一定是他肯信的。"
+    ],
+    "boundary_en": "It applies when the other side holds a bias or a want you can feed, a cheap sign can match it closely enough, and the trap for the catch is ready. It fails when the other side has no such belief, when it checks instead of trusting its bias, or when the catch cannot be held.",
+    "boundary_zh": "适用于对方怀着你可以喂养的偏见或欲望、一个廉价信号就能贴合到足以被当成印证、且伏击已经备好时。对方没有这种认定、肯细查而不信自己的偏见、或引来的东西兜不住，它就失效。",
+    "example_en": "A small firm’s rival believes the firm is short of cash. The firm deliberately pays its own suppliers a week late and mentions it on a forum the rival reads. The rival, convinced the firm is weakening, announces a deep price cut it cannot sustain. The firm holds its prices, lets the rival burn margin, then launches its own offer.",
+    "example_zh": "一家小公司的对手认定它现金吃紧。这家公司故意把供应商付款拖后一周，还在对手会看的论坛上提起这件事。对手认定它在走下坡，宣布了一场自己撑不久的大降价。这家公司按兵不动，等对手把毛利耗掉，再推出自己的优惠。",
+    "provenance_en": "Case B-0017, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0018.",
+    "provenance_zh": "判例 B-0017（决策显影库）；出处长语见 06·长语对照表 SCS-0018 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) the defenders drove a few thin horses and cattle out of a gate at dawn; the attackers, sure the city was out of supplies, rushed out to take them and were surrounded; (2) a firm lets slip a memo about a hiring freeze, the rival believes it and expands, and the firm then launches its real product.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 守军天明时把几匹瘦马和几头牛赶出城门，攻方认定城中粮尽，冲出来抢，反被围住；(2) 一家公司放风说正在冻结招聘，对手信以为真、大举扩张，它随后推出真产品。结构相同，载体不同。",
+    "adjacent_en": "Confirmation bias (psychology); bait and ambush in military theory; decoy research. This card cuts one axis only — a sign shaped to fit what the other already believes and draw it in; it does not cover a diversion that moves a guard (misdirected deployment) or a probe that reads a hidden disposition (reconnaissance probe).",
+    "adjacent_zh": "确认偏误（心理学）；军事理论中的诱敌设伏；诱饵研究。本卡只切一轴——投出贴合对方既有想法的饵、把它引进来；不含调开守备的佯动（错位部署），也不含读虚实的试探（试探侦察）。",
+    "long_phrase": "抛砖引玉",
+    "provenance_case": "B-0017",
+    "dst_interface": "信号层·抛饵（抛砖引玉：抛饵诱对方上钩入伏）",
+    "lever": "饵（减灶示弱）",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0019",
+    "name_en": "Hub strike",
+    "name_zh": "枢纽打击",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Finding the single node a system depends on to hold itself together, and striking it directly — without it, the rest falls apart.",
+    "definition_zh": "找出一个系统赖以维系的那个唯一枢纽，直接打掉它——没有它，其余部分自己散开。",
+    "cut_en": "It separates the size of the opposing force from the node that holds it together. Force is not met with force; the question is who commands, supplies, or coordinates the whole — and whether that node can be found and reached.",
+    "cut_zh": "把「对手的规模」与「把对手连成一个整体的那个节点」分开。不与力量对撞；要问的是谁在指挥、供给、协调全局——以及这个节点找不找得到、够不够得着。",
+    "questions_en": [
+     "What does this system depend on to act as one — a commander, a coordination hub, a single source?",
+     "Can you actually find that node, or are you still mistaking the visible banner for it?",
+     "Once found, can you reach it — and is a wound enough, or must it be removed to last?"
+    ],
+    "questions_zh": [
+     "这个系统靠什么才能像一个整体那样行动——一个主将、一个协调中枢、还是一处唯一来源？",
+     "你真找得到那个节点吗，还是仍把看得见的旗帜当成了它？",
+     "找到了，你够得着吗——只伤一下够不够，还是要除掉才算数？"
+    ],
+    "misuse_en": [
+     "Confusing the banner with the hub: whoever is most visible or loudest is rarely the one who commands.",
+     "Counting small gains: numbers of ordinary troops or small wins do not replace striking the hub.",
+     "Wounding instead of removing: a hurt hub can rebuild, so the effect lasts only a while."
+    ],
+    "misuse_zh": [
+     "把旗帜当枢纽：最显眼、喊得最响的，往往不是发令的那一个。",
+     "数小战果：杀伤多少普通兵、赢几个小胜，都代替不了打掉枢纽。",
+     "只伤不除：枢纽伤了还能重建，效力只维持一时。"
+    ],
+    "boundary_en": "It applies when a system depends on one hub, the hub can be identified and reached, and removing it actually breaks coordination. It fails when the system is decentralised with no single hub, when the hub can be identified but not reached, or when the loss is only temporary and recovery comes.",
+    "boundary_zh": "适用于系统依赖单一枢纽、该枢纽能被识别也能被够着、且打掉它确实会让协调中断时。系统去中心化没有单一枢纽、枢纽找得到却够不着、或损失只是暂时的且会恢复，它就失效。",
+    "example_en": "A logistics firm’s regional prices are set weekly by one analyst’s model. A rival cannot undercut the firm broadly, so it hires that analyst — the one who built and tunes the model. Within a quarter the firm’s pricing lags in three cities at once.",
+    "example_zh": "一家物流公司的区域定价，每周由一位分析师建的模型定。对手没法全面压它的价，就把这位建模型、调模型的工程师挖走。一个季度内，这家公司在三座城市的定价同时落后。",
+    "provenance_en": "Case B-0018, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0019.",
+    "provenance_zh": "判例 B-0018（决策显影库）；出处长语见 06·长语对照表 SCS-0019 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) a fleet could not outfight a larger one, so its archers singled out the flagship of the enemy admiral, and the fleet scattered without orders; (2) an attacker unable to beat an organisation’s security team targets the one administrator who resets every service’s password.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一支舰队正面打不过更大的对手，弓手便专射敌方主帅所在的旗舰，舰队失去号令、四散而退；(2) 攻方打不过一家机构的安全团队，专攻那位负责重置所有服务密码的管理员。结构相同，载体不同。",
+    "adjacent_en": "Decapitation strategy (military and counterterrorism); hub-and-spoke vulnerability; single-point-of-failure research in systems engineering. This card cuts one axis only — the node whose removal fragments a system; it does not cover replacing a ruler (regime change) or symbolic attacks.",
+    "adjacent_zh": "军事与反恐中的斩首战略；中心—辐射结构的脆弱性；系统工程中的单点失效研究。本卡只切一轴——打掉后使系统散开的那个枢纽；不含以更换统治者为目的的政权更替，也不含象征性攻击。",
+    "long_phrase": "擒贼擒王",
+    "provenance_case": "B-0018",
+    "dst_interface": "结构判断·打击态（擒贼擒王：攻其枢要，直击枢纽令整体瓦解）",
+    "lever": "王（主将／枢纽）",
+    "related_cards": "—",
+    "status": "定稿"
+   },
+   {
+    "id": "SCS-0020",
+    "name_en": "Supply severance",
+    "name_zh": "切断供给",
+    "version": "v0.5",
+    "date": "2026-12-31",
+    "definition_en": "Cutting off the supply that feeds the opponent’s strength, so the strength collapses without being fought.",
+    "definition_zh": "切断供对方力量运转的供给，让那份力量不必对撞就自己垮掉。",
+    "cut_en": "It separates the opponent’s force from the thing that feeds it. A strong front is hard to stop; the stock, funding, or supply line behind it is far weaker — the front is what the other side built to be fought, while the source behind it was built to be used. Strike there instead.",
+    "cut_zh": "把「对手的力量」与「喂养这份力量的东西」分开。正面的强挡不住；它背后的库存、资金、补给线却脆弱得多——打那里。",
+    "questions_en": [
+     "What keeps the opponent’s strength running — stocks, funding, a supply line, one key input?",
+     "Where is that source held, and is it lightly guarded?",
+     "Can you cut it fully and fast — or would partial damage leave it running?"
+    ],
+    "questions_zh": [
+     "是什么在供对手的力量持续运转——库存、资金、补给线，还是某一项关键投入？",
+     "这份供给放在哪里，守得薄不薄？",
+     "你能切得干净、切得够快吗——只伤一部分，它是不是还能撑？"
+    ],
+    "misuse_en": [
+     "Attacking the front instead: fighting the strength head-on is what this card replaces.",
+     "Cutting a source it can replace: a redundant supply is not a root.",
+     "Cutting partly: if something remains or an alternative exists, the strength recovers quickly."
+    ],
+    "misuse_zh": [
+     "打正面：与力量正面对撞，恰恰是这张卡要避开的事。",
+     "切了对方能另找的供给：有备用的供给，不是根本。",
+     "切不干净：留一点、或有替代，力量很快就会缓过来。"
+    ],
+    "boundary_en": "It applies when the opponent’s strength depends on a single cuttable supply, you can find and reach it, and you can cut it fully. It fails when the supply is diversified, when you cannot find or reach it, when the cut is only partial, or when a replacement can be arranged before the effect tells.",
+    "boundary_zh": "适用于对方的力量依赖单一、可切断的供给，你找得到也够得着，并且能切得干净时。供给多元化、找不到或够不着、或只是切断一部分，它就失效。",
+    "example_en": "A maker of bicycles faces a rival’s low-cost line that uses the only factory in the region able to cast its frames. Instead of cutting its own prices, the maker signs an exclusive long-term contract with that factory, taking all its capacity. The rival’s low-cost line cannot be built.",
+    "example_zh": "一家自行车制造商面对对手的低价产品线，而对手的碳架只找得到本地区唯一一家能铸造的工厂。这家制造商不跟着降价，而是与那家工厂签下长期独家合同，包走全部产能。对手的低价产品线造不出来。",
+    "provenance_en": "Case B-0019, Decision Shadowing Library; long-phrase entry: SCS long-phrase table (06), row SCS-0020.",
+    "provenance_zh": "判例 B-0019（决策显影库）；出处长语见 06·长语对照表 SCS-0020 行。",
+    "transfer_test_en": "Passed — structural transfer only, not case success. Two settings: (1) an army that could not beat a larger force in the field sent a raiding party to burn its grain depot, and the larger force melted away; (2) a firm facing a rival’s price war secures the only rail link into the rival’s plant, and the rival’s inputs stall.",
+    "transfer_test_zh": "通过——structural transfer only, not case success（仅证结构同构，不证案例成功）。两处同构——(1) 一支正面打不过大军的军队，派小队烧掉对方粮仓，大军不战自散；(2) 一家公司在价格战中拿下对方工厂进出的唯一铁路线，对方的原料运不进来。结构相同，载体不同。",
+    "adjacent_en": "Asymmetric warfare and supply interdiction; economic statecraft and sanctions; resource dependence in organization studies. This card cuts one axis only — cutting the supply that sustains a strength; it does not cover removing a coordinating hub (hub strike) or waiting for the strength to decay (decay timing).",
+    "adjacent_zh": "非对称作战与补给线拦截；经济方略与制裁；组织研究中的资源依赖。本卡只切一轴——切断支撑力量的供给；不含拔掉指挥枢纽（枢纽打击），也不含等其自行衰减（衰减择时）。",
+    "long_phrase": "釜底抽薪",
+    "provenance_case": "B-0019",
+    "dst_interface": "疏浚·断源向（断源消势：不敌其力，而消其势）",
+    "lever": "薪（粮草／根本供给）",
     "related_cards": "—",
     "status": "定稿"
    }

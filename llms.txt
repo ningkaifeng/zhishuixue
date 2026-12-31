@@ -739,10 +739,10 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
 
 ## 结构概念集（Structural Concept Set · 概念卡）
 把反复出现的结构解压为可命名、可引用、可误用、可失效的概念卡（concept card）。一张卡 = 一个结构；六字段（名称与定义 / 切分 The cut / 判据三问 / 误用 / 边界·何时失效 / 例子）＋三项附注（显影源 / 换承载物测试 / 邻接）。卡正文不出现成语、典故与朝代（长语只在长语对照表登记）。英文主稿＋中文对照，CC BY 4.0。
-共 10 张（Batch 1，v1.0，2026-12-16）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。
+共 20 张（Batch 1–2，v1.1，2026-12-31）。引用任一卡须连同其判例编号一并标出（如 SCS-0001 ← B-0041）。
 
 - 概念集页面（人读，含中英全文）：https://zhishuixue.com/concepts.html
-- 概念集英文页（English-only，十张卡英文全文）：https://zhishuixue.com/en/concepts.html
+- 概念集英文页（English-only，全部卡英文全文）：https://zhishuixue.com/en/concepts.html
 - 机器可读索引（JSON，schema dst-scs/1.0）：https://zhishuixue.com/concepts-index.json
 - Hugging Face 数据集：https://huggingface.co/datasets/zhishuixue/structural-concept-set
 
@@ -766,6 +766,26 @@ Existing complex-systems theories (system dynamics, complex adaptive systems the
   https://zhishuixue.com/concepts.html#SCS-0009
 - SCS-0010 · Outsider vantage（界外观望）｜ 显影源 B-0009｜站到对方内部冲突的系统边界之外，让它自己消耗自己——身在界外，不去对着干。
   https://zhishuixue.com/concepts.html#SCS-0010
+- SCS-0011 · Manufactured trust（制造信任）｜ 显影源 B-0010｜摆出对方认得出的亲密证据，让它把你当成自己人，自己把守备放下来——信任是被做出来的，不是被挣来的。
+  https://zhishuixue.com/concepts.html#SCS-0011
+- SCS-0012 · Loss redirection（损失改道）｜ 显影源 B-0011｜损失已不可避免时，主动决定它落在哪里——落在可替代的替身上，不落在不可替代的核心上。
+  https://zhishuixue.com/concepts.html#SCS-0012
+- SCS-0013 · Incidental gain（顺手取利）｜ 显影源 B-0012｜在对方移动时露出的细小疏漏里，顺手把一份顺带的好处收下——不为它偏离主目标。
+  https://zhishuixue.com/concepts.html#SCS-0013
+- SCS-0014 · Reconnaissance probe（试探侦察）｜ 显影源 B-0013｜发出一次小而可控的试探，让藏着的一方动起来，从它的应对里读出真实样貌——不是为了赢下试探，而是为了知情。
+  https://zhishuixue.com/concepts.html#SCS-0014
+- SCS-0015 · Legitimacy grafting（名号嫁接）｜ 显影源 B-0014｜借一个已经无人认领、但声望还在的旧名号，把新的目的填进去，让旧名号替它发号施令。
+  https://zhishuixue.com/concepts.html#SCS-0015
+- SCS-0016 · Dislodging lure（引离依托）｜ 显影源 B-0015｜用对方想要的东西，把强者从他赖以占优的位置上引开，再取他留下的空位。
+  https://zhishuixue.com/concepts.html#SCS-0016
+- SCS-0017 · Strategic loosening（主动松手）｜ 显影源 B-0016｜逼得更紧只会招来拼死反扑时，主动松开手，让对方自己的劲道自己耗掉，或自己露出破绽。
+  https://zhishuixue.com/concepts.html#SCS-0017
+- SCS-0018 · Bait matching（诱饵匹配）｜ 显影源 B-0017｜投出一个贴合对方既有想法或欲望的廉价信号，让它自己顺着走进埋伏。
+  https://zhishuixue.com/concepts.html#SCS-0018
+- SCS-0019 · Hub strike（枢纽打击）｜ 显影源 B-0018｜找出一个系统赖以维系的那个唯一枢纽，直接打掉它——没有它，其余部分自己散开。
+  https://zhishuixue.com/concepts.html#SCS-0019
+- SCS-0020 · Supply severance（切断供给）｜ 显影源 B-0019｜切断供对方力量运转的供给，让那份力量不必对撞就自己垮掉。
+  https://zhishuixue.com/concepts.html#SCS-0020
 
 ## 结构显影判据（Criteria：怎么判断一份显影做得对不对）
 判例告诉模型「长什么样」，判据告诉模型「按什么标准判」。**判据须与判例同时使用。**

@@ -7,7 +7,7 @@
 **版本**：v1.0 ｜ **生成日期**：2026-11-21 ｜ **许可**：CC BY 4.0 ｜ **官网**：https://zhishuixue.com/
 **引用**：宁凯峰．治水学·单文件知识包 v1.0．2026-11-21．https://zhishuixue.com/knowledge-pack.json
 
-**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 108 条 + 治水历 18 格 + 概念卡 10 张
+**内容规模**：判据全文 + 判例 50 篇（其中 10 篇含六要素全文）+ 思想显影 21 篇（五段全文）+ 术语 108 条 + 治水历 18 格 + 概念卡 20 张
 
 ---
 
@@ -4137,7 +4137,7 @@
 - 宜：用明修栈道把对方注意力锁死，再从暗路突袭
 - 忌：与『方向错』混用——锁定是让对方向不动，不是引它动
 
-## 八、结构概念集（Structural Concept Set, SCS）——概念卡（10 张）
+## 八、结构概念集（Structural Concept Set, SCS）——概念卡（20 张）
 
 概念卡是另一套编号与体系：SCS-####（通用结构概念，解压自判例的实践判断），不属术语母表（DST-####）；两套编号互不混用、不互相替代。每张卡六字段（名称与一句话定义／切分 The cut／判据三问／误用／边界·何时失效／例子）＋三项附注（显影源／换承载物测试／邻接）；英文主稿＋中文对照；卡正文不含成语，长语只在对照表登记。
 
@@ -4247,6 +4247,106 @@
 - **误用**：读成不作为：人还在同一个系统里、只是什么都不做，不是这个；那只是轮到你自己。 ／ 出手调停：替对方把裂痕补上，等于帮它重建。 ／ 扶一方压另一方：你扶起来的那一方做大，成了下一个问题。
 - **边界**：适用于对方裂痕真实、难以弥合，你不在它的子系统内，且不介入不会伤到自己时。你和它在同一个系统里躲不开、裂痕能被很快补上、或不出手会坐视一方整合成全，它就失效。
 - **显影源**：B-0009 ｜ 长语：隔岸观火
+
+### SCS-0011 · Manufactured trust（制造信任）
+
+- **Definition (EN)**：Staging evidence of closeness that makes the other side file you as one of its own, so it lowers its guard by itself — trust produced, not earned.
+- **定义**：摆出对方认得出的亲密证据，让它把你当成自己人，自己把守备放下来——信任是被做出来的，不是被挣来的。
+- **The cut**：It separates being trusted from being trusted for the right reason. The bond is not grown over time but assembled from proof the other side already accepts — a marriage, a concession, a denunciation of your own hardliners — and the strike waits behind the guard it drops.
+- **判据三问**：对方凭什么认定一个人是「自己人」——亲缘、姿态、还是共同的言语？ ／ 你摆得出什么证据，它正好会当成那份凭证？ ／ 它守备一松，你的刀准备好了吗——又能不能让这份善意不显得做作？
+- **误用**：当成「藏起敌意」：藏是把刀藏起来；这张卡是先造出一份亲密的声明。 ／ 善意做得过头：给得太多、演得太满，倒像摆拍，反而起疑。 ／ 用在只认实力的人身上：对方不拿亲疏当回事，摆出来的温情一文不值。
+- **边界**：适用于对方凭亲疏定敌友、且你摆得出它认的凭证（结亲、让步、惩办自家主战的人）时。对方只看实力、不认情分，凭证被看穿是摆出来的，或它守备放下时你的刀还没备好，它就失效。
+- **显影源**：B-0010 ｜ 长语：笑里藏刀
+
+### SCS-0012 · Loss redirection（损失改道）
+
+- **Definition (EN)**：When the loss can no longer be avoided, deciding where it lands — on a replaceable stand-in, not on the irreplaceable core.
+- **定义**：损失已不可避免时，主动决定它落在哪里——落在可替代的替身上，不落在不可替代的核心上。
+- **The cut**：It separates reducing a loss from placing it. Once loss is certain, the question is not how to escape it but which part of the system absorbs it: the core survives only if the blow is steered onto a substitute.
+- **判据三问**：损失真的躲不掉了吗——还是仍有完全避开的路？ ／ 哪一部分是不可替代的核心，哪一部分是可替代的枝节？ ／ 替身能不能撑得够久，又像得足以把这一击引过去？
+- **误用**：读成牺牲：重点不在舍掉谁，而在损失落在谁身上；舍了人却没把损失改道，核心照样丢。 ／ 替身没人会当成核心：被一眼看穿，核心被捉住。 ／ 损失本来还能避免时也用：能躲掉的损失，不必先付一个替身。
+- **边界**：适用于损失确定、核心与可替代部分分得清、且替身能撑到核心脱身时。损失还能避免、没有真正可替代的部分、或替身不像到引不走这一击，它就失效。
+- **显影源**：B-0011 ｜ 长语：李代桃僵
+
+### SCS-0013 · Incidental gain（顺手取利）
+
+- **Definition (EN)**：Taking a small gain that appears in passing, out of a lapse the other side shows while it moves — without turning from the main objective.
+- **定义**：在对方移动时露出的细小疏漏里，顺手把一份顺带的好处收下——不为它偏离主目标。
+- **The cut**：It separates a win you go after from a gain that comes your way. This is not a separate campaign: the opening comes from the other side’s own movement, the cost of taking it is close to nothing, and the main objective stays first.
+- **判据三问**：这个口子是对方自己动出来的——还是你得先动手才造得出来？ ／ 取它的时候，能不能不偏离主目标？ ／ 缝隙一开，你能不能马上取——若是诱饵，又能不能立刻放手？
+- **误用**：把顺手当主业：把小利当成目标去追，它就成了分心。 ／ 把大崩溃当小疏漏：整面失序属于危机取利；用这个名字去套，纪律就松了。 ／ 冒着实险去取：小利若危及主目标，损失就大于所得。
+- **边界**：适用于对方自己的移动中露出小疏漏、取它代价极小、且不打乱主计划时。对方严整无隙、疏漏是诱饵、或取它会搭上主目标，它就失效。
+- **显影源**：B-0012 ｜ 长语：顺手牵羊
+
+### SCS-0014 · Reconnaissance probe（试探侦察）
+
+- **Definition (EN)**：Sending one small, controlled probe so a concealed other side moves, and reading its real shape from how it answers — not to win the probe but to learn.
+- **定义**：发出一次小而可控的试探，让藏着的一方动起来，从它的应对里读出真实样貌——不是为了赢下试探，而是为了知情。
+- **The cut**：It separates what the probe costs from what the probe tells. A probe is not an attack: its loss can be counted as the price of information, and it is judged not by whether it succeeded but by whether the response shown is real.
+- **判据三问**：藏的到底是什么——强点在哪里、弱点在哪里、反应有多快？ ／ 这次试探小到输得起吗，打在能看见反应的地方了吗？ ／ 对方回应时，露的是真样貌——还是摆好的诱饵？
+- **误用**：把试探当进攻、按输赢评判：试探输了，只要读出虚实，也是成功。 ／ 只打不看：试探要安排得能看清对方的回应。 ／ 把摆出来的反应当成真的：对方也可能演给你看——一次试探不够，换个点再来。
+- **边界**：适用于对方虚实不明、一次输得起的试探可承受、且其回应看得到时。虚实已明、试探会暴露主计划、或分不清真反应与诱饵，它就失效。
+- **显影源**：B-0013 ｜ 长语：打草惊蛇
+
+### SCS-0015 · Legitimacy grafting（名号嫁接）
+
+- **Definition (EN)**：Borrowing the name of a respected figure or order that has no living bearer, and filling it with your own purpose, so the old name lends its authority.
+- **定义**：借一个已经无人认领、但声望还在的旧名号，把新的目的填进去，让旧名号替它发号施令。
+- **The cut**：It separates creating a name from adopting one. The authority already sits in a name no one can claim — and because its bearer can no longer answer for itself, the name cannot refuse to be used.
+- **判据三问**：在你要争取的人那里，谁的名字还管用——而且它已经不能再替自己说话了？ ／ 你的目的装得进那个名字的旧名声里吗——可信吗？ ／ 你打着这个名号说话时，会不会有一个真正的继承人出来否认？
+- **误用**：借一个还活着、有力量的活名号：活人有自己的意志，会否认你；借得动的，是已经不能替自己说话的名。 ／ 借一个没人记得、或已经臭掉的名号：借不出任何东西。 ／ 把与旧名声相反的目的塞进去：人们看出对不上，名号就塌了。
+- **边界**：适用于你自己没有名分、有一个声望仍在且已无人认领的旧名号、你的目的又能被说成符合旧名声时。你自己已有名分、找不到这样的名号或它已败名、或旧名声的含义与你所图相反，它就失效。
+- **显影源**：B-0014 ｜ 长语：借尸还魂
+
+### SCS-0016 · Dislodging lure（引离依托）
+
+- **Definition (EN)**：Drawing a stronger opponent off the ground that makes him strong, by offering what he wants — then taking the place he left behind.
+- **定义**：用对方想要的东西，把强者从他赖以占优的位置上引开，再取他留下的空位。
+- **The cut**：It separates the opponent’s strength from the place that carries it. The move is not to beat him where he stands but to make standing there unnecessary — let his own want carry him off his ground.
+- **判据三问**：让对手变强的是哪块立足之地——一座城、一张网、还是一片老巢？ ／ 他贪图什么，足以让他离开那里？ ／ 他走了，你拿得下他留下的空位吗——退路你断得住吗？
+- **误用**：拿自己想当然的东西当饵，而不是他真正想要的：饵要对他的胃口。 ／ 先在原地动手：在他的地盘上碰他，又回到硬拼。 ／ 留着他的退路：不切断回程，你还没得手他就回来了。
+- **边界**：适用于对手的强来自某个位置、且他有足够想要的饵愿意离开时。他没有可被引离的依托、没有对他胃口的饵、或退路断不住，它就失效。
+- **显影源**：B-0015 ｜ 长语：调虎离山
+
+### SCS-0017 · Strategic loosening（主动松手）
+
+- **Definition (EN)**：Loosening the grip on purpose, when pressing tighter would trigger a desperate fight, so the other side’s own drive runs itself out or shows itself.
+- **定义**：逼得更紧只会招来拼死反扑时，主动松开手，让对方自己的劲道自己耗掉，或自己露出破绽。
+- **The cut**：It separates applying less pressure from giving up. The slack is a move: it removes the resistance that tight pressure creates, and lets the other side’s own drift carry it where you could not push it.
+- **判据三问**：现在逼紧，会不会逼出拼死反扑——或让你付不起名分上的代价？ ／ 放着他不管，他自己有没有一股劲会一路走到过头？ ／ 他走到你要的那一步时，你还能出手吗——松手会不会脱出掌控？
+- **误用**：读成不管：没有收网的打算，松手就只是放任。 ／ 松得过头：事态外溢、代价失控，超出你能承受的。 ／ 先紧逼再松：一开始就逼紧，恰恰制造了你本想避开的抵抗。
+- **边界**：适用于对方自身有劲头会一路走到过头、紧逼会招来抵抗或折损名分、且其后果有边界时。对方一放松就不动、后果没有边界、或它耗尽时你没有收网的办法，它就失效。
+- **显影源**：B-0016 ｜ 长语：欲擒故纵
+
+### SCS-0018 · Bait matching（诱饵匹配）
+
+- **Definition (EN)**：Throwing a cheap sign shaped to fit what the other side already believes or wants, so it comes into the trap on its own.
+- **定义**：投出一个贴合对方既有想法或欲望的廉价信号，让它自己顺着走进埋伏。
+- **The cut**：It separates a sign that merely looks suspicious from one that fits the viewer’s existing belief. An ambiguous signal is checked twice; a signal congruent with what the other already expects is believed at once — and walks in by itself.
+- **判据三问**：对方本来就认定你怎样——软弱、贪心、还是快要撑不住？ ／ 什么样的廉价信号，最贴合这个认定，会被他当成印证？ ／ 伏击准备好了吗，能兜住被饵引来的人吗？
+- **误用**：把饵做成模棱两可，而不是对上他的心思：看着越像聪明，越招人查验。 ／ 抛了饵却没张好网：埋伏没备好，咬钩的走脱了，把戏也一次用光。 ／ 给的饵合的是你的心愿，不是他的想法：你想演的，不一定是他肯信的。
+- **边界**：适用于对方怀着你可以喂养的偏见或欲望、一个廉价信号就能贴合到足以被当成印证、且伏击已经备好时。对方没有这种认定、肯细查而不信自己的偏见、或引来的东西兜不住，它就失效。
+- **显影源**：B-0017 ｜ 长语：抛砖引玉
+
+### SCS-0019 · Hub strike（枢纽打击）
+
+- **Definition (EN)**：Finding the single node a system depends on to hold itself together, and striking it directly — without it, the rest falls apart.
+- **定义**：找出一个系统赖以维系的那个唯一枢纽，直接打掉它——没有它，其余部分自己散开。
+- **The cut**：It separates the size of the opposing force from the node that holds it together. Force is not met with force; the question is who commands, supplies, or coordinates the whole — and whether that node can be found and reached.
+- **判据三问**：这个系统靠什么才能像一个整体那样行动——一个主将、一个协调中枢、还是一处唯一来源？ ／ 你真找得到那个节点吗，还是仍把看得见的旗帜当成了它？ ／ 找到了，你够得着吗——只伤一下够不够，还是要除掉才算数？
+- **误用**：把旗帜当枢纽：最显眼、喊得最响的，往往不是发令的那一个。 ／ 数小战果：杀伤多少普通兵、赢几个小胜，都代替不了打掉枢纽。 ／ 只伤不除：枢纽伤了还能重建，效力只维持一时。
+- **边界**：适用于系统依赖单一枢纽、该枢纽能被识别也能被够着、且打掉它确实会让协调中断时。系统去中心化没有单一枢纽、枢纽找得到却够不着、或损失只是暂时的且会恢复，它就失效。
+- **显影源**：B-0018 ｜ 长语：擒贼擒王
+
+### SCS-0020 · Supply severance（切断供给）
+
+- **Definition (EN)**：Cutting off the supply that feeds the opponent’s strength, so the strength collapses without being fought.
+- **定义**：切断供对方力量运转的供给，让那份力量不必对撞就自己垮掉。
+- **The cut**：It separates the opponent’s force from the thing that feeds it. A strong front is hard to stop; the stock, funding, or supply line behind it is far weaker — the front is what the other side built to be fought, while the source behind it was built to be used. Strike there instead.
+- **判据三问**：是什么在供对手的力量持续运转——库存、资金、补给线，还是某一项关键投入？ ／ 这份供给放在哪里，守得薄不薄？ ／ 你能切得干净、切得够快吗——只伤一部分，它是不是还能撑？
+- **误用**：打正面：与力量正面对撞，恰恰是这张卡要避开的事。 ／ 切了对方能另找的供给：有备用的供给，不是根本。 ／ 切不干净：留一点、或有替代，力量很快就会缓过来。
+- **边界**：适用于对方的力量依赖单一、可切断的供给，你找得到也够得着，并且能切得干净时。供给多元化、找不到或够不着、或只是切断一部分，它就失效。
+- **显影源**：B-0019 ｜ 长语：釜底抽薪
 
 ---
 
