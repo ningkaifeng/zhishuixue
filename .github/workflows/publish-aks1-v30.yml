@@ -1,0 +1,23 @@
+name: Publish Autonomous Knowledge System book v3.0 (newversion from v2.0)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'zenodo-release/aks1-v30/**'
+      - '.github/workflows/publish-aks1-v30.yml'
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Publish new version
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 zenodo-release/aks1-v30/publish.py
