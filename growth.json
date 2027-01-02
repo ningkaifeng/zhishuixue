@@ -3,7 +3,7 @@
  "title": "治水学·生长记录",
  "titleEn": "DST Growth Log",
  "versionLabel": "v1.0",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "license": "CC BY 4.0",
  "source": "https://zhishuixue.com/growth.json",
  "maintainer": {
@@ -11,7 +11,7 @@
   "orcid": "https://orcid.org/0009-0001-4414-6058"
  },
  "citeKey": "dst-growth-v1.0",
- "citedAs": "宁凯峰．治水学·生长记录v1.0．2026-12-30．https://zhishuixue.com/growth.json",
+ "citedAs": "宁凯峰．治水学·生长记录v1.0．2027-01-02．https://zhishuixue.com/growth.json",
  "totals": {
   "papers": 30,
   "terms": 108,
@@ -845,6 +845,19 @@
      "id": "litpos-shared-problem-domain",
      "title": "共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位",
      "doi": "10.5281/zenodo.25776950"
+    }
+   ],
+   "cases": [],
+   "nPapers": 1,
+   "nCases": 0
+  },
+  {
+   "date": "2027-01-02",
+   "papers": [
+    {
+     "id": "aks-1",
+     "title": "治水文明与自主知识体系建设",
+     "doi": "10.5281/zenodo.21753085"
     }
    ],
    "cases": [],

@@ -199,7 +199,7 @@
 
 - 治水文明与自主知识体系建设
   https://doi.org/10.5281/zenodo.21753085
-  （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24707522）
+  （引用一律用概念 DOI；v3.0 的版本记录：https://doi.org/10.5281/zenodo.25891089）
 - 治水文明与载体独立性
   https://doi.org/10.5281/zenodo.23613864
   （引用一律用概念 DOI；v2.0 的版本记录：https://doi.org/10.5281/zenodo.24707518）

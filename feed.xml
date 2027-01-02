@@ -5,13 +5,22 @@
   <link href="https://zhishuixue.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://zhishuixue.com/" rel="alternate" type="text/html"/>
   <id>https://zhishuixue.com/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <author>
     <name>宁凯峰</name>
     <uri>https://zhishuixue.com/</uri>
   </author>
   <rights>CC BY 4.0 — 署名「宁凯峰 / 治水学（DST）」即可自由使用</rights>
   <generator uri="https://zhishuixue.com/">build.py</generator>
+  <entry>
+    <title>治水文明与自主知识体系建设</title>
+    <link href="https://doi.org/10.5281/zenodo.21753085"/>
+    <id>https://doi.org/10.5281/zenodo.21753085</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <published>2027-01-02T00:00:00Z</published>
+    <category term="论文"/>
+    <summary>这本书问一个问题：一套知识体系，靠什么在一个流变的时代里维持自身？它先说在「是什么」的问题域里写不下去——只要问「自主知识体系是什么」就得给出一套本体论，而本体论要答第一句时须给一条不变的本性（排他、静态），又要能容纳中华文明与人类命运共同体：三重要求互相打架。换问之后只用三件东西——边界、维持、失效，再落成「四问，不评分」的读法。全书五部十九章（外加序与三份附录）：第一部（第一至四章）说这条路为何走不通并换成「如何维持」；第二部（第五至八章）立三件与读法；第三部（第九至十二章）拿这三件读「自主知识体系」——三重自主是三条读数不是定义，六维能力与健康度是换域后的一次试用，语法锁定是知识体系的一种失效；第四部（第十三至十六章）四例检验（经学与科举、佛教东传、西学东渐、苏联／日本明治／当代 AI）；第五部（第十七至十九章）守两条边：不是更根本，只是另一个入口；不替代，只补位。v3.0 是一次重</summary>
+  </entry>
   <entry>
     <title>共享问题域与止步处——对过程、关系、动词诸本体论及 persistence 的文献定位</title>
     <link href="https://doi.org/10.5281/zenodo.25776950"/>
@@ -362,14 +371,5 @@
     <published>2026-11-12T00:00:00Z</published>
     <category term="思想显影"/>
     <summary>天和地归同一套算法：给出现在和力，下一刻就定了｜可算存续系统</summary>
-  </entry>
-  <entry>
-    <title>B-0042｜卧薪尝胆</title>
-    <link href="https://zhishuixue.com/cases/B-0042.html"/>
-    <id>https://zhishuixue.com/cases/B-0042.html</id>
-    <updated>2026-11-06T00:00:00Z</updated>
-    <published>2026-11-06T00:00:00Z</published>
-    <category term="判例"/>
-    <summary>越王勾践夫椒之战大败、入吴为奴三年被放归后，面对复国灭吴这个十年以上周期的目标，识出最大的敌人不是吴国，而是自己会随时间、安逸而衰减的复仇意志。他把会稽之耻物化成一只苦胆挂在座旁，坐卧仰视、饮食尝之，每天自问「女忘会稽之耻邪」，身自耕作、夫人自织、食不加肉、衣不重采，用持续的生理痛觉把意志蓄住，二十年后灭吴。同结构的吴王夫差把同一装置外置——使人立于庭喊话，三年报越后装置随目标达成而废止，意志转向，终至自刎。一组对照：内化撑到第二十年，外置只撑住一次冲刺。</summary>
   </entry>
 </feed>
